@@ -1,10 +1,10 @@
 {
   "extensionName": {
-    "message": "Last Tab Focus - タブを閉じたら直前に戻る",
-    "description": "Chrome と Chrome ウェブストアに表示される拡張機能名。"
+    "message": "Last Tab Focus - タブを閉じたら直前のタブに戻る",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
   },
   "extensionDescription": {
     "message": "タブを閉じると、同じ Chrome ウィンドウで直前に見ていたタブへ戻ります。設定は不要です。",
-    "description": "Chrome と Chrome ウェブストアに表示される短い説明。"
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
   }
 }

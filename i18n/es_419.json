@@ -1,0 +1,111 @@
+{
+  "locale": "es_419",
+  "nativeName": "Español (Latinoamérica)",
+  "extensionName": "Last Tab Focus - Regresar a la pestaña anterior",
+  "extensionDescription": "Cierra una pestaña y regresa a la que estabas usando justo antes en la misma ventana de Chrome. No requiere configuración.",
+  "storeDescription": [
+    "¿Terminaste de revisar un enlace o de leer un resultado de búsqueda? Cierra la pestaña y regresa a la que estabas usando justo antes. Last Tab Focus recuerda el orden en que usas las pestañas en cada ventana de Chrome. No hay nada que configurar.",
+    "Usa Chrome como siempre. Cierra la pestaña actual con el botón de cierre, con Ctrl+W en Windows/Linux o con Command+W en Mac. Se activará la última pestaña que usaste y que sigue abierta en la misma ventana.",
+    "Por ejemplo, con las pestañas A, B y C abiertas, cambia de A a C y cierra C: regresas a A. Si pasas por A → B → C, al cerrar C regresas a B, y al cerrar B regresas a A.",
+    "Para probarla después de instalarla, cambia entre dos pestañas y cierra la actual. No necesitas ninguna ventana emergente ni pantalla de configuración.",
+    "El orden de uso de las pestañas se guarda en tu navegador solo durante la sesión actual y no se conserva al reiniciar Chrome. Si no hay una pestaña anterior a la cual regresar, Chrome elige la siguiente pestaña como de costumbre. Esta extensión no vuelve a abrir pestañas cerradas.",
+    "Solo necesita el permiso storage y no lee las direcciones, los títulos ni el contenido de las páginas. Sin estadísticas de uso, rastreo ni conexiones externas. No se envía ningún dato de navegación.",
+    "¿Tienes preguntas o problemas? Visita el sitio web para obtener ayuda o reporta un problema en GitHub:\n{siteUrl}\n{issuesUrl}"
+  ],
+  "site": {
+    "title": "Last Tab Focus – Regresar a la pestaña anterior de Chrome al cerrar una pestaña",
+    "metaDescription": "Cierra la pestaña actual de Chrome y regresa a la que usabas justo antes en la misma ventana. La posición de las pestañas no influye y no se vuelven a abrir las pestañas cerradas.",
+    "ogTitle": "Last Tab Focus – Regresar a la pestaña anterior",
+    "ogDescription": "Regresa a la pestaña de Chrome que usabas antes después de cerrar la actual.",
+    "ldDescription": "Cierra la pestaña actual de Chrome y regresa a la pestaña que usabas antes en la misma ventana.",
+    "skipLink": "Ir al contenido",
+    "languagesLink": "Idiomas",
+    "h1": "Regresa a la pestaña de Chrome que usabas antes al cerrar la actual",
+    "lede": "¿Terminaste de revisar un enlace o de leer un resultado de búsqueda? Cierra la pestaña y regresa a la que estabas usando justo antes. Instala Last Tab Focus y navega como siempre. No hay nada que configurar.",
+    "installButton": "Instalar desde Chrome Web Store",
+    "sourceButton": "Ver el código fuente en GitHub",
+    "introAlt": "Chrome regresa de la pestaña actual cerrada a la pestaña que se usaba antes",
+    "problemTitle": "La pestaña de al lado no siempre es la pestaña de la que vienes",
+    "problemText": "Al cerrar una pestaña, Chrome puede elegir la siguiente según el orden de la barra de pestañas y no según lo que acabas de hacer. Por eso, cerrar la página actual no siempre te lleva a lo que estabas leyendo justo antes.",
+    "stripLabel": "Orden en la barra de pestañas",
+    "stripHeading": "A · B · C",
+    "stripText": "Después de cambiar de A a C, la pestaña de al lado es B.",
+    "historyLabel": "Tu historial real",
+    "historyHeading": "A → C → cerrar",
+    "historyText": "Last Tab Focus regresa a A, porque A era la pestaña que usabas antes.",
+    "howTitle": "Un solo comportamiento, tres ejemplos",
+    "howText": "La extensión solo cambia la pestaña activa después de cerrar la actual. No agrega ninguna ventana emergente ni pantalla de configuración.",
+    "shot1Alt": "Comportamiento básico: cerrar y regresar",
+    "shot1Title": "Cerrar y regresar",
+    "shot1Steps": [
+      "Usa la pestaña A.",
+      "Cambia a la pestaña B.",
+      "Cierra B con <kbd>Ctrl</kbd>+<kbd>W</kbd> o <kbd>Command</kbd>+<kbd>W</kbd>.",
+      "Chrome regresa a A."
+    ],
+    "shot2Alt": "Regresar según el historial de uso en lugar del orden de las pestañas vecinas",
+    "shot2Title": "Por orden de uso, no por posición",
+    "shot2Text": "Usa A, cambia a C y cierra C. Regresas a A en lugar de a la pestaña de al lado, B.",
+    "shot3Alt": "Recorrer hacia atrás el historial de pestañas al cerrar varias",
+    "shot3Title": "Cerrar varias pestañas",
+    "shot3Text": "Después de usar A → B → C, al cerrar C regresas a B. Si luego cierras B, regresas a A.",
+    "scopeTitle": "No vuelve a abrir pestañas cerradas",
+    "scopeText": "Volver a abrir una pestaña cerrada recupera la página cerrada. Last Tab Focus hace algo más específico: elige qué pestaña ya abierta pasa a estar activa después de cerrar la actual.",
+    "sameWindowTitle": "Misma ventana de Chrome",
+    "sameWindowText": "El historial de pestañas se guarda por separado para cada ventana, así que la extensión no salta a otra ventana de Chrome.",
+    "notManagerTitle": "No es un administrador de pestañas",
+    "notManagerText": "Sin grupos de pestañas, panel lateral, administrador de sesiones, espacios de trabajo guardados, cuenta ni sincronización.",
+    "privacyTitle": "Local y deliberadamente sencilla",
+    "privacyText": "El historial de pestañas se queda en el almacenamiento de sesión de Chrome y solo se usa para elegir la pestaña anterior que sigue abierta.",
+    "noAnalyticsTitle": "Sin estadísticas",
+    "noAnalyticsText": "Sin scripts de rastreo, cookies ni estadísticas de uso.",
+    "noExternalTitle": "Sin comunicación externa",
+    "noExternalText": "Sin llamadas a API, servicios remotos ni fuentes cargadas desde fuera.",
+    "noSendTitle": "No se envían datos de navegación",
+    "noSendText": "Tu historial de pestañas no se transmite a ningún lado.",
+    "faqTitle": "Preguntas frecuentes",
+    "faq": [
+      {
+        "q": "¿Cómo la pruebo después de instalarla?",
+        "a": "Abre dos pestañas, cambia de A a B y cierra B. Si regresas a A, funciona. No hace falta hacer clic en el ícono de la extensión ni abrir ninguna pantalla de configuración."
+      },
+      {
+        "q": "¿Recuerda el orden de las pestañas después de reiniciar Chrome?",
+        "a": "No. El orden se restablece al reiniciar Chrome. Cambia entre pestañas para crear un historial nuevo. También se restablece al desactivar o actualizar la extensión."
+      },
+      {
+        "q": "¿Por qué regresé a una pestaña distinta de la que esperaba?",
+        "a": "Si no hay una pestaña anterior en el historial, por ejemplo justo después de instalarla, Chrome elige la siguiente pestaña como de costumbre. Intenta cambiar entre dos pestañas de la misma ventana y cierra la actual. Si el problema continúa, comunícate con nosotros mediante los enlaces de abajo."
+      },
+      {
+        "q": "¿Cómo puedo reportar un problema?",
+        "a": "<a href=\"{bugReportUrl}\">Reporta un error en GitHub</a> e indica tu versión de Chrome, la versión de la extensión, el sistema operativo, el orden en que cambiaste de pestaña y qué pasó al cerrar una. Puedes llamar a las pestañas A, B y C; no hace falta el contenido de las páginas ni las URLs. Si no usas GitHub, puedes <a href=\"{mailUrl}\">enviar un correo electrónico</a>."
+      },
+      {
+        "q": "¿Recupera una pestaña que ya cerré?",
+        "a": "No. Para eso, usa el comando de Chrome para volver a abrir la pestaña cerrada. Last Tab Focus elige una pestaña que sigue abierta después de cerrar la actual."
+      },
+      {
+        "q": "¿Funciona con Ctrl+W y Command+W?",
+        "a": "Sí. Actúa cuando Chrome cierra la pestaña actual, ya sea con Ctrl+W en Windows/Linux, Command+W en macOS, el botón de cerrar de la pestaña u otra forma habitual de cerrarla."
+      },
+      {
+        "q": "¿Cambia entre ventanas de Chrome?",
+        "a": "No. Regresa a la pestaña que usabas antes en la misma ventana."
+      },
+      {
+        "q": "¿Recopila datos?",
+        "a": "No. Sin estadísticas, rastreo, cuenta, comunicación externa ni envío de datos de navegación. Consulta la política de privacidad para conocer el alcance exacto."
+      }
+    ],
+    "footerText": "Extensión de Chrome de código abierto creada por sakataka.",
+    "footerNavLabel": "Pie de página",
+    "privacyPolicy": "Política de privacidad",
+    "languagesNavLabel": "Idiomas del sitio web"
+  },
+  "source": {
+    "messages": "826a9f964563",
+    "store": "8896d62a9eb7",
+    "site": "f932ca8ea7a5"
+  }
+}

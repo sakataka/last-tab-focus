@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Last Tab Focus - Επιστροφή στην προηγούμενη καρτέλα",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Κλείστε την καρτέλα και επιστρέψτε σε εκείνη που χρησιμοποιούσατε αμέσως πριν στο ίδιο παράθυρο του Chrome. Χωρίς ρυθμίσεις.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  }
+}

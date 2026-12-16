@@ -1,0 +1,111 @@
+{
+  "locale": "cs",
+  "nativeName": "Čeština",
+  "extensionName": "Last Tab Focus - Předchozí karta po zavření",
+  "extensionDescription": "Zavřete kartu a vraťte se na naposledy použitou kartu ve stejném okně Chrome. Nic není potřeba nastavovat.",
+  "storeDescription": [
+    "Prohlédli jste si odkaz nebo výsledek vyhledávání? Zavřete kartu a vrátíte se na tu, kterou jste používali těsně před ní. Last Tab Focus si pamatuje, v jakém pořadí karty v každém okně Chrome používáte. Nic není potřeba nastavovat.",
+    "Používejte Chrome jako obvykle. Zavřete aktuální kartu tlačítkem Zavřít, zkratkou Ctrl+W ve Windows/Linuxu nebo Command+W na Macu. Aktivní se stane naposledy použitá karta, která je ve stejném okně stále otevřená.",
+    "Příklad: máte otevřené karty A, B a C. Přepněte z A na C a zavřete C – vrátíte se na A. Pokud karty procházíte v pořadí A → B → C, zavřením C se vrátíte na B a zavřením B na A.",
+    "Po instalaci si to vyzkoušíte tak, že přepnete mezi dvěma kartami a zavřete aktuální. Žádné vyskakovací okno ani nastavení není potřeba.",
+    "Pořadí používání karet zůstává jen ve vašem prohlížeči po dobu aktuální relace a po restartu Chrome se neuchovává. Pokud není kam se vrátit, vybere Chrome další kartu jako obvykle. Rozšíření neotevírá znovu zavřené karty.",
+    "Potřebuje pouze oprávnění storage a nečte adresy, názvy ani obsah stránek. Žádná analytika, sledování ani externí připojení. Žádná data o prohlížení se nikam neodesílají.",
+    "Máte dotaz nebo problém? Nápovědu najdete na webu a problém můžete nahlásit na GitHubu:\n{siteUrl}\n{issuesUrl}"
+  ],
+  "site": {
+    "title": "Last Tab Focus – Návrat na předchozí kartu Chrome po zavření",
+    "metaDescription": "Zavřete aktuální kartu Chrome a vraťte se na předchozí aktivní kartu ve stejném okně – ne na sousední kartu. Zavřené karty se znovu neotevírají.",
+    "ogTitle": "Last Tab Focus – Předchozí karta po zavření",
+    "ogDescription": "Po zavření aktuální karty se vraťte na předchozí aktivní kartu Chrome.",
+    "ldDescription": "Zavřete aktuální kartu Chrome a vraťte se na předchozí aktivní kartu ve stejném okně.",
+    "skipLink": "Přejít na obsah",
+    "languagesLink": "Jazyky",
+    "h1": "Po zavření aktuální karty se vraťte na předchozí aktivní kartu Chrome",
+    "lede": "Prohlédli jste si odkaz nebo výsledek vyhledávání? Zavřete kartu a vrátíte se na tu, kterou jste používali těsně před ní. Nainstalujte Last Tab Focus a prohlížejte jako obvykle. Nic není potřeba nastavovat.",
+    "installButton": "Nainstalovat z Internetového obchodu Chrome",
+    "sourceButton": "Zdrojový kód na GitHubu",
+    "introAlt": "Chrome se po zavření aktuální karty vrací na předchozí aktivní kartu",
+    "problemTitle": "Sousední karta není vždy ta, ze které jste přišli",
+    "problemText": "Když zavřete kartu, Chrome může další kartu vybrat podle pořadí na liště karet, a ne podle toho, kudy jste naposledy procházeli. Zavření aktuální stránky vás pak nevrátí tam, kde jste před chvílí četli.",
+    "stripLabel": "Pořadí na liště karet",
+    "stripHeading": "A · B · C",
+    "stripText": "Po přechodu z A na C je sousední kartou B.",
+    "historyLabel": "Vaše skutečná historie",
+    "historyHeading": "A → C → zavřít",
+    "historyText": "Last Tab Focus se vrátí na A, protože A byla předchozí aktivní karta.",
+    "howTitle": "Jedno chování, tři ukázky",
+    "howText": "Rozšíření mění aktivní kartu až po zavření aktuální karty. Nepřidává vyskakovací okno ani nastavení.",
+    "shot1Alt": "Základní chování: zavření a návrat",
+    "shot1Title": "Zavřít a vrátit se",
+    "shot1Steps": [
+      "Používáte kartu A.",
+      "Přejdete na kartu B.",
+      "Zavřete B zkratkou <kbd>Ctrl</kbd>+<kbd>W</kbd> nebo <kbd>Command</kbd>+<kbd>W</kbd>.",
+      "Chrome se vrátí na A."
+    ],
+    "shot2Alt": "Návrat podle historie používání místo pořadí sousedních karet",
+    "shot2Title": "Podle pořadí používání, ne podle umístění",
+    "shot2Text": "Používáte A, přejdete na C a zavřete C. Aktivní se stane A, ne sousední karta B.",
+    "shot3Alt": "Postupný návrat historií aktivních karet při zavírání více karet",
+    "shot3Title": "Zavření více karet",
+    "shot3Text": "Po pořadí A → B → C se zavřením C vrátíte na B. Zavřením B pak na A.",
+    "scopeTitle": "Neotevírá znovu zavřené karty",
+    "scopeText": "Znovuotevření zavřené karty vrátí zavřenou stránku. Last Tab Focus dělá něco užšího: vybírá, která z již otevřených karet se po zavření aktuální karty stane aktivní.",
+    "sameWindowTitle": "Stejné okno Chrome",
+    "sameWindowText": "Historie aktivních karet se vede pro každé okno zvlášť, takže rozšíření nepřeskočí do jiného okna Chrome.",
+    "notManagerTitle": "Není to správce karet",
+    "notManagerText": "Žádné skupiny karet, postranní panel, správce relací, uložené pracovní prostory, účet ani synchronizace.",
+    "privacyTitle": "Lokální a záměrně jednoduché",
+    "privacyText": "Historie aktivních karet zůstává v úložišti relace Chrome a slouží jen k výběru předchozí otevřené karty.",
+    "noAnalyticsTitle": "Žádná analytika",
+    "noAnalyticsText": "Žádný sledovací skript, soubory cookie ani analytika používání.",
+    "noExternalTitle": "Žádná externí komunikace",
+    "noExternalText": "Žádná volání API, vzdálené služby ani načítání externích písem.",
+    "noSendTitle": "Žádné odesílání dat o prohlížení",
+    "noSendText": "Historie karet se nikam nepřenáší.",
+    "faqTitle": "Časté dotazy",
+    "faq": [
+      {
+        "q": "Jak to po instalaci vyzkoušet?",
+        "a": "Otevřete dvě karty, přepněte z A na B a pak B zavřete. Pokud se vrátíte na A, funguje to. Není potřeba klikat na ikonu rozšíření ani otevírat nastavení."
+      },
+      {
+        "q": "Pamatuje si pořadí karet i po restartu Chrome?",
+        "a": "Ne. Pořadí se po restartu Chrome vymaže. Novou historii vytvoříte přepínáním mezi kartami. Vypnutí nebo aktualizace rozšíření ji také vymaže."
+      },
+      {
+        "q": "Proč se rozšíření vrátilo na jinou kartu, než jste čekali?",
+        "a": "Pokud v historii není žádná dřívější karta, například hned po instalaci, vybere Chrome další kartu jako obvykle. Zkuste přepnout mezi dvěma kartami ve stejném okně a zavřít aktuální. Pokud problém přetrvává, ozvěte se prosím níže uvedeným způsobem."
+      },
+      {
+        "q": "Jak nahlásit problém?",
+        "a": "<a href=\"{bugReportUrl}\">Nahlaste chybu na GitHubu</a> a uveďte verzi Chrome, verzi rozšíření, operační systém, pořadí, v jakém jste přepínali karty, a co se stalo po zavření karty. Karty můžete označit jako A, B a C; obsah stránek ani adresy URL nejsou potřeba. Pokud GitHub nepoužíváte, můžete <a href=\"{mailUrl}\">poslat e-mail</a>."
+      },
+      {
+        "q": "Obnoví už zavřenou kartu?",
+        "a": "Ne. K tomu slouží příkaz Chrome pro znovuotevření zavřené karty. Last Tab Focus po zavření aktuální karty vybere kartu, která je stále otevřená."
+      },
+      {
+        "q": "Funguje se zkratkami Ctrl+W a Command+W?",
+        "a": "Ano. Reaguje, když Chrome zavře aktuální kartu – ať už zkratkou Ctrl+W ve Windows/Linuxu, Command+W v macOS, tlačítkem zavřít na kartě, nebo jiným běžným způsobem."
+      },
+      {
+        "q": "Přepíná mezi okny Chrome?",
+        "a": "Ne. Vrací se na předchozí aktivní kartu ve stejném okně."
+      },
+      {
+        "q": "Shromažďuje data?",
+        "a": "Ne. Žádná analytika, sledování, účet, externí komunikace ani přenos dat o prohlížení. Přesný rozsah popisují zásady ochrany soukromí."
+      }
+    ],
+    "footerText": "Open-source rozšíření pro Chrome od autora sakataka.",
+    "footerNavLabel": "Zápatí",
+    "privacyPolicy": "Zásady ochrany soukromí",
+    "languagesNavLabel": "Jazyky webu"
+  },
+  "source": {
+    "messages": "826a9f964563",
+    "store": "8896d62a9eb7",
+    "site": "f932ca8ea7a5"
+  }
+}

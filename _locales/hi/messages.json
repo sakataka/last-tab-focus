@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Last Tab Focus - टैब बंद करने पर पिछले टैब पर लौटें",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "टैब बंद करें और उसी Chrome विंडो में उस टैब पर लौटें जिसे आप ठीक पहले इस्तेमाल कर रहे थे। कोई सेटअप ज़रूरी नहीं।",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  }
+}

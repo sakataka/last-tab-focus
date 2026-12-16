@@ -8,6 +8,8 @@ It is intentionally narrow in scope. It does not try to be a full tab manager. I
 - [日本語の公式ページ](https://sakataka.github.io/last-tab-focus/ja/)
 - [Chrome Web Store](https://chromewebstore.google.com/detail/last-tab-focus/ajcopfjanohkekmmpcjncmoicfgfebag)
 
+The extension, its Chrome Web Store listing and the website are available in 31 languages. See [`LOCALIZATION.md`](./LOCALIZATION.md).
+
 日本語: Chromeで今のタブを閉じると、同じウィンドウ内で右隣や左隣ではなく、直前まで使っていたタブへ戻る拡張機能です。閉じたタブを復元する機能ではありません。
 
 ## Features
@@ -57,11 +59,13 @@ Install the published extension from the Chrome Web Store listing if you want au
 
 ### Testing
 
-Run the lightweight regression test suite:
+Run the regression tests and the translation check:
 
 ```bash
-node --test *.test.mjs
+bun run test
 ```
+
+Translations live in `i18n/<locale>.json`. After editing them, regenerate `_locales/`, `STORE_DESCRIPTION.md` and the website with `bun run i18n:build`. Build the store package with `bun run package`.
 
 Then follow the manual checklist in [`TESTING.md`](./TESTING.md) to verify browser behavior.
 

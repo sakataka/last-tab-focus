@@ -2,11 +2,13 @@
 
 ## Automated Check
 
-Run the lightweight history regression tests:
+Run the history regression tests and the translation check:
 
 ```bash
-node --test *.test.mjs
+bun run test
 ```
+
+`bun run test` runs `node --test *.test.mjs` and `bun scripts/i18n.ts check`. `bun run package` also verifies that every locale is inside the zip.
 
 ## Manual Regression Checklist
 

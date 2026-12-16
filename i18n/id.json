@@ -1,0 +1,111 @@
+{
+  "locale": "id",
+  "nativeName": "Bahasa Indonesia",
+  "extensionName": "Last Tab Focus - Tutup Tab, Kembali ke Tab Sebelumnya",
+  "extensionDescription": "Tutup tab dan kembali ke tab yang baru saja Anda gunakan di jendela Chrome yang sama. Tanpa perlu pengaturan.",
+  "storeDescription": [
+    "Selesai memeriksa link atau membaca hasil penelusuran? Tutup tabnya dan kembali ke tab yang baru saja Anda gunakan. Last Tab Focus mengingat urutan penggunaan tab di setiap jendela Chrome. Tidak ada yang perlu diatur.",
+    "Gunakan Chrome seperti biasa. Tutup tab saat ini dengan tombol tutup pada tab, Ctrl+W di Windows/Linux, atau Command+W di Mac. Tab yang terakhir digunakan dan masih terbuka di jendela yang sama akan menjadi aktif.",
+    "Misalnya, dengan tab A, B, dan C terbuka, beralih dari A ke C lalu tutup C: Anda kembali ke A. Jika Anda berpindah dari A ke B lalu ke C, menutup C membawa Anda ke B, dan menutup B membawa Anda ke A.",
+    "Untuk mencobanya setelah dipasang, beralihlah di antara dua tab lalu tutup tab saat ini. Tidak perlu membuka pop-up atau layar setelan.",
+    "Urutan penggunaan tab Anda hanya disimpan di browser selama sesi saat ini dan direset saat Chrome dimulai ulang. Jika tidak ada tab sebelumnya untuk dituju, Chrome memilih tab berikutnya seperti biasa. Ekstensi ini tidak membuka kembali tab yang sudah ditutup.",
+    "Ekstensi ini hanya memerlukan izin storage dan tidak membaca alamat, judul, atau konten halaman. Tanpa analitik, pelacakan, atau koneksi eksternal. Tidak ada data penjelajahan yang dikirim ke mana pun.",
+    "Ada pertanyaan atau masalah? Kunjungi situs web untuk bantuan, atau laporkan masalah di GitHub:\n{siteUrl}\n{issuesUrl}"
+  ],
+  "site": {
+    "title": "Last Tab Focus – Kembali ke Tab Chrome Sebelumnya Saat Menutup Tab",
+    "metaDescription": "Tutup tab Chrome saat ini dan kembali ke tab yang terakhir aktif di jendela yang sama—posisi tab tidak menentukan pilihan. Tab yang sudah ditutup tidak dibuka kembali.",
+    "ogTitle": "Last Tab Focus – Tutup Tab, Kembali ke Tab Sebelumnya",
+    "ogDescription": "Kembali ke tab Chrome yang terakhir aktif setelah menutup tab saat ini.",
+    "ldDescription": "Tutup tab Chrome saat ini dan kembali ke tab yang terakhir aktif di jendela yang sama.",
+    "skipLink": "Langsung ke konten",
+    "languagesLink": "Bahasa",
+    "h1": "Kembali ke tab Chrome yang terakhir aktif setelah menutup tab saat ini",
+    "lede": "Selesai memeriksa link atau membaca hasil penelusuran? Tutup tabnya dan kembali ke tab yang baru saja Anda gunakan. Pasang Last Tab Focus dan jelajahi web seperti biasa. Tidak ada yang perlu diatur.",
+    "installButton": "Pasang dari Chrome Web Store",
+    "sourceButton": "Lihat kode sumber di GitHub",
+    "introAlt": "Chrome kembali dari tab saat ini yang ditutup ke tab yang terakhir aktif",
+    "problemTitle": "Tab di sebelahnya belum tentu tab yang baru Anda buka",
+    "problemText": "Saat Anda menutup tab, Chrome bisa memilih tab berikutnya berdasarkan urutan di strip tab, bukan berdasarkan jejak Anda barusan. Akibatnya, harapan sederhana bahwa menutup halaman saat ini akan membawa Anda kembali ke halaman yang baru saja dibaca bisa meleset.",
+    "stripLabel": "Urutan strip tab",
+    "stripHeading": "A · B · C",
+    "stripText": "Setelah berpindah dari A ke C, tab di sebelah C adalah B.",
+    "historyLabel": "Riwayat Anda yang sebenarnya",
+    "historyHeading": "A → C → tutup",
+    "historyText": "Last Tab Focus kembali ke A, karena A adalah tab yang terakhir aktif.",
+    "howTitle": "Satu perilaku, tiga contoh",
+    "howText": "Ekstensi ini hanya mengubah fokus setelah tab saat ini ditutup. Tidak ada pop-up atau layar setelan tambahan.",
+    "shot1Alt": "Perilaku dasar: menutup tab dan kembali",
+    "shot1Title": "Tutup dan kembali",
+    "shot1Steps": [
+      "Gunakan tab A.",
+      "Pindah ke tab B.",
+      "Tutup B dengan <kbd>Ctrl</kbd>+<kbd>W</kbd> atau <kbd>Command</kbd>+<kbd>W</kbd>.",
+      "Chrome kembali ke A."
+    ],
+    "shot2Alt": "Kembali berdasarkan riwayat penggunaan, bukan urutan tab di sebelahnya",
+    "shot2Title": "Urutan penggunaan, bukan posisi tab",
+    "shot2Text": "Gunakan A, pindah ke C, lalu tutup C. Fokus kembali ke A, bukan ke tab B di sebelahnya.",
+    "shot3Alt": "Menelusuri mundur riwayat fokus tab saat menutup beberapa tab",
+    "shot3Title": "Menutup beberapa tab",
+    "shot3Text": "Setelah menggunakan A → B → C, menutup C akan kembali ke B. Menutup B kemudian kembali ke A.",
+    "scopeTitle": "Tidak membuka kembali tab yang ditutup",
+    "scopeText": "Membuka kembali tab yang ditutup berarti memunculkan lagi halaman yang sudah ditutup. Last Tab Focus melakukan hal yang lebih sempit: memilih tab yang masih terbuka mana yang mendapat fokus setelah tab saat ini ditutup.",
+    "sameWindowTitle": "Di jendela Chrome yang sama",
+    "sameWindowText": "Riwayat fokus disimpan terpisah untuk setiap jendela, jadi ekstensi ini tidak melompat ke jendela Chrome lain.",
+    "notManagerTitle": "Bukan pengelola tab",
+    "notManagerText": "Tidak ada grup tab, panel samping, pengelola sesi, ruang kerja tersimpan, akun, atau layanan sinkronisasi.",
+    "privacyTitle": "Lokal dan sengaja dibuat kecil",
+    "privacyText": "Riwayat fokus tab tetap berada di penyimpanan sesi Chrome dan hanya digunakan untuk memilih tab sebelumnya yang masih terbuka.",
+    "noAnalyticsTitle": "Tanpa analitik",
+    "noAnalyticsText": "Tidak ada skrip pelacakan, cookie, atau analitik penggunaan.",
+    "noExternalTitle": "Tanpa komunikasi eksternal",
+    "noExternalText": "Tidak ada panggilan API, layanan jarak jauh, atau permintaan font eksternal.",
+    "noSendTitle": "Tidak ada data penjelajahan yang dikirim",
+    "noSendText": "Riwayat tab Anda tidak dikirim ke mana pun.",
+    "faqTitle": "Pertanyaan umum",
+    "faq": [
+      {
+        "q": "Bagaimana cara mencobanya setelah dipasang?",
+        "a": "Buka dua tab, beralih dari A ke B, lalu tutup B. Jika Anda kembali ke A, ekstensi sudah berfungsi. Anda tidak perlu mengklik ikon ekstensi atau membuka layar setelan."
+      },
+      {
+        "q": "Apakah urutan tab saya diingat setelah Chrome dimulai ulang?",
+        "a": "Tidak. Urutan direset saat Chrome dimulai ulang. Beralihlah di antara tab untuk membuat riwayat baru. Menonaktifkan atau memperbarui ekstensi juga mereset urutan ini."
+      },
+      {
+        "q": "Mengapa saya kembali ke tab yang berbeda dari yang saya harapkan?",
+        "a": "Jika belum ada tab sebelumnya dalam riwayat, misalnya tepat setelah pemasangan, Chrome memilih tab berikutnya seperti biasa. Coba beralih di antara dua tab di jendela yang sama, lalu tutup tab saat ini. Jika masalah berlanjut, silakan hubungi kami melalui cara di bawah."
+      },
+      {
+        "q": "Bagaimana cara melaporkan masalah?",
+        "a": "<a href=\"{bugReportUrl}\">Laporkan bug di GitHub</a> dengan menyertakan versi Chrome, versi ekstensi, sistem operasi, urutan Anda berpindah tab, dan apa yang terjadi saat Anda menutup tab. Anda bisa menyebut tab sebagai A, B, dan C; konten halaman dan URL tidak diperlukan. Jika tidak menggunakan GitHub, Anda bisa <a href=\"{mailUrl}\">mengirim email</a>."
+      },
+      {
+        "q": "Apakah ekstensi ini memulihkan tab yang sudah saya tutup?",
+        "a": "Tidak. Gunakan perintah buka kembali tab yang ditutup di Chrome untuk itu. Last Tab Focus memilih tab yang masih terbuka setelah tab saat ini ditutup."
+      },
+      {
+        "q": "Apakah berfungsi dengan Ctrl+W dan Command+W?",
+        "a": "Ya. Ekstensi ini merespons saat Chrome menutup tab saat ini, baik Anda menggunakan Ctrl+W di Windows/Linux, Command+W di macOS, tombol tutup pada tab, maupun cara menutup standar lainnya."
+      },
+      {
+        "q": "Apakah ekstensi ini berpindah antarjendela Chrome?",
+        "a": "Tidak. Ekstensi ini kembali ke tab yang terakhir aktif di jendela yang sama."
+      },
+      {
+        "q": "Apakah ekstensi ini mengumpulkan data?",
+        "a": "Tidak. Tidak ada analitik, pelacakan, akun, komunikasi eksternal, atau pengiriman data penjelajahan. Lihat kebijakan privasi untuk cakupan lengkapnya."
+      }
+    ],
+    "footerText": "Ekstensi Chrome open source oleh sakataka.",
+    "footerNavLabel": "Kaki halaman",
+    "privacyPolicy": "Kebijakan privasi",
+    "languagesNavLabel": "Bahasa situs web"
+  },
+  "source": {
+    "messages": "826a9f964563",
+    "store": "8896d62a9eb7",
+    "site": "f932ca8ea7a5"
+  }
+}

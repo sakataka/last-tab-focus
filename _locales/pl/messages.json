@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Last Tab Focus - Poprzednia karta po zamknięciu",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Zamknij kartę i wróć do ostatnio używanej karty w tym samym oknie Chrome. Nie wymaga konfiguracji.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  }
+}

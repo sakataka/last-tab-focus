@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Last Tab Focus - العودة إلى علامة التبويب السابقة عند الإغلاق",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "أغلِق علامة التبويب لتعود إلى التي كنت تستخدمها قبلها مباشرةً في نافذة Chrome نفسها. لا حاجة إلى أي إعداد.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  }
+}

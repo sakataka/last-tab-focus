@@ -1,0 +1,111 @@
+{
+  "locale": "it",
+  "nativeName": "Italiano",
+  "extensionName": "Last Tab Focus - Torna alla scheda precedente",
+  "extensionDescription": "Chiudi una scheda e torna a quella che stavi usando prima nella stessa finestra di Chrome. Non serve configurare nulla.",
+  "storeDescription": [
+    "Hai finito di leggere una pagina o di controllare un link? Chiudi la scheda e torna a quella che stavi usando prima. Last Tab Focus ricorda l’ordine in cui usi le schede in ogni finestra di Chrome. Non serve configurare nulla.",
+    "Usa Chrome come sempre. Chiudi la scheda attuale con il pulsante di chiusura, con Ctrl+W su Windows/Linux o con Command+W su Mac: tornerai all’ultima scheda usata che è ancora aperta nella stessa finestra.",
+    "Per esempio, con le schede A, B e C aperte, passa da A a C e chiudi C: tornerai ad A. Se le usi nell’ordine A → B → C, chiudendo C torni a B e chiudendo B torni ad A.",
+    "Per provarla dopo l’installazione, passa da una scheda all’altra e chiudi quella attuale. Non occorre aprire popup o schermate di impostazioni.",
+    "L’ordine di utilizzo delle schede rimane nel browser solo per la sessione corrente e viene azzerato al riavvio di Chrome. Se non c’è una scheda precedente a cui tornare, Chrome sceglie la scheda successiva come al solito. L’estensione non riapre le schede già chiuse.",
+    "Richiede solo l’autorizzazione storage e non legge indirizzi, titoli o contenuti delle pagine. Nessuna analisi dell’utilizzo, nessun tracciamento e nessuna connessione a servizi esterni. I dati di navigazione non vengono inviati da nessuna parte.",
+    "Trovi le istruzioni e le risposte alle domande frequenti sul sito. Per segnalare un problema, usa GitHub:\n{siteUrl}\n{issuesUrl}"
+  ],
+  "site": {
+    "title": "Last Tab Focus – Torna alla scheda precedente di Chrome quando chiudi una scheda",
+    "metaDescription": "Chiudi la scheda attuale di Chrome e torna a quella che usavi subito prima nella stessa finestra. La posizione delle schede non conta e le schede chiuse non vengono riaperte.",
+    "ogTitle": "Last Tab Focus – Torna alla scheda precedente",
+    "ogDescription": "Torna alla scheda di Chrome usata in precedenza dopo aver chiuso quella attuale.",
+    "ldDescription": "Chiudi la scheda attuale di Chrome e torna a quella usata in precedenza nella stessa finestra.",
+    "skipLink": "Vai al contenuto",
+    "languagesLink": "Lingue",
+    "h1": "Torna alla scheda di Chrome usata in precedenza quando chiudi quella attuale",
+    "lede": "Hai finito di leggere una pagina o di controllare un link? Chiudi la scheda e torna a quella che stavi usando prima. Installa Last Tab Focus e naviga come sempre. Non serve configurare nulla.",
+    "installButton": "Installa dal Chrome Web Store",
+    "sourceButton": "Vedi il codice sorgente su GitHub",
+    "introAlt": "Chrome torna dalla scheda chiusa alla scheda usata in precedenza",
+    "problemTitle": "La scheda accanto non è sempre quella da cui arrivi",
+    "problemText": "Quando chiudi una scheda, Chrome può scegliere la successiva in base all’ordine nella barra delle schede invece che al percorso che hai appena seguito. Così salta l’aspettativa più semplice: chiudere la pagina attuale e tornare a quella che stavi leggendo.",
+    "stripLabel": "Ordine nella barra delle schede",
+    "stripHeading": "A · B · C",
+    "stripText": "Dopo essere passato da A a C, la scheda accanto è B.",
+    "historyLabel": "La tua cronologia reale",
+    "historyHeading": "A → C → chiudi",
+    "historyText": "Last Tab Focus torna ad A, perché A era la scheda usata in precedenza.",
+    "howTitle": "Un solo comportamento, in tre esempi",
+    "howText": "L’estensione cambia la scheda attiva solo dopo la chiusura di quella attuale. Non aggiunge popup né schermate di impostazioni.",
+    "shot1Alt": "Comportamento di base: chiudi e torna indietro",
+    "shot1Title": "Chiudi e torna indietro",
+    "shot1Steps": [
+      "Usa la scheda A.",
+      "Passa alla scheda B.",
+      "Chiudi B con <kbd>Ctrl</kbd>+<kbd>W</kbd> o <kbd>Command</kbd>+<kbd>W</kbd>.",
+      "Chrome torna ad A."
+    ],
+    "shot2Alt": "Ritorno in base alla cronologia di utilizzo invece che all’ordine delle schede vicine",
+    "shot2Title": "Ordine di utilizzo, non posizione",
+    "shot2Text": "Usa A, passa a C e chiudi C. Torni ad A invece che alla scheda accanto, B.",
+    "shot3Alt": "Ripercorrere la cronologia delle schede chiudendone più di una",
+    "shot3Title": "Chiudi più schede",
+    "shot3Text": "Dopo aver usato A → B → C, chiudendo C torni a B. Chiudendo poi B torni ad A.",
+    "scopeTitle": "Non riapre le schede chiuse",
+    "scopeText": "Riaprire una scheda chiusa riporta indietro la pagina chiusa. Last Tab Focus fa qualcosa di più limitato: sceglie quale scheda già aperta diventa attiva dopo la chiusura di quella attuale.",
+    "sameWindowTitle": "Stessa finestra di Chrome",
+    "sameWindowText": "La cronologia delle schede è separata per ogni finestra, quindi l’estensione non salta a un’altra finestra di Chrome.",
+    "notManagerTitle": "Non è un gestore di schede",
+    "notManagerText": "Niente gruppi di schede, pannello laterale, gestione delle sessioni, spazi di lavoro salvati, account o sincronizzazione.",
+    "privacyTitle": "Locale e volutamente minima",
+    "privacyText": "La cronologia delle schede resta nello spazio di archiviazione della sessione di Chrome e serve solo a scegliere la scheda precedente ancora aperta.",
+    "noAnalyticsTitle": "Nessuna analisi",
+    "noAnalyticsText": "Nessuno script di tracciamento, cookie o analisi dell’utilizzo.",
+    "noExternalTitle": "Nessuna comunicazione esterna",
+    "noExternalText": "Nessuna chiamata API, servizio remoto o caricamento di font esterni.",
+    "noSendTitle": "Nessun invio dei dati di navigazione",
+    "noSendText": "La cronologia delle tue schede non viene trasmessa da nessuna parte.",
+    "faqTitle": "Domande frequenti",
+    "faq": [
+      {
+        "q": "Come la provo dopo l’installazione?",
+        "a": "Apri due schede, passa da A a B e chiudi B. Se torni ad A, funziona. Non serve fare clic sull’icona dell’estensione né aprire una schermata di impostazioni."
+      },
+      {
+        "q": "Ricorda l’ordine delle schede dopo il riavvio di Chrome?",
+        "a": "No. L’ordine viene azzerato al riavvio di Chrome. Passa da una scheda all’altra per creare una nuova cronologia. Anche disattivare o aggiornare l’estensione la azzera."
+      },
+      {
+        "q": "Perché sono tornato a una scheda diversa da quella che mi aspettavo?",
+        "a": "Se nella cronologia non c’è una scheda precedente, per esempio subito dopo l’installazione, Chrome sceglie la scheda successiva come al solito. Prova a passare da una scheda all’altra nella stessa finestra e poi chiudi quella attuale. Se il problema persiste, contattaci tramite i link qui sotto."
+      },
+      {
+        "q": "Come posso segnalare un problema?",
+        "a": "<a href=\"{bugReportUrl}\">Segnala un bug su GitHub</a> indicando la versione di Chrome, la versione dell’estensione, il sistema operativo, l’ordine in cui sei passato da una scheda all’altra e cosa è successo quando ne hai chiusa una. Puoi chiamare le schede A, B e C; non servono contenuti delle pagine o URL. Se non usi GitHub, puoi <a href=\"{mailUrl}\">inviare un’email</a>."
+      },
+      {
+        "q": "Ripristina una scheda che ho già chiuso?",
+        "a": "No. Per questo usa il comando di Chrome per riaprire la scheda chiusa. Last Tab Focus sceglie una scheda ancora aperta dopo la chiusura di quella attuale."
+      },
+      {
+        "q": "Funziona con Ctrl+W e Command+W?",
+        "a": "Sì. Interviene quando Chrome chiude la scheda attuale, sia con Ctrl+W su Windows/Linux, sia con Command+W su macOS, con il pulsante di chiusura della scheda o con un altro metodo standard di chiusura."
+      },
+      {
+        "q": "Si sposta tra finestre di Chrome diverse?",
+        "a": "No. Torna alla scheda usata in precedenza nella stessa finestra."
+      },
+      {
+        "q": "Raccoglie dati?",
+        "a": "No. Nessuna analisi, tracciamento, account, comunicazione esterna o trasmissione dei dati di navigazione. Consulta l’informativa sulla privacy per i dettagli."
+      }
+    ],
+    "footerText": "Estensione di Chrome open source creata da sakataka.",
+    "footerNavLabel": "Piè di pagina",
+    "privacyPolicy": "Informativa sulla privacy",
+    "languagesNavLabel": "Lingue del sito"
+  },
+  "source": {
+    "messages": "826a9f964563",
+    "store": "8896d62a9eb7",
+    "site": "f932ca8ea7a5"
+  }
+}

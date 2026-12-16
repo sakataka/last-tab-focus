@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Last Tab Focus - Kapatınca son kullanılan sekmeye dön",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Bir sekmeyi kapatınca aynı Chrome penceresinde az önce kullandığınız sekmeye dönün. Ayar gerekmez.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  }
+}

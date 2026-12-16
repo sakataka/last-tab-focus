@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Last Tab Focus - Terug naar het vorige tabblad bij sluiten",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Sluit een tabblad en ga terug naar het tabblad dat je net gebruikte, in hetzelfde Chrome-venster. Je hoeft niets in te stellen.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  }
+}

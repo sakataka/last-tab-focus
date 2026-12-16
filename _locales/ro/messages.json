@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Last Tab Focus - Înapoi la fila anterioară",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Închide fila curentă și revino la cea pe care o foloseai chiar înainte în aceeași fereastră Chrome. Nu necesită nicio configurare.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  }
+}

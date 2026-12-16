@@ -1,0 +1,106 @@
+{
+  "locale": "en",
+  "nativeName": "English",
+  "extensionName": "Last Tab Focus - Previous Tab on Close",
+  "extensionDescription": "Close a tab and return to the one you were just using in the same Chrome window. No setup needed.",
+  "storeDescription": [
+    "Finished checking a link or reading a search result? Close the tab and return to the one you were just using. Last Tab Focus remembers the order you visit tabs in each Chrome window. There is nothing to set up.",
+    "Use Chrome as usual. Close the current tab with its close button, Ctrl+W on Windows/Linux, or Command+W on Mac. The most recently used tab that is still open in the same window becomes active.",
+    "For example, with tabs A, B and C open, switch from A to C and close C: you return to A. If you visit A → B → C, closing C takes you to B, and closing B takes you to A.",
+    "To try it after installing, switch between two tabs and close the current one. No popup or settings screen is needed.",
+    "Your tab order stays in your browser for the current session. It is not kept when you restart Chrome. If there is no earlier tab to return to, Chrome chooses the next tab as usual. This extension does not reopen closed tabs.",
+    "It needs only the storage permission and does not read page addresses, titles, or content. No analytics, tracking, or external connections. No browsing data is sent anywhere.",
+    "Questions or problems? Visit the website for help, or report an issue on GitHub:\n{siteUrl}\n{issuesUrl}"
+  ],
+  "site": {
+    "title": "Last Tab Focus – Return to the Previous Chrome Tab on Close",
+    "metaDescription": "Close the current Chrome tab and return to the previously active tab in the same window—not the neighboring tab and not a reopened closed tab.",
+    "ogTitle": "Last Tab Focus – Previous Tab on Close",
+    "ogDescription": "Return to the previously active Chrome tab after closing the current tab.",
+    "ldDescription": "Close the current Chrome tab and return to the previously active tab in the same window.",
+    "skipLink": "Skip to content",
+    "languagesLink": "Languages",
+    "h1": "Return to the previously active Chrome tab after closing the current tab",
+    "lede": "Finished checking a link or reading a search result? Close the tab and return to the one you were just using. Install Last Tab Focus and browse as usual. There is nothing to set up.",
+    "installButton": "Install from Chrome Web Store",
+    "sourceButton": "View source on GitHub",
+    "introAlt": "Chrome returning from the closed current tab to the previously active tab",
+    "problemTitle": "The tab beside it is not always the tab you came from",
+    "problemText": "When you close a tab, Chrome’s next selection can follow the tab strip rather than your recent path. That can break the simple expectation that closing the current page takes you back to what you were just reading.",
+    "stripLabel": "Tab-strip order",
+    "stripHeading": "A · B · C",
+    "stripText": "After moving from A to C, the neighboring tab is B.",
+    "historyLabel": "Your actual history",
+    "historyHeading": "A → C → close",
+    "historyText": "Last Tab Focus returns to A, because A was the previously active tab.",
+    "howTitle": "One behavior, shown three ways",
+    "howText": "The extension changes focus only after the current tab closes. It does not add a popup or settings screen.",
+    "shot1Alt": "Basic close and return behavior",
+    "shot1Title": "Close and go back",
+    "shot1Steps": [
+      "Use tab A.",
+      "Move to tab B.",
+      "Close B with <kbd>Ctrl</kbd>+<kbd>W</kbd> or <kbd>Command</kbd>+<kbd>W</kbd>.",
+      "Chrome returns to A."
+    ],
+    "shot2Alt": "Returning by usage history instead of neighboring tab order",
+    "shot2Title": "History, not adjacency",
+    "shot2Text": "Use A, move to C, then close C. The focus returns to A instead of the neighboring tab B.",
+    "shot3Alt": "Walking back through tab focus history while closing multiple tabs",
+    "shot3Title": "Close several tabs",
+    "shot3Text": "After using A → B → C, closing C returns to B. Closing B then returns to A.",
+    "scopeTitle": "It does not reopen closed tabs",
+    "scopeText": "Reopening a closed tab brings the closed page back. Last Tab Focus does something narrower: it chooses which already-open tab receives focus after the current tab closes.",
+    "sameWindowTitle": "Same Chrome window",
+    "sameWindowText": "Focus history is kept separately for each window, so the extension does not jump to another Chrome window.",
+    "notManagerTitle": "Not a tab manager",
+    "notManagerText": "No tab groups, side panel, session manager, saved workspace, account, or sync service.",
+    "privacyTitle": "Local and deliberately small",
+    "privacyText": "Tab focus history stays in Chrome’s session storage and is used only to select the previous open tab.",
+    "noAnalyticsTitle": "No analytics",
+    "noAnalyticsText": "No tracking script, cookie, or usage analytics.",
+    "noExternalTitle": "No external communication",
+    "noExternalText": "No API calls, remote service, or external font request.",
+    "noSendTitle": "No browsing data sent",
+    "noSendText": "Your tab history is not transmitted anywhere.",
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "How do I try it after installing?",
+        "a": "Open two tabs, switch from A to B, then close B. If you return to A, it is working. You do not need to click the extension icon or open a settings screen."
+      },
+      {
+        "q": "Does it remember my tab order after restarting Chrome?",
+        "a": "No. The order resets when Chrome restarts. Switch between tabs to build a new history. Disabling or updating the extension also resets it."
+      },
+      {
+        "q": "Why did it return to a different tab than I expected?",
+        "a": "If there is no earlier tab in its history, such as just after installation, Chrome chooses the next tab as usual. Try switching between two tabs in the same window, then close the current one. If the problem continues, please get in touch below."
+      },
+      {
+        "q": "How can I report a problem?",
+        "a": "<a href=\"{bugReportUrl}\">Report a bug on GitHub</a> with your Chrome version, extension version, operating system, the order you switched tabs, and what happened when you closed one. You can label tabs A, B and C; page contents and URLs are not needed. If you do not use GitHub, you can <a href=\"{mailUrl}\">send an email</a>."
+      },
+      {
+        "q": "Does it restore a tab I already closed?",
+        "a": "No. Use Chrome’s reopen-closed-tab command for that. Last Tab Focus selects a still-open tab after the current tab closes."
+      },
+      {
+        "q": "Does it work with Ctrl+W and Command+W?",
+        "a": "Yes. It responds when Chrome closes the current tab, whether you use Ctrl+W on Windows/Linux, Command+W on macOS, the tab’s close button, or another standard close action."
+      },
+      {
+        "q": "Does it move between Chrome windows?",
+        "a": "No. It returns to the previously active tab in the same window."
+      },
+      {
+        "q": "Does it collect data?",
+        "a": "No. There is no analytics, tracking, account, external communication, or browsing-data transmission. See the privacy policy for the exact scope."
+      }
+    ],
+    "footerText": "Open-source Chrome extension by sakataka.",
+    "footerNavLabel": "Footer",
+    "privacyPolicy": "Privacy policy",
+    "languagesNavLabel": "Website languages"
+  }
+}

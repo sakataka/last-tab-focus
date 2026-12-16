@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Last Tab Focus - Предишният раздел при затваряне",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Затворете раздела и се върнете към този, който сте използвали непосредствено преди него в същия прозорец на Chrome. Без настройки.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  }
+}

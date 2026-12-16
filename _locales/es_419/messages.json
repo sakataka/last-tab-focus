@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Last Tab Focus - Regresar a la pestaña anterior",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Cierra una pestaña y regresa a la que estabas usando justo antes en la misma ventana de Chrome. No requiere configuración.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  }
+}

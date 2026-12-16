@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Last Tab Focus - ปิดแท็บแล้วกลับไปแท็บก่อนหน้า",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "ปิดแท็บแล้วกลับไปยังแท็บที่คุณเพิ่งใช้ก่อนหน้าในหน้าต่าง Chrome เดียวกัน ไม่ต้องตั้งค่าใดๆ",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  }
+}

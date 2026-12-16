@@ -1,0 +1,111 @@
+{
+  "locale": "zh_CN",
+  "nativeName": "简体中文",
+  "extensionName": "Last Tab Focus - 关闭当前标签页后回到上次使用的标签页",
+  "extensionDescription": "关闭标签页，回到同一 Chrome 窗口中刚才浏览的标签页。无需设置，安装后即可使用。",
+  "storeDescription": [
+    "查完资料、看完链接里的内容，关掉标签页，就能回到之前使用的标签页。Last Tab Focus 会记住每个 Chrome 窗口中标签页的使用顺序，无需设置。",
+    "照常使用 Chrome 即可。点击标签页的关闭按钮，或按 Ctrl+W（Windows/Linux）、Command+W（Mac）关闭当前标签页，就会切换到同一窗口中最近使用过且仍然打开的标签页。",
+    "例如，打开了 A、B、C 三个标签页，从 A 切换到 C 后关闭 C，就会回到 A。如果按 A → B → C 的顺序浏览，关闭 C 会回到 B，再关闭 B 则回到 A。",
+    "安装后，可以先在两个标签页之间切换，再关闭当前标签页，试试效果。不用打开扩展弹窗或设置页面。",
+    "标签页的使用顺序只保存在浏览器内，重启 Chrome 后会清空。如果没有可切换回去的标签页，Chrome 会按原来的方式选择下一个标签页。本扩展程序不会重新打开已关闭的标签页。",
+    "仅需要 storage 权限，不读取网页地址、标题或内容。不做使用情况分析，不跟踪用户，不连接外部服务，也不发送浏览数据。",
+    "使用说明和常见问题请见官网；遇到问题可在 GitHub 反馈：\n{siteUrl}\n{issuesUrl}"
+  ],
+  "site": {
+    "title": "Last Tab Focus – 关闭 Chrome 标签页后回到上次使用的标签页",
+    "metaDescription": "关闭当前 Chrome 标签页后，回到同一窗口中刚才使用的标签页——不是旁边的标签页，也不是重新打开已关闭的标签页。",
+    "ogTitle": "Last Tab Focus – 关闭后回到上个标签页",
+    "ogDescription": "关闭当前标签页后，回到刚才使用的 Chrome 标签页。",
+    "ldDescription": "关闭当前 Chrome 标签页后，回到同一窗口中刚才使用的标签页。",
+    "skipLink": "跳到正文",
+    "languagesLink": "语言",
+    "h1": "关闭当前标签页后，回到刚才使用的 Chrome 标签页",
+    "lede": "查完资料、看完链接里的内容，关掉标签页，就能回到刚才浏览的页面。安装 Last Tab Focus 后照常浏览即可，无需设置。",
+    "installButton": "从 Chrome 网上应用店添加",
+    "sourceButton": "在 GitHub 上查看源代码",
+    "introAlt": "Chrome 关闭当前标签页后回到刚才使用的标签页",
+    "problemTitle": "旁边的标签页，不一定是你刚才看的那个",
+    "problemText": "关闭标签页时，Chrome 可能会按标签栏的排列选择下一个标签页，而不是按你最近的浏览路径。这样一来，“关掉当前页面就回到刚才看的内容”这个简单的预期就落空了。",
+    "stripLabel": "标签栏顺序",
+    "stripHeading": "A · B · C",
+    "stripText": "从 A 切换到 C 后，C 旁边的是 B。",
+    "historyLabel": "实际使用记录",
+    "historyHeading": "A → C → 关闭",
+    "historyText": "Last Tab Focus 会回到 A，因为 A 是刚才使用的标签页。",
+    "howTitle": "一个功能，三个示例",
+    "howText": "本扩展程序只在当前标签页关闭后改变焦点，不添加弹窗或设置页面。",
+    "shot1Alt": "关闭标签页后回到刚才的标签页的基本操作",
+    "shot1Title": "关闭并返回",
+    "shot1Steps": [
+      "使用标签页 A。",
+      "切换到标签页 B。",
+      "按 <kbd>Ctrl</kbd>+<kbd>W</kbd> 或 <kbd>Command</kbd>+<kbd>W</kbd> 关闭 B。",
+      "Chrome 回到 A。"
+    ],
+    "shot2Alt": "按使用记录而不是标签页相邻顺序返回",
+    "shot2Title": "按使用顺序，不按标签页位置",
+    "shot2Text": "使用 A 后切换到 C，再关闭 C，会回到 A，而不是旁边的 B。",
+    "shot3Alt": "连续关闭多个标签页时沿使用记录依次返回",
+    "shot3Title": "连续关闭多个标签页",
+    "shot3Text": "按 A → B → C 的顺序使用后，关闭 C 会回到 B，再关闭 B 则回到 A。",
+    "scopeTitle": "不会重新打开已关闭的标签页",
+    "scopeText": "重新打开已关闭的标签页，是把关掉的页面找回来。Last Tab Focus 做的事更简单：当前标签页关闭后，决定由哪个仍然打开的标签页获得焦点。",
+    "sameWindowTitle": "仅限同一 Chrome 窗口",
+    "sameWindowText": "每个窗口的使用记录分开保存，因此不会跳到另一个 Chrome 窗口。",
+    "notManagerTitle": "不是标签页管理工具",
+    "notManagerText": "没有标签页分组、侧边栏、会话管理、工作区保存、账号或同步服务。",
+    "privacyTitle": "本地运行，功能精简",
+    "privacyText": "标签页的使用记录保存在 Chrome 的会话存储中，只用于选择刚才使用的、仍然打开的标签页。",
+    "noAnalyticsTitle": "无统计分析",
+    "noAnalyticsText": "没有跟踪脚本、Cookie 或使用情况统计。",
+    "noExternalTitle": "无外部通信",
+    "noExternalText": "不调用 API，不连接远程服务，也不加载外部字体。",
+    "noSendTitle": "不发送浏览数据",
+    "noSendText": "你的标签页使用记录不会发送到任何地方。",
+    "faqTitle": "常见问题",
+    "faq": [
+      {
+        "q": "安装后怎么试用？",
+        "a": "打开两个标签页，从 A 切换到 B，然后关闭 B。如果回到了 A，就说明已经生效。不需要点击扩展程序图标，也不需要打开设置页面。"
+      },
+      {
+        "q": "重启 Chrome 后还会记得标签页的使用顺序吗？",
+        "a": "不会。重启 Chrome 后顺序会清空，之后切换标签页会重新开始记录。停用或更新扩展程序后也会清空。"
+      },
+      {
+        "q": "为什么回到的标签页和预期的不一样？",
+        "a": "如果使用记录中没有可返回的标签页（例如刚安装后），Chrome 会按原来的方式选择下一个标签页。请先在同一窗口中的两个标签页之间切换，再关闭当前标签页。如果问题仍然存在，请通过下方方式联系。"
+      },
+      {
+        "q": "如何反馈问题？",
+        "a": "请<a href=\"{bugReportUrl}\">在 GitHub 上报告问题</a>，并附上 Chrome 版本、扩展程序版本、操作系统、切换标签页的顺序，以及关闭标签页后实际发生了什么。可以用 A、B、C 来指代标签页，不需要提供网页内容或网址。如果不使用 GitHub，也可以<a href=\"{mailUrl}\">发送电子邮件</a>。"
+      },
+      {
+        "q": "会恢复已经关闭的标签页吗？",
+        "a": "不会。如需恢复，请使用 Chrome 的“重新打开关闭的标签页”功能。Last Tab Focus 只在当前标签页关闭后，选择一个仍然打开的标签页。"
+      },
+      {
+        "q": "按 Ctrl+W 和 Command+W 都有效吗？",
+        "a": "有效。无论是 Windows/Linux 上的 Ctrl+W、macOS 上的 Command+W、标签页的关闭按钮，还是其他常规关闭方式，只要 Chrome 关闭了当前标签页，就会生效。"
+      },
+      {
+        "q": "会在不同的 Chrome 窗口之间切换吗？",
+        "a": "不会。只会回到同一窗口中刚才使用的标签页。"
+      },
+      {
+        "q": "会收集数据吗？",
+        "a": "不会。没有统计分析、跟踪、账号、外部通信，也不发送浏览数据。具体范围请参阅隐私权政策。"
+      }
+    ],
+    "footerText": "由 sakataka 开发的开源 Chrome 扩展程序。",
+    "footerNavLabel": "页脚",
+    "privacyPolicy": "隐私权政策",
+    "languagesNavLabel": "网站语言"
+  },
+  "source": {
+    "messages": "826a9f964563",
+    "store": "8896d62a9eb7",
+    "site": "f932ca8ea7a5"
+  }
+}

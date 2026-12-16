@@ -1,0 +1,111 @@
+{
+  "locale": "vi",
+  "nativeName": "Tiếng Việt",
+  "extensionName": "Last Tab Focus - Đóng thẻ, quay lại thẻ dùng ngay trước đó",
+  "extensionDescription": "Đóng một thẻ và quay lại thẻ bạn vừa dùng trước đó trong cùng cửa sổ Chrome. Không cần thiết lập.",
+  "storeDescription": [
+    "Đã xem xong một đường liên kết hay một kết quả tìm kiếm? Hãy đóng thẻ để quay lại thẻ bạn dùng ngay trước đó. Last Tab Focus ghi nhớ thứ tự bạn dùng các thẻ trong từng cửa sổ Chrome. Bạn không cần thiết lập gì.",
+    "Cứ dùng Chrome như bình thường. Khi bạn đóng thẻ hiện tại bằng nút đóng trên thẻ, Ctrl+W trên Windows/Linux hoặc Command+W trên Mac, bạn sẽ quay lại thẻ được dùng gần đây nhất trong số các thẻ còn mở ở cùng cửa sổ.",
+    "Ví dụ, khi đang mở ba thẻ A, B và C, nếu bạn chuyển từ A sang C rồi đóng C, bạn sẽ quay lại A. Nếu bạn dùng lần lượt A → B → C, đóng C sẽ đưa bạn về B, rồi đóng B sẽ đưa bạn về A.",
+    "Để thử sau khi cài đặt, hãy chuyển qua lại giữa hai thẻ rồi đóng thẻ hiện tại. Không cần cửa sổ bật lên hay màn hình cài đặt.",
+    "Thứ tự sử dụng thẻ chỉ được lưu trong trình duyệt cho phiên hiện tại và sẽ bị xóa khi bạn khởi động lại Chrome. Nếu không có thẻ nào trước đó để quay lại, Chrome sẽ chọn thẻ tiếp theo như bình thường. Tiện ích này không mở lại các thẻ đã đóng.",
+    "Tiện ích chỉ cần quyền storage và không đọc địa chỉ, tiêu đề hay nội dung trang. Không phân tích, không theo dõi, không kết nối bên ngoài. Không gửi dữ liệu duyệt web đi đâu cả.",
+    "Có câu hỏi hoặc gặp sự cố? Hãy xem trang web để được hướng dẫn, hoặc báo cáo sự cố trên GitHub:\n{siteUrl}\n{issuesUrl}"
+  ],
+  "site": {
+    "title": "Last Tab Focus – Quay lại thẻ Chrome đã dùng ngay trước đó khi đóng thẻ",
+    "metaDescription": "Đóng thẻ Chrome hiện tại và quay lại thẻ bạn vừa dùng trước đó trong cùng cửa sổ — không phải thẻ bên cạnh, cũng không phải mở lại thẻ đã đóng.",
+    "ogTitle": "Last Tab Focus – Đóng thẻ, quay lại thẻ vừa dùng",
+    "ogDescription": "Quay lại thẻ Chrome bạn vừa dùng trước đó sau khi đóng thẻ hiện tại.",
+    "ldDescription": "Đóng thẻ Chrome hiện tại và quay lại thẻ bạn vừa dùng trước đó trong cùng cửa sổ.",
+    "skipLink": "Chuyển đến nội dung",
+    "languagesLink": "Ngôn ngữ",
+    "h1": "Đóng thẻ hiện tại để quay lại thẻ Chrome bạn dùng ngay trước đó",
+    "lede": "Đã xem xong một đường liên kết hay một kết quả tìm kiếm? Hãy đóng thẻ để quay lại thẻ bạn vừa dùng. Cài đặt Last Tab Focus rồi duyệt web như bình thường. Bạn không cần thiết lập gì.",
+    "installButton": "Cài đặt từ Cửa hàng Chrome trực tuyến",
+    "sourceButton": "Xem mã nguồn trên GitHub",
+    "introAlt": "Chrome quay lại thẻ vừa dùng trước đó sau khi đóng thẻ hiện tại",
+    "problemTitle": "Thẻ bên cạnh chưa chắc là thẻ bạn vừa dùng",
+    "problemText": "Khi bạn đóng một thẻ, Chrome có thể chọn thẻ tiếp theo theo vị trí trên dải thẻ thay vì theo thứ tự bạn vừa dùng. Điều đó đi ngược lại mong đợi đơn giản: đóng trang hiện tại thì quay về trang mình vừa đọc.",
+    "stripLabel": "Thứ tự trên dải thẻ",
+    "stripHeading": "A · B · C",
+    "stripText": "Sau khi chuyển từ A sang C, thẻ bên cạnh C là B.",
+    "historyLabel": "Lịch sử sử dụng thực tế",
+    "historyHeading": "A → C → đóng",
+    "historyText": "Last Tab Focus quay lại A, vì A là thẻ bạn dùng ngay trước đó.",
+    "howTitle": "Một hành vi, ba ví dụ",
+    "howText": "Tiện ích chỉ thay đổi tiêu điểm sau khi thẻ hiện tại đóng. Không có cửa sổ bật lên hay màn hình cài đặt.",
+    "shot1Alt": "Hành vi cơ bản: đóng thẻ và quay lại thẻ trước đó",
+    "shot1Title": "Đóng và quay lại",
+    "shot1Steps": [
+      "Dùng thẻ A.",
+      "Chuyển sang thẻ B.",
+      "Đóng B bằng <kbd>Ctrl</kbd>+<kbd>W</kbd> hoặc <kbd>Command</kbd>+<kbd>W</kbd>.",
+      "Chrome quay lại A."
+    ],
+    "shot2Alt": "Quay lại theo lịch sử sử dụng thay vì theo thẻ bên cạnh",
+    "shot2Title": "Theo thứ tự sử dụng, không theo vị trí",
+    "shot2Text": "Dùng A, chuyển sang C, rồi đóng C. Tiêu điểm quay lại A chứ không sang thẻ B bên cạnh.",
+    "shot3Alt": "Lần ngược lịch sử sử dụng thẻ khi đóng nhiều thẻ liên tiếp",
+    "shot3Title": "Đóng nhiều thẻ liên tiếp",
+    "shot3Text": "Sau khi dùng A → B → C, đóng C sẽ quay lại B. Đóng tiếp B sẽ quay lại A.",
+    "scopeTitle": "Không mở lại thẻ đã đóng",
+    "scopeText": "Mở lại thẻ đã đóng là khôi phục trang bạn vừa đóng. Last Tab Focus làm một việc hẹp hơn: chọn thẻ nào trong số các thẻ vẫn đang mở sẽ nhận tiêu điểm sau khi thẻ hiện tại đóng.",
+    "sameWindowTitle": "Trong cùng cửa sổ Chrome",
+    "sameWindowText": "Lịch sử sử dụng được lưu riêng cho từng cửa sổ, nên tiện ích không nhảy sang cửa sổ Chrome khác.",
+    "notManagerTitle": "Không phải trình quản lý thẻ",
+    "notManagerText": "Không có nhóm thẻ, bảng điều khiển bên, quản lý phiên, lưu không gian làm việc, tài khoản hay dịch vụ đồng bộ hóa.",
+    "privacyTitle": "Chạy cục bộ, gọn nhẹ có chủ đích",
+    "privacyText": "Lịch sử sử dụng thẻ nằm trong bộ nhớ phiên của Chrome và chỉ được dùng để chọn thẻ trước đó vẫn đang mở.",
+    "noAnalyticsTitle": "Không phân tích",
+    "noAnalyticsText": "Không có tập lệnh theo dõi, cookie hay phân tích việc sử dụng.",
+    "noExternalTitle": "Không kết nối bên ngoài",
+    "noExternalText": "Không gọi API, không dùng dịch vụ từ xa, không tải phông chữ bên ngoài.",
+    "noSendTitle": "Không gửi dữ liệu duyệt web",
+    "noSendText": "Lịch sử sử dụng thẻ của bạn không được gửi đi đâu cả.",
+    "faqTitle": "Câu hỏi thường gặp",
+    "faq": [
+      {
+        "q": "Làm sao để thử sau khi cài đặt?",
+        "a": "Mở hai thẻ, chuyển từ A sang B, rồi đóng B. Nếu bạn quay lại A thì tiện ích đang hoạt động. Bạn không cần nhấp vào biểu tượng tiện ích hay mở màn hình cài đặt."
+      },
+      {
+        "q": "Thứ tự thẻ có được giữ lại sau khi khởi động lại Chrome không?",
+        "a": "Không. Thứ tự sẽ bị xóa khi Chrome khởi động lại. Hãy chuyển qua lại giữa các thẻ để tạo lịch sử mới. Việc tắt hoặc cập nhật tiện ích cũng sẽ xóa thứ tự này."
+      },
+      {
+        "q": "Vì sao tôi quay lại một thẻ khác với dự kiến?",
+        "a": "Nếu lịch sử chưa có thẻ nào trước đó, chẳng hạn ngay sau khi cài đặt, Chrome sẽ chọn thẻ tiếp theo như bình thường. Hãy thử chuyển qua lại giữa hai thẻ trong cùng một cửa sổ, rồi đóng thẻ hiện tại. Nếu sự cố vẫn tiếp diễn, vui lòng liên hệ theo cách bên dưới."
+      },
+      {
+        "q": "Làm sao để báo cáo sự cố?",
+        "a": "<a href=\"{bugReportUrl}\">Báo cáo lỗi trên GitHub</a> kèm phiên bản Chrome, phiên bản tiện ích, hệ điều hành, thứ tự bạn chuyển thẻ và điều đã xảy ra khi bạn đóng thẻ. Bạn có thể gọi các thẻ là A, B và C; không cần nội dung trang hay URL. Nếu không dùng GitHub, bạn có thể <a href=\"{mailUrl}\">gửi email</a>."
+      },
+      {
+        "q": "Tiện ích có khôi phục thẻ tôi đã đóng không?",
+        "a": "Không. Hãy dùng lệnh mở lại thẻ đã đóng của Chrome cho việc đó. Last Tab Focus chọn một thẻ vẫn đang mở sau khi thẻ hiện tại đóng."
+      },
+      {
+        "q": "Tiện ích có hoạt động với Ctrl+W và Command+W không?",
+        "a": "Có. Tiện ích phản hồi mỗi khi Chrome đóng thẻ hiện tại, dù bạn dùng Ctrl+W trên Windows/Linux, Command+W trên macOS, nút đóng trên thẻ hay một cách đóng thông thường khác."
+      },
+      {
+        "q": "Tiện ích có chuyển giữa các cửa sổ Chrome không?",
+        "a": "Không. Tiện ích chỉ quay lại thẻ bạn vừa dùng trước đó trong cùng cửa sổ."
+      },
+      {
+        "q": "Tiện ích có thu thập dữ liệu không?",
+        "a": "Không. Không có phân tích, theo dõi, tài khoản, kết nối bên ngoài hay việc gửi dữ liệu duyệt web. Xem chính sách quyền riêng tư để biết phạm vi chính xác."
+      }
+    ],
+    "footerText": "Tiện ích Chrome mã nguồn mở do sakataka phát triển.",
+    "footerNavLabel": "Chân trang",
+    "privacyPolicy": "Chính sách quyền riêng tư",
+    "languagesNavLabel": "Ngôn ngữ của trang web"
+  },
+  "source": {
+    "messages": "826a9f964563",
+    "store": "8896d62a9eb7",
+    "site": "f932ca8ea7a5"
+  }
+}

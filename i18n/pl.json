@@ -1,0 +1,111 @@
+{
+  "locale": "pl",
+  "nativeName": "Polski",
+  "extensionName": "Last Tab Focus - Poprzednia karta po zamknięciu",
+  "extensionDescription": "Zamknij kartę i wróć do ostatnio używanej karty w tym samym oknie Chrome. Nie wymaga konfiguracji.",
+  "storeDescription": [
+    "Po sprawdzeniu linku lub przeczytaniu wyniku wyszukiwania zamknij kartę, aby wrócić do tej, która była aktywna tuż wcześniej. Last Tab Focus zapamiętuje kolejność odwiedzania kart w każdym oknie Chrome. Niczego nie trzeba konfigurować.",
+    "Korzystaj z Chrome jak zwykle. Zamknij bieżącą kartę przyciskiem zamykania, skrótem Ctrl+W w systemie Windows/Linux lub Command+W na Macu. Aktywna stanie się ostatnio używana karta, która jest nadal otwarta w tym samym oknie.",
+    "Przykład: masz otwarte karty A, B i C. Przejdź z A do C i zamknij C – wrócisz do A. Jeśli odwiedzasz karty w kolejności A → B → C, zamknięcie C przeniesie Cię do B, a zamknięcie B – do A.",
+    "Aby wypróbować rozszerzenie po instalacji, przełącz się między dwiema kartami i zamknij bieżącą. Nie ma wyskakującego okienka ani ekranu ustawień.",
+    "Kolejność korzystania z kart jest przechowywana w przeglądarce tylko w bieżącej sesji i nie jest zachowywana po ponownym uruchomieniu Chrome. Jeśli nie ma wcześniejszej karty, do której można wrócić, Chrome wybiera następną kartę jak zwykle. Rozszerzenie nie przywraca zamkniętych kart.",
+    "Wymaga tylko uprawnienia storage i nie odczytuje adresów, tytułów ani zawartości stron. Brak analityki, śledzenia i połączeń zewnętrznych. Żadne dane przeglądania nie są nigdzie wysyłane.",
+    "Pytania lub problemy? Pomoc znajdziesz na stronie internetowej, a problem możesz zgłosić w serwisie GitHub:\n{siteUrl}\n{issuesUrl}"
+  ],
+  "site": {
+    "title": "Last Tab Focus – Powrót do poprzedniej karty Chrome po zamknięciu",
+    "metaDescription": "Zamknij bieżącą kartę Chrome i wróć do poprzednio aktywnej karty w tym samym oknie – niekoniecznie do sąsiedniej karty. Zamknięte karty nie są ponownie otwierane.",
+    "ogTitle": "Last Tab Focus – Poprzednia karta po zamknięciu",
+    "ogDescription": "Po zamknięciu bieżącej karty wróć do poprzednio aktywnej karty Chrome.",
+    "ldDescription": "Zamknij bieżącą kartę Chrome i wróć do poprzednio aktywnej karty w tym samym oknie.",
+    "skipLink": "Przejdź do treści",
+    "languagesLink": "Języki",
+    "h1": "Po zamknięciu bieżącej karty wróć do poprzednio aktywnej karty Chrome",
+    "lede": "Sprawdzony link albo przeczytany wynik wyszukiwania? Zamknij kartę i wróć do tej, której używano przed nią. Zainstaluj Last Tab Focus i przeglądaj strony jak zwykle. Niczego nie trzeba konfigurować.",
+    "installButton": "Zainstaluj z Chrome Web Store",
+    "sourceButton": "Zobacz kod źródłowy w GitHub",
+    "introAlt": "Chrome po zamknięciu bieżącej karty wraca do poprzednio aktywnej karty",
+    "problemTitle": "Sąsiednia karta to nie zawsze ta, z której przychodzisz",
+    "problemText": "Po zamknięciu karty Chrome może wybrać następną kartę według kolejności na pasku kart, a nie według ostatnio odwiedzanych stron. Wtedy zamknięcie bieżącej strony nie prowadzi z powrotem do strony czytanej przed chwilą.",
+    "stripLabel": "Kolejność na pasku kart",
+    "stripHeading": "A · B · C",
+    "stripText": "Po przejściu z A do C sąsiednią kartą jest B.",
+    "historyLabel": "Twoja rzeczywista historia",
+    "historyHeading": "A → C → zamknij",
+    "historyText": "Last Tab Focus wraca do A, bo to A była poprzednio aktywną kartą.",
+    "howTitle": "Jedno działanie, trzy przykłady",
+    "howText": "Rozszerzenie zmienia aktywną kartę dopiero po zamknięciu bieżącej. Nie dodaje wyskakującego okienka ani ekranu ustawień.",
+    "shot1Alt": "Podstawowe działanie: zamknięcie i powrót",
+    "shot1Title": "Zamknij i wróć",
+    "shot1Steps": [
+      "Korzystasz z karty A.",
+      "Przechodzisz do karty B.",
+      "Zamykasz B skrótem <kbd>Ctrl</kbd>+<kbd>W</kbd> lub <kbd>Command</kbd>+<kbd>W</kbd>.",
+      "Chrome wraca do A."
+    ],
+    "shot2Alt": "Powrót według historii użycia zamiast kolejności sąsiednich kart",
+    "shot2Title": "Liczy się kolejność używania kart, nie ich położenie",
+    "shot2Text": "Korzystasz z A, przechodzisz do C i zamykasz C. Aktywna staje się karta A, a nie sąsiednia karta B.",
+    "shot3Alt": "Cofanie się po historii aktywnych kart podczas zamykania kilku kart",
+    "shot3Title": "Zamykanie kilku kart",
+    "shot3Text": "Po kolejności A → B → C zamknięcie C wraca do B. Następnie zamknięcie B wraca do A.",
+    "scopeTitle": "Nie przywraca zamkniętych kart",
+    "scopeText": "Ponowne otwarcie zamkniętej karty przywraca zamkniętą stronę. Last Tab Focus robi coś węższego: wybiera, która z już otwartych kart stanie się aktywna po zamknięciu bieżącej.",
+    "sameWindowTitle": "To samo okno Chrome",
+    "sameWindowText": "Historia aktywnych kart jest prowadzona osobno dla każdego okna, więc rozszerzenie nie przeskakuje do innego okna Chrome.",
+    "notManagerTitle": "To nie jest menedżer kart",
+    "notManagerText": "Bez grup kart, panelu bocznego, menedżera sesji, zapisanych obszarów roboczych, konta i synchronizacji.",
+    "privacyTitle": "Lokalne i celowo proste",
+    "privacyText": "Historia aktywnych kart pozostaje w pamięci sesji Chrome i służy wyłącznie do wybrania poprzedniej otwartej karty.",
+    "noAnalyticsTitle": "Bez analityki",
+    "noAnalyticsText": "Bez skryptów śledzących, plików cookie i analityki użycia.",
+    "noExternalTitle": "Bez komunikacji zewnętrznej",
+    "noExternalText": "Bez wywołań API, usług zdalnych i pobierania zewnętrznych czcionek.",
+    "noSendTitle": "Dane przeglądania nie są wysyłane",
+    "noSendText": "Historia kart nie jest nigdzie przesyłana.",
+    "faqTitle": "Najczęstsze pytania",
+    "faq": [
+      {
+        "q": "Jak wypróbować rozszerzenie po instalacji?",
+        "a": "Otwórz dwie karty, przejdź z A do B, a potem zamknij B. Jeśli wrócisz do A, wszystko działa. Nie trzeba klikać ikony rozszerzenia ani otwierać ustawień."
+      },
+      {
+        "q": "Czy kolejność kart jest zapamiętywana po ponownym uruchomieniu Chrome?",
+        "a": "Nie. Kolejność resetuje się po ponownym uruchomieniu Chrome. Przełączaj się między kartami, aby utworzyć nową historię. Wyłączenie lub aktualizacja rozszerzenia również ją resetuje."
+      },
+      {
+        "q": "Dlaczego rozszerzenie wróciło do innej karty, niż oczekiwano?",
+        "a": "Jeśli w historii nie ma wcześniejszej karty, na przykład tuż po instalacji, Chrome wybiera następną kartę jak zwykle. Przełącz się między dwiema kartami w tym samym oknie i zamknij bieżącą. Jeśli problem się powtarza, skontaktuj się z nami w sposób opisany poniżej."
+      },
+      {
+        "q": "Jak zgłosić problem?",
+        "a": "<a href=\"{bugReportUrl}\">Zgłoś błąd w serwisie GitHub</a>, podając wersję Chrome, wersję rozszerzenia, system operacyjny, kolejność przełączania kart i to, co się stało po zamknięciu karty. Karty możesz oznaczyć jako A, B i C; zawartość stron ani adresy URL nie są potrzebne. Jeśli nie korzystasz z GitHub, możesz <a href=\"{mailUrl}\">wysłać e-mail</a>."
+      },
+      {
+        "q": "Czy przywraca już zamkniętą kartę?",
+        "a": "Nie. Do tego służy polecenie Chrome do ponownego otwierania zamkniętej karty. Last Tab Focus wybiera kartę, która jest nadal otwarta, po zamknięciu bieżącej."
+      },
+      {
+        "q": "Czy działa ze skrótami Ctrl+W i Command+W?",
+        "a": "Tak. Rozszerzenie reaguje, gdy Chrome zamyka bieżącą kartę – skrótem Ctrl+W w systemie Windows/Linux, Command+W w systemie macOS, przyciskiem zamykania karty lub w inny standardowy sposób."
+      },
+      {
+        "q": "Czy przełącza między oknami Chrome?",
+        "a": "Nie. Wraca do poprzednio aktywnej karty w tym samym oknie."
+      },
+      {
+        "q": "Czy zbiera dane?",
+        "a": "Nie. Brak analityki, śledzenia, konta, komunikacji zewnętrznej i przesyłania danych przeglądania. Dokładny zakres opisuje polityka prywatności."
+      }
+    ],
+    "footerText": "Rozszerzenie Chrome o otwartym kodzie źródłowym autorstwa sakataka.",
+    "footerNavLabel": "Stopka",
+    "privacyPolicy": "Polityka prywatności",
+    "languagesNavLabel": "Języki strony"
+  },
+  "source": {
+    "messages": "826a9f964563",
+    "store": "8896d62a9eb7",
+    "site": "f932ca8ea7a5"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "locale": "pt_PT",
+  "nativeName": "Português (Portugal)",
+  "extensionName": "Last Tab Focus - Voltar ao separador anterior ao fechar",
+  "extensionDescription": "Ao fechar um separador, volte ao que estava a utilizar antes, na mesma janela do Chrome. Não é preciso configurar nada.",
+  "storeDescription": [
+    "Acabou de ver uma ligação ou de ler um resultado de pesquisa? Feche o separador e volte ao que estava a utilizar antes. O Last Tab Focus memoriza a ordem pela qual utiliza os separadores em cada janela do Chrome. Não há nada para configurar.",
+    "Utilize o Chrome como de costume. Feche o separador atual com o botão de fechar, com Ctrl+W no Windows/Linux ou com Command+W no Mac. O separador utilizado mais recentemente que ainda esteja aberto na mesma janela passa a ser o separador ativo.",
+    "Por exemplo, com os separadores A, B e C abertos, passe de A para C e feche C: volta a A. Se utilizar A → B → C, ao fechar C regressa a B e, ao fechar B, regressa a A.",
+    "Para experimentar depois de instalar, alterne entre dois separadores e feche o atual. Não há pop-up nem ecrã de definições.",
+    "A ordem de utilização dos separadores fica guardada no seu navegador apenas durante a sessão atual e não se mantém quando reinicia o Chrome. Se não houver um separador anterior ao qual regressar, o Chrome escolhe o separador seguinte como habitualmente. Esta extensão não reabre separadores fechados.",
+    "Precisa apenas da autorização de armazenamento (storage) e não lê endereços, títulos nem conteúdo das páginas. Sem análise de utilização, rastreio ou ligações externas. Nenhum dado de navegação é enviado para lado nenhum.",
+    "Tem dúvidas ou problemas? Visite o site para obter ajuda ou comunique um problema no GitHub:\n{siteUrl}\n{issuesUrl}"
+  ],
+  "site": {
+    "title": "Last Tab Focus – Voltar ao separador anterior do Chrome ao fechar um separador",
+    "metaDescription": "Feche o separador atual do Chrome e volte ao separador que estava a utilizar imediatamente antes na mesma janela. A posição dos separadores não conta e os separadores fechados não são reabertos.",
+    "ogTitle": "Last Tab Focus – Separador anterior ao fechar",
+    "ogDescription": "Volte ao separador do Chrome que estava a utilizar antes depois de fechar o separador atual.",
+    "ldDescription": "Feche o separador atual do Chrome e volte ao separador que estava a utilizar antes, na mesma janela.",
+    "skipLink": "Saltar para o conteúdo",
+    "languagesLink": "Idiomas",
+    "h1": "Ao fechar o separador atual, volte ao separador do Chrome que estava a utilizar antes",
+    "lede": "Acabou de ver uma ligação ou de ler um resultado de pesquisa? Feche o separador e volte ao que estava a utilizar antes. Instale o Last Tab Focus e navegue como de costume. Não há nada para configurar.",
+    "installButton": "Instalar a partir da Chrome Web Store",
+    "sourceButton": "Ver o código-fonte no GitHub",
+    "introAlt": "O Chrome a passar do separador atual fechado para o separador utilizado anteriormente",
+    "problemTitle": "O separador ao lado nem sempre é aquele de onde veio",
+    "problemText": "Quando fecha um separador, o Chrome pode escolher o seguinte pela ordem da barra de separadores, e não pelo percurso que fez. Isso contraria a expectativa simples de que, ao fechar a página atual, regressa ao que estava a ler.",
+    "stripLabel": "Ordem na barra de separadores",
+    "stripHeading": "A · B · C",
+    "stripText": "Depois de passar de A para C, o separador ao lado é B.",
+    "historyLabel": "O que realmente utilizou",
+    "historyHeading": "A → C → fechar",
+    "historyText": "O Last Tab Focus regressa a A, porque A foi o separador utilizado antes.",
+    "howTitle": "Um único comportamento, mostrado de três formas",
+    "howText": "A extensão só muda o foco depois de o separador atual ser fechado. Não acrescenta nenhum pop-up nem ecrã de definições.",
+    "shot1Alt": "Comportamento básico: fechar e regressar",
+    "shot1Title": "Fechar e regressar",
+    "shot1Steps": [
+      "Utilize o separador A.",
+      "Passe para o separador B.",
+      "Feche B com <kbd>Ctrl</kbd>+<kbd>W</kbd> ou <kbd>Command</kbd>+<kbd>W</kbd>.",
+      "O Chrome regressa a A."
+    ],
+    "shot2Alt": "Regressar pelo histórico de utilização e não pela ordem dos separadores vizinhos",
+    "shot2Title": "Ordem de utilização, não posição",
+    "shot2Text": "Utilize A, passe para C e feche C. O foco regressa a A, e não ao separador vizinho B.",
+    "shot3Alt": "Recuar no histórico de foco dos separadores ao fechar vários separadores",
+    "shot3Title": "Fechar vários separadores",
+    "shot3Text": "Depois de utilizar A → B → C, ao fechar C regressa a B. Ao fechar B a seguir, regressa a A.",
+    "scopeTitle": "Não reabre separadores fechados",
+    "scopeText": "Reabrir um separador fechado faz voltar a página que foi fechada. O Last Tab Focus faz algo mais limitado: escolhe qual dos separadores já abertos recebe o foco depois de o separador atual ser fechado.",
+    "sameWindowTitle": "Mesma janela do Chrome",
+    "sameWindowText": "O histórico de foco é guardado em separado para cada janela, pelo que a extensão não salta para outra janela do Chrome.",
+    "notManagerTitle": "Não é um gestor de separadores",
+    "notManagerText": "Sem grupos de separadores, painel lateral, gestor de sessões, áreas de trabalho guardadas, conta nem serviço de sincronização.",
+    "privacyTitle": "Local e propositadamente pequena",
+    "privacyText": "O histórico de foco dos separadores fica no armazenamento de sessão do Chrome e é utilizado apenas para escolher o separador anterior que ainda está aberto.",
+    "noAnalyticsTitle": "Sem análise de utilização",
+    "noAnalyticsText": "Sem scripts de rastreio, cookies nem análise de utilização.",
+    "noExternalTitle": "Sem comunicação externa",
+    "noExternalText": "Sem chamadas de API, serviços remotos nem pedidos de tipos de letra externos.",
+    "noSendTitle": "Nenhum dado de navegação enviado",
+    "noSendText": "O seu histórico de separadores não é transmitido para lado nenhum.",
+    "faqTitle": "Perguntas frequentes",
+    "faq": [
+      {
+        "q": "Como posso experimentar depois de instalar?",
+        "a": "Abra dois separadores, passe de A para B e feche B. Se regressar a A, está a funcionar. Não precisa de clicar no ícone da extensão nem de abrir um ecrã de definições."
+      },
+      {
+        "q": "A ordem dos separadores mantém-se depois de reiniciar o Chrome?",
+        "a": "Não. A ordem é reposta quando o Chrome é reiniciado. Alterne entre separadores para criar um novo histórico. Desativar ou atualizar a extensão também a repõe."
+      },
+      {
+        "q": "Porque é que regressou a um separador diferente do que esperava?",
+        "a": "Se não houver um separador anterior no histórico, como logo após a instalação, o Chrome escolhe o separador seguinte como habitualmente. Experimente alternar entre dois separadores na mesma janela e, depois, feche o atual. Se o problema persistir, contacte-nos através das ligações abaixo."
+      },
+      {
+        "q": "Como posso comunicar um problema?",
+        "a": "<a href=\"{bugReportUrl}\">Comunique um erro no GitHub</a> indicando a versão do Chrome, a versão da extensão, o sistema operativo, a ordem pela qual alternou entre os separadores e o que aconteceu quando fechou um deles. Pode chamar aos separadores A, B e C; o conteúdo das páginas e os URLs não são necessários. Se não utiliza o GitHub, pode <a href=\"{mailUrl}\">enviar um email</a>."
+      },
+      {
+        "q": "Restaura um separador que já fechei?",
+        "a": "Não. Para isso, utilize o comando do Chrome para reabrir o separador fechado. O Last Tab Focus escolhe um separador que ainda esteja aberto depois de o separador atual ser fechado."
+      },
+      {
+        "q": "Funciona com Ctrl+W e Command+W?",
+        "a": "Sim. Atua sempre que o Chrome fecha o separador atual, quer utilize Ctrl+W no Windows/Linux, Command+W no macOS, o botão de fechar do separador ou outra forma habitual de fechar."
+      },
+      {
+        "q": "Passa de uma janela do Chrome para outra?",
+        "a": "Não. Regressa ao separador utilizado anteriormente na mesma janela."
+      },
+      {
+        "q": "Recolhe dados?",
+        "a": "Não. Não há análise de utilização, rastreio, conta, comunicação externa nem envio de dados de navegação. Consulte a política de privacidade para conhecer o âmbito exato."
+      }
+    ],
+    "footerText": "Extensão de código aberto para o Chrome, criada por sakataka.",
+    "footerNavLabel": "Rodapé",
+    "privacyPolicy": "Política de privacidade",
+    "languagesNavLabel": "Idiomas do site"
+  },
+  "source": {
+    "messages": "826a9f964563",
+    "store": "8896d62a9eb7",
+    "site": "f932ca8ea7a5"
+  }
+}

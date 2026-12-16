@@ -1,0 +1,111 @@
+{
+  "locale": "hu",
+  "nativeName": "Magyar",
+  "extensionName": "Last Tab Focus - Vissza az előző lapra bezáráskor",
+  "extensionDescription": "Zárja be a lapot, és visszajut az ugyanabban a Chrome-ablakban legutóbb használt lapra. Nincs mit beállítani.",
+  "storeDescription": [
+    "Megnézett egy linket vagy elolvasott egy találatot? Zárja be a lapot, és visszajut arra a lapra, amelyet közvetlenül előtte használt. A Last Tab Focus minden Chrome-ablakban megjegyzi, milyen sorrendben használja a lapokat. Semmit sem kell beállítani.",
+    "Használja a Chrome-ot a megszokott módon. Zárja be az aktuális lapot a bezárás gombbal, Windows/Linux rendszeren a Ctrl+W, Macen a Command+W billentyűparanccsal. Ekkor az ugyanabban az ablakban még nyitva lévő, legutóbb használt lap lesz aktív.",
+    "Például ha az A, B és C lap van megnyitva, és A-ról C-re vált, majd bezárja C-t, visszakerül A-ra. Ha A → B → C sorrendben használja a lapokat, C bezárása után B-re, B bezárása után pedig A-ra kerül.",
+    "Telepítés után úgy próbálhatja ki, hogy vált két lap között, majd bezárja az aktuálisat. Nincs szükség felugró ablakra vagy beállítási képernyőre.",
+    "A lapok használati sorrendje csak az aktuális munkamenet idejére marad meg a böngészőben, a Chrome újraindításakor elvész. Ha nincs korábbi lap, amelyre vissza lehetne térni, a Chrome a szokásos módon választja ki a következő lapot. A bővítmény nem nyitja meg újra a bezárt lapokat.",
+    "Csak a storage engedélyre van szüksége, és nem olvassa be az oldalak URL-jét, címét vagy tartalmát. Nincs adatelemzés, nyomon követés vagy külső kapcsolat. Semmilyen böngészési adatot nem küld el sehová.",
+    "Kérdése vagy problémája van? Segítséget a weboldalon talál, a hibákat pedig a GitHubon jelentheti:\n{siteUrl}\n{issuesUrl}"
+  ],
+  "site": {
+    "title": "Last Tab Focus – Vissza az előző Chrome-lapra bezáráskor",
+    "metaDescription": "Zárja be az aktuális Chrome-lapot, és térjen vissza ugyanabban az ablakban az előzőleg aktív lapra – nem feltétlenül a szomszédos lapra. A bezárt lapok nem nyílnak meg újra.",
+    "ogTitle": "Last Tab Focus – Előző lap bezáráskor",
+    "ogDescription": "Az aktuális lap bezárása után visszatérés az előzőleg aktív Chrome-lapra.",
+    "ldDescription": "Zárja be az aktuális Chrome-lapot, és térjen vissza ugyanabban az ablakban az előzőleg aktív lapra.",
+    "skipLink": "Ugrás a tartalomra",
+    "languagesLink": "Nyelvek",
+    "h1": "Az aktuális lap bezárása után vissza az előzőleg aktív Chrome-lapra",
+    "lede": "Megnézett egy linket vagy elolvasott egy találatot? Zárja be a lapot, és visszajut ahhoz, amelyet közvetlenül előtte használt. Telepítse a Last Tab Focus bővítményt, és böngésszen a megszokott módon. Semmit sem kell beállítani.",
+    "installButton": "Telepítés a Chrome Internetes áruházból",
+    "sourceButton": "Forráskód a GitHubon",
+    "introAlt": "A Chrome a bezárt aktuális lapról visszatér az előzőleg aktív lapra",
+    "problemTitle": "A szomszédos lap nem mindig az, ahonnan érkezett",
+    "problemText": "Lap bezárásakor a Chrome a következő lapot a lapsáv sorrendje szerint is kiválaszthatja, nem pedig aszerint, merre járt legutóbb. Így az aktuális oldal bezárása nem feltétlenül oda viszi vissza, amit az imént olvasott.",
+    "stripLabel": "Sorrend a lapsávon",
+    "stripHeading": "A · B · C",
+    "stripText": "A-ról C-re váltás után a szomszédos lap a B.",
+    "historyLabel": "A tényleges előzmény",
+    "historyHeading": "A → C → bezárás",
+    "historyText": "A Last Tab Focus A-ra tér vissza, mert az előzőleg aktív lap az A volt.",
+    "howTitle": "Egy működés, három példán bemutatva",
+    "howText": "A bővítmény csak az aktuális lap bezárása után vált lapot. Nem ad hozzá felugró ablakot vagy beállítási képernyőt.",
+    "shot1Alt": "Alapműködés: bezárás és visszatérés",
+    "shot1Title": "Bezárás és visszatérés",
+    "shot1Steps": [
+      "Az A lapot használja.",
+      "Átvált a B lapra.",
+      "Bezárja B-t a <kbd>Ctrl</kbd>+<kbd>W</kbd> vagy a <kbd>Command</kbd>+<kbd>W</kbd> billentyűparanccsal.",
+      "A Chrome visszatér A-ra."
+    ],
+    "shot2Alt": "Visszatérés a használati előzmények alapján, nem a szomszédos lapok sorrendje szerint",
+    "shot2Title": "A használat sorrendje számít, nem a lapok helye",
+    "shot2Text": "Az A lapot használja, átvált C-re, majd bezárja C-t. A szomszédos B helyett az A lap lesz aktív.",
+    "shot3Alt": "Visszalépés az aktív lapok előzményein több lap bezárásakor",
+    "shot3Title": "Több lap bezárása",
+    "shot3Text": "A → B → C használata után C bezárásakor B-re kerül vissza, majd B bezárásakor A-ra.",
+    "scopeTitle": "Nem nyitja meg újra a bezárt lapokat",
+    "scopeText": "Egy bezárt lap újbóli megnyitása visszahozza a bezárt oldalt. A Last Tab Focus ennél szűkebb feladatot lát el: azt választja ki, hogy az aktuális lap bezárása után melyik már nyitott lap legyen aktív.",
+    "sameWindowTitle": "Ugyanaz a Chrome-ablak",
+    "sameWindowText": "Az aktív lapok előzményeit ablakonként külön tartja nyilván, így a bővítmény nem ugrik át egy másik Chrome-ablakba.",
+    "notManagerTitle": "Nem lapkezelő",
+    "notManagerText": "Nincsenek lapcsoportok, oldalpanel, munkamenet-kezelő, mentett munkaterületek, fiók vagy szinkronizálás.",
+    "privacyTitle": "Helyi és szándékosan egyszerű",
+    "privacyText": "Az aktív lapok előzményei a Chrome munkamenet-tárhelyén maradnak, és csak az előző nyitott lap kiválasztására szolgálnak.",
+    "noAnalyticsTitle": "Nincs analitika",
+    "noAnalyticsText": "Nincs követőszkript, cookie vagy használati analitika.",
+    "noExternalTitle": "Nincs külső kommunikáció",
+    "noExternalText": "Nincs API-hívás, távoli szolgáltatás vagy külső betűtípus betöltése.",
+    "noSendTitle": "Nem küld böngészési adatokat",
+    "noSendText": "A lapelőzményeket nem továbbítja sehová.",
+    "faqTitle": "Gyakori kérdések",
+    "faq": [
+      {
+        "q": "Hogyan próbálhatom ki telepítés után?",
+        "a": "Nyisson meg két lapot, váltson A-ról B-re, majd zárja be B-t. Ha visszakerül A-ra, a bővítmény működik. Nem kell a bővítmény ikonjára kattintania vagy beállításokat megnyitnia."
+      },
+      {
+        "q": "Megjegyzi a lapok sorrendjét a Chrome újraindítása után is?",
+        "a": "Nem. A sorrend a Chrome újraindításakor törlődik. A lapok közötti váltással új előzmény jön létre. A bővítmény kikapcsolása vagy frissítése is törli."
+      },
+      {
+        "q": "Miért egy másik lapra tért vissza, mint amire számítottam?",
+        "a": "Ha az előzményekben nincs korábbi lap, például közvetlenül a telepítés után, a Chrome a szokásos módon választja ki a következő lapot. Próbáljon meg váltani két lap között ugyanabban az ablakban, majd zárja be az aktuálisat. Ha a probléma továbbra is fennáll, jelezze az alább leírt módon."
+      },
+      {
+        "q": "Hogyan jelenthetek problémát?",
+        "a": "<a href=\"{bugReportUrl}\">Jelentse a hibát a GitHubon</a>, és adja meg a Chrome verzióját, a bővítmény verzióját, az operációs rendszert, a lapváltások sorrendjét, valamint azt, mi történt a lap bezárásakor. A lapokat jelölheti A, B és C betűvel; az oldalak tartalmára és URL-jére nincs szükség. Ha nem használja a GitHubot, <a href=\"{mailUrl}\">e-mailt is küldhet</a>."
+      },
+      {
+        "q": "Visszaállítja a már bezárt lapot?",
+        "a": "Nem. Erre a Chrome bezárt lap újbóli megnyitására szolgáló parancsa való. A Last Tab Focus az aktuális lap bezárása után egy még nyitott lapot választ ki."
+      },
+      {
+        "q": "Működik a Ctrl+W és a Command+W billentyűparanccsal?",
+        "a": "Igen. Akkor lép működésbe, amikor a Chrome bezárja az aktuális lapot – akár Windows/Linux rendszeren a Ctrl+W, macOS rendszeren a Command+W billentyűparanccsal, akár a lap bezárás gombjával vagy más szokásos módon."
+      },
+      {
+        "q": "Átvált másik Chrome-ablakba?",
+        "a": "Nem. Ugyanabban az ablakban tér vissza az előzőleg aktív lapra."
+      },
+      {
+        "q": "Gyűjt adatokat?",
+        "a": "Nem. Nincs analitika, követés, fiók, külső kommunikáció és böngészési adatok továbbítása. A pontos részleteket az adatvédelmi irányelvek tartalmazzák."
+      }
+    ],
+    "footerText": "Nyílt forráskódú Chrome-bővítmény, készítette: sakataka.",
+    "footerNavLabel": "Lábléc",
+    "privacyPolicy": "Adatvédelmi irányelvek",
+    "languagesNavLabel": "A weboldal nyelvei"
+  },
+  "source": {
+    "messages": "826a9f964563",
+    "store": "8896d62a9eb7",
+    "site": "f932ca8ea7a5"
+  }
+}

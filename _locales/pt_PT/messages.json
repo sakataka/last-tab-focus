@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Last Tab Focus - Voltar ao separador anterior ao fechar",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Ao fechar um separador, volte ao que estava a utilizar antes, na mesma janela do Chrome. Não é preciso configurar nada.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Last Tab Focus - Beim Schließen zum vorherigen Tab",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Schließen Sie den aktuellen Tab, um zum zuvor aktiven Tab im selben Chrome-Fenster zurückzukehren. Keine Einrichtung nötig.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  }
+}

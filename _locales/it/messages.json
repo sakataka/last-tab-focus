@@ -1,10 +1,10 @@
 {
   "extensionName": {
-    "message": "Last Tab Focus - scheda precedente",
-    "description": "Nome dell'estensione mostrato in Chrome e nel Chrome Web Store."
+    "message": "Last Tab Focus - Torna alla scheda precedente",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
   },
   "extensionDescription": {
     "message": "Chiudi una scheda e torna a quella che stavi usando prima nella stessa finestra di Chrome. Non serve configurare nulla.",
-    "description": "Descrizione breve mostrata in Chrome e nel Chrome Web Store."
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
   }
 }

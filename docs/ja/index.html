@@ -4,10 +4,39 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chromeでタブを閉じたら直前に使っていたタブへ戻る拡張機能 – Last Tab Focus</title>
-  <meta name="description" content="Chromeで今のタブを閉じると、同じウィンドウ内で左右の隣ではなく直前まで使っていたタブへ戻る、単機能の拡張機能です。">
+  <meta name="description" content="Chromeで今のタブを閉じると、同じウィンドウ内で、タブの位置にかかわらず直前に使っていたタブへ戻ります。閉じたタブは復元しません。">
   <link rel="canonical" href="https://sakataka.github.io/last-tab-focus/ja/">
   <link rel="alternate" hreflang="en" href="https://sakataka.github.io/last-tab-focus/">
   <link rel="alternate" hreflang="ja" href="https://sakataka.github.io/last-tab-focus/ja/">
+  <link rel="alternate" hreflang="zh-CN" href="https://sakataka.github.io/last-tab-focus/zh-cn/">
+  <link rel="alternate" hreflang="zh-TW" href="https://sakataka.github.io/last-tab-focus/zh-tw/">
+  <link rel="alternate" hreflang="ko" href="https://sakataka.github.io/last-tab-focus/ko/">
+  <link rel="alternate" hreflang="ru" href="https://sakataka.github.io/last-tab-focus/ru/">
+  <link rel="alternate" hreflang="uk" href="https://sakataka.github.io/last-tab-focus/uk/">
+  <link rel="alternate" hreflang="it" href="https://sakataka.github.io/last-tab-focus/it/">
+  <link rel="alternate" hreflang="ro" href="https://sakataka.github.io/last-tab-focus/ro/">
+  <link rel="alternate" hreflang="de" href="https://sakataka.github.io/last-tab-focus/de/">
+  <link rel="alternate" hreflang="fr" href="https://sakataka.github.io/last-tab-focus/fr/">
+  <link rel="alternate" hreflang="es" href="https://sakataka.github.io/last-tab-focus/es/">
+  <link rel="alternate" hreflang="es-419" href="https://sakataka.github.io/last-tab-focus/es-419/">
+  <link rel="alternate" hreflang="pt-BR" href="https://sakataka.github.io/last-tab-focus/pt-br/">
+  <link rel="alternate" hreflang="pt-PT" href="https://sakataka.github.io/last-tab-focus/pt-pt/">
+  <link rel="alternate" hreflang="nl" href="https://sakataka.github.io/last-tab-focus/nl/">
+  <link rel="alternate" hreflang="pl" href="https://sakataka.github.io/last-tab-focus/pl/">
+  <link rel="alternate" hreflang="cs" href="https://sakataka.github.io/last-tab-focus/cs/">
+  <link rel="alternate" hreflang="hu" href="https://sakataka.github.io/last-tab-focus/hu/">
+  <link rel="alternate" hreflang="bg" href="https://sakataka.github.io/last-tab-focus/bg/">
+  <link rel="alternate" hreflang="el" href="https://sakataka.github.io/last-tab-focus/el/">
+  <link rel="alternate" hreflang="tr" href="https://sakataka.github.io/last-tab-focus/tr/">
+  <link rel="alternate" hreflang="sv" href="https://sakataka.github.io/last-tab-focus/sv/">
+  <link rel="alternate" hreflang="da" href="https://sakataka.github.io/last-tab-focus/da/">
+  <link rel="alternate" hreflang="nb" href="https://sakataka.github.io/last-tab-focus/no/">
+  <link rel="alternate" hreflang="fi" href="https://sakataka.github.io/last-tab-focus/fi/">
+  <link rel="alternate" hreflang="vi" href="https://sakataka.github.io/last-tab-focus/vi/">
+  <link rel="alternate" hreflang="id" href="https://sakataka.github.io/last-tab-focus/id/">
+  <link rel="alternate" hreflang="th" href="https://sakataka.github.io/last-tab-focus/th/">
+  <link rel="alternate" hreflang="hi" href="https://sakataka.github.io/last-tab-focus/hi/">
+  <link rel="alternate" hreflang="ar" href="https://sakataka.github.io/last-tab-focus/ar/">
   <link rel="alternate" hreflang="x-default" href="https://sakataka.github.io/last-tab-focus/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="タブを閉じたら直前のタブへ戻る – Last Tab Focus">
@@ -24,11 +53,18 @@
     "name": "Last Tab Focus",
     "description": "Chromeで今のタブを閉じると、同じウィンドウ内で直前まで使っていたタブへ戻る拡張機能です。",
     "url": "https://sakataka.github.io/last-tab-focus/ja/",
+    "inLanguage": "ja",
     "downloadUrl": "https://chromewebstore.google.com/detail/last-tab-focus/ajcopfjanohkekmmpcjncmoicfgfebag",
-    "sameAs": ["https://github.com/sakataka/last-tab-focus"],
+    "sameAs": [
+      "https://github.com/sakataka/last-tab-focus"
+    ],
     "applicationCategory": "BrowserApplication",
     "operatingSystem": "Chrome",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" }
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
   }
   </script>
 </head>
@@ -36,31 +72,62 @@
   <a class="skip-link" href="#main">本文へ移動</a>
   <header class="site-header">
     <a class="brand" href="./"><img src="../assets/icon128.png" width="36" height="36" alt=""><span>Last Tab Focus</span></a>
-    <a class="language-link" lang="en" hreflang="en" href="../">English</a>
+    <a class="language-link" href="#languages">言語</a>
   </header>
   <main id="main">
     <section class="intro">
       <div>
         <h1>Chromeでタブを閉じたら、直前に使っていたタブへ戻る拡張機能</h1>
         <p class="lede">調べものやリンク先の確認を終えたら、タブを閉じて、さっき見ていたタブへ。インストールするだけで使えます。設定は不要です。</p>
-        <div class="actions"><a class="button primary" href="https://chromewebstore.google.com/detail/last-tab-focus/ajcopfjanohkekmmpcjncmoicfgfebag">Chromeウェブストアから追加</a><a class="button" href="https://github.com/sakataka/last-tab-focus">GitHubでソースを見る</a></div>
+        <div class="actions">
+          <a class="button primary" href="https://chromewebstore.google.com/detail/last-tab-focus/ajcopfjanohkekmmpcjncmoicfgfebag">Chromeウェブストアから追加</a>
+          <a class="button" href="https://github.com/sakataka/last-tab-focus">GitHubでソースを見る</a>
+        </div>
       </div>
-      <figure class="intro-visual"><img src="../assets/store-screenshot-1-basic-1280x800.png" width="1280" height="800" alt="現在のタブを閉じて直前に使っていたタブへ戻るChromeの動作"></figure>
+      <figure class="intro-visual">
+        <img src="../assets/store-screenshot-1-basic-1280x800.png" width="1280" height="800" alt="現在のタブを閉じて直前に使っていたタブへ戻るChromeの動作">
+      </figure>
     </section>
 
-    <section class="section" aria-labelledby="problem-title"><div class="section-heading"><h2 id="problem-title">隣のタブが、さっき見ていたタブとは限りません</h2><p>タブを閉じたとき、Chromeはタブバーの並びに沿って別のタブを選ぶことがあります。Last Tab Focusは、並び順ではなく直前の利用履歴に沿って戻り先を選びます。</p></div><div class="comparison"><article class="card"><p class="label">タブの並び</p><h3>A・B・C</h3><p>AからCへ移動した場合、Cの隣はBです。</p></article><article class="card"><p class="label">実際の利用履歴</p><h3>A → C → 閉じる</h3><p>Cを閉じると、隣のBではなく直前に使っていたAへ戻ります。</p></article></div></section>
+    <section class="section" aria-labelledby="problem-title">
+      <div class="section-heading">
+        <h2 id="problem-title">隣のタブが、さっき見ていたタブとは限りません</h2>
+        <p>タブを閉じたとき、Chromeはタブバーの並びに沿って別のタブを選ぶことがあります。Last Tab Focusは、並び順ではなく直前の利用履歴に沿って戻り先を選びます。</p>
+      </div>
+      <div class="comparison">
+        <article class="card"><p class="label">タブの並び</p><h3 dir="ltr">A・B・C</h3><p>AからCへ移動した場合、Cの隣はBです。</p></article>
+        <article class="card"><p class="label">実際の利用履歴</p><h3>A → C → 閉じる</h3><p>Cを閉じると、隣のBではなく直前に使っていたAへ戻ります。</p></article>
+      </div>
+    </section>
 
-    <section class="section" aria-labelledby="how-title"><div class="section-heading"><h2 id="how-title">一つの動作を、3つの例で</h2><p>変えるのは現在のタブを閉じたあとのフォーカスだけです。ポップアップや設定画面はありません。</p></div><div class="screenshot-list">
-      <article class="screenshot-card"><img src="../assets/store-screenshot-1-basic-1280x800.png" width="1280" height="800" alt="タブを閉じて直前のタブへ戻る基本動作"><div class="screenshot-copy"><h3>閉じて、直前へ戻る</h3><ol class="steps"><li>タブAを使う</li><li>タブBへ移動する</li><li><kbd>Ctrl</kbd>+<kbd>W</kbd> または <kbd>Command</kbd>+<kbd>W</kbd> でBを閉じる</li><li>Aへ戻る</li></ol></div></article>
-      <article class="screenshot-card"><img src="../assets/store-screenshot-2-history-not-neighbor-1280x800.png" width="1280" height="800" alt="隣のタブではなく利用履歴に沿って戻る動作"><div class="screenshot-copy"><h3>左右ではなく、利用履歴へ</h3><p>Aを使ったあとCへ移動し、Cを閉じると、隣のBではなくAへ戻ります。</p></div></article>
-      <article class="screenshot-card"><img src="../assets/store-screenshot-3-sequence-1280x800.png" width="1280" height="800" alt="複数タブを閉じて利用履歴を戻る動作"><div class="screenshot-copy"><h3>複数のタブを続けて閉じる</h3><p>A → B → Cの順で使った場合、Cを閉じるとBへ、続けてBを閉じるとAへ戻ります。</p></div></article>
-    </div></section>
+    <section class="section" aria-labelledby="how-title">
+      <div class="section-heading"><h2 id="how-title">一つの動作を、3つの例で</h2><p>変えるのは現在のタブを閉じたあとのフォーカスだけです。ポップアップや設定画面はありません。</p></div>
+      <div class="screenshot-list">
+        <article class="screenshot-card"><img src="../assets/store-screenshot-1-basic-1280x800.png" width="1280" height="800" alt="タブを閉じて直前のタブへ戻る基本動作"><div class="screenshot-copy"><h3>閉じて、直前へ戻る</h3><ol class="steps"><li>タブAを使う</li><li>タブBへ移動する</li><li><kbd>Ctrl</kbd>+<kbd>W</kbd> または <kbd>Command</kbd>+<kbd>W</kbd> でBを閉じる</li><li>Aへ戻る</li></ol></div></article>
+        <article class="screenshot-card"><img src="../assets/store-screenshot-2-history-not-neighbor-1280x800.png" width="1280" height="800" alt="隣のタブではなく利用履歴に沿って戻る動作"><div class="screenshot-copy"><h3>タブの位置ではなく、使った順に戻る</h3><p>Aを使ったあとCへ移動し、Cを閉じると、隣のBではなくAへ戻ります。</p></div></article>
+        <article class="screenshot-card"><img src="../assets/store-screenshot-3-sequence-1280x800.png" width="1280" height="800" alt="複数タブを閉じて利用履歴を戻る動作"><div class="screenshot-copy"><h3>複数のタブを続けて閉じる</h3><p>A → B → Cの順で使った場合、Cを閉じるとBへ、続けてBを閉じるとAへ戻ります。</p></div></article>
+      </div>
+    </section>
 
-    <section class="section" aria-labelledby="scope-title"><div class="section-heading"><h2 id="scope-title">閉じたタブの復元ではありません</h2><p>閉じたタブの復元は、閉じたページそのものを再度開く機能です。Last Tab Focusは、今のタブを閉じたあと、まだ開いているどのタブを表示するかだけを変えます。</p></div><div class="feature-grid"><article class="card"><h3>同じChromeウィンドウ内</h3><p>利用履歴はウィンドウごとに分かれています。別のChromeウィンドウへ移動しません。</p></article><article class="card"><h3>タブ管理ツールではない</h3><p>タブグループ、サイドパネル、セッション保存、ワークスペース、アカウント、同期機能はありません。</p></article></div></section>
+    <section class="section" aria-labelledby="scope-title">
+      <div class="section-heading"><h2 id="scope-title">閉じたタブの復元ではありません</h2><p>閉じたタブの復元は、閉じたページそのものを再度開く機能です。Last Tab Focusは、今のタブを閉じたあと、まだ開いているどのタブを表示するかだけを変えます。</p></div>
+      <div class="feature-grid">
+        <article class="card"><h3>同じChromeウィンドウ内</h3><p>利用履歴はウィンドウごとに分かれています。別のChromeウィンドウへ移動しません。</p></article>
+        <article class="card"><h3>タブ管理ツールではない</h3><p>タブグループ、サイドパネル、セッション保存、ワークスペース、アカウント、同期機能はありません。</p></article>
+      </div>
+    </section>
 
-    <section class="section" aria-labelledby="privacy-title"><div class="section-heading"><h2 id="privacy-title">ローカルで完結する、小さな拡張機能</h2><p>タブの利用履歴はChromeのセッションストレージに置かれ、開いている直前のタブを選ぶためだけに使われます。</p></div><div class="privacy-grid"><article class="card"><h3>アナリティクスなし</h3><p>トラッキングスクリプト、Cookie、利用状況解析はありません。</p></article><article class="card"><h3>外部通信なし</h3><p>API呼び出し、リモートサービス、外部フォントの読み込みはありません。</p></article><article class="card"><h3>閲覧データを送信しない</h3><p>タブの利用履歴が外部へ送られることはありません。</p></article></div></section>
+    <section class="section" aria-labelledby="privacy-title">
+      <div class="section-heading"><h2 id="privacy-title">ローカルで完結する、小さな拡張機能</h2><p>タブの利用履歴はChromeのセッションストレージに置かれ、開いている直前のタブを選ぶためだけに使われます。</p></div>
+      <div class="privacy-grid">
+        <article class="card"><h3>アナリティクスなし</h3><p>トラッキングスクリプト、Cookie、利用状況解析はありません。</p></article>
+        <article class="card"><h3>外部通信なし</h3><p>API呼び出し、リモートサービス、外部フォントの読み込みはありません。</p></article>
+        <article class="card"><h3>閲覧データを送信しない</h3><p>タブの利用履歴が外部へ送られることはありません。</p></article>
+      </div>
+    </section>
 
-    <section class="section" aria-labelledby="faq-title"><div class="section-heading"><h2 id="faq-title">よくある質問</h2></div>
+    <section class="section" aria-labelledby="faq-title">
+      <div class="section-heading"><h2 id="faq-title">よくある質問</h2></div>
       <details><summary>インストール後、どうすれば使えますか？</summary><p>2つのタブを開き、AからBへ切り替えてからBを閉じてみてください。Aへ戻れば動いています。拡張機能のアイコンを押したり、設定画面を開いたりする必要はありません。</p></details>
       <details><summary>Chromeを再起動しても、タブを使った順番は残りますか？</summary><p>Chromeを再起動すると、それまでの順番はリセットされます。起動後にタブを切り替えると、そこから新しく覚えます。拡張機能を無効にしたときや更新したときもリセットされます。</p></details>
       <details><summary>思ったタブに戻らないときは？</summary><p>インストール直後など、戻れる履歴がない場合はChromeの通常の動作になります。まず同じウィンドウ内で2つのタブを切り替えてから、今のタブを閉じてみてください。改善しない場合は、下のリンクからご連絡ください。</p></details>
@@ -71,6 +138,10 @@
       <details><summary>データを収集しますか？</summary><p>いいえ。アナリティクス、トラッキング、アカウント、外部通信、閲覧データの送信はありません。正確な範囲はプライバシーポリシーをご覧ください。</p></details>
     </section>
   </main>
-  <footer><span>sakatakaが開発するオープンソースのChrome拡張機能です。</span><nav aria-label="フッター"><a href="https://github.com/sakataka/last-tab-focus/blob/main/PRIVACY.md">プライバシーポリシー</a><a href="https://github.com/sakataka/last-tab-focus">GitHub</a><a href="https://chromewebstore.google.com/detail/last-tab-focus/ajcopfjanohkekmmpcjncmoicfgfebag">Chromeウェブストア</a></nav></footer>
+  <footer>
+    <span>sakatakaが開発するオープンソースのChrome拡張機能です。</span>
+    <nav aria-label="フッター"><a href="https://github.com/sakataka/last-tab-focus/blob/main/PRIVACY.md">プライバシーポリシー</a><a href="https://github.com/sakataka/last-tab-focus">GitHub</a><a href="https://chromewebstore.google.com/detail/last-tab-focus/ajcopfjanohkekmmpcjncmoicfgfebag">Chrome Web Store</a></nav>
+    <nav id="languages" class="languages" aria-label="サイトの言語"><a lang="en" hreflang="en" href=".././">English</a><a lang="ja" aria-current="page">日本語</a><a lang="zh-CN" hreflang="zh-CN" href="../zh-cn/">简体中文</a><a lang="zh-TW" hreflang="zh-TW" href="../zh-tw/">繁體中文</a><a lang="ko" hreflang="ko" href="../ko/">한국어</a><a lang="ru" hreflang="ru" href="../ru/">Русский</a><a lang="uk" hreflang="uk" href="../uk/">Українська</a><a lang="it" hreflang="it" href="../it/">Italiano</a><a lang="ro" hreflang="ro" href="../ro/">Română</a><a lang="de" hreflang="de" href="../de/">Deutsch</a><a lang="fr" hreflang="fr" href="../fr/">Français</a><a lang="es" hreflang="es" href="../es/">Español (España)</a><a lang="es-419" hreflang="es-419" href="../es-419/">Español (Latinoamérica)</a><a lang="pt-BR" hreflang="pt-BR" href="../pt-br/">Português (Brasil)</a><a lang="pt-PT" hreflang="pt-PT" href="../pt-pt/">Português (Portugal)</a><a lang="nl" hreflang="nl" href="../nl/">Nederlands</a><a lang="pl" hreflang="pl" href="../pl/">Polski</a><a lang="cs" hreflang="cs" href="../cs/">Čeština</a><a lang="hu" hreflang="hu" href="../hu/">Magyar</a><a lang="bg" hreflang="bg" href="../bg/">Български</a><a lang="el" hreflang="el" href="../el/">Ελληνικά</a><a lang="tr" hreflang="tr" href="../tr/">Türkçe</a><a lang="sv" hreflang="sv" href="../sv/">Svenska</a><a lang="da" hreflang="da" href="../da/">Dansk</a><a lang="nb" hreflang="nb" href="../no/">Norsk</a><a lang="fi" hreflang="fi" href="../fi/">Suomi</a><a lang="vi" hreflang="vi" href="../vi/">Tiếng Việt</a><a lang="id" hreflang="id" href="../id/">Bahasa Indonesia</a><a lang="th" hreflang="th" href="../th/">ไทย</a><a lang="hi" hreflang="hi" href="../hi/">हिन्दी</a><a lang="ar" hreflang="ar" href="../ar/">العربية</a></nav>
+  </footer>
 </body>
 </html>

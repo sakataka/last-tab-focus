@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Last Tab Focus - 탭을 닫으면 직전에 보던 탭으로",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "탭을 닫으면 같은 Chrome 창에서 바로 전에 사용하던 탭으로 돌아갑니다. 따로 설정할 필요가 없습니다.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  }
+}

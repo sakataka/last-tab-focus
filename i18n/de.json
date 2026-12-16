@@ -1,0 +1,111 @@
+{
+  "locale": "de",
+  "nativeName": "Deutsch",
+  "extensionName": "Last Tab Focus - Beim Schließen zum vorherigen Tab",
+  "extensionDescription": "Schließen Sie den aktuellen Tab, um zum zuvor aktiven Tab im selben Chrome-Fenster zurückzukehren. Keine Einrichtung nötig.",
+  "storeDescription": [
+    "Link geprüft oder Suchergebnis gelesen? Schließen Sie den Tab und Sie sind wieder in dem Tab, den Sie unmittelbar zuvor verwendet haben. Last Tab Focus merkt sich für jedes Chrome-Fenster, in welcher Reihenfolge Sie Tabs nutzen. Einrichten müssen Sie nichts.",
+    "Verwenden Sie Chrome wie gewohnt. Schließen Sie den aktuellen Tab über die Schaltfläche zum Schließen, mit Strg+W unter Windows/Linux oder mit Command+W auf dem Mac. Aktiviert wird dann der zuletzt verwendete Tab, der im selben Fenster noch geöffnet ist.",
+    "Ein Beispiel: Die Tabs A, B und C sind geöffnet. Sie wechseln von A zu C und schließen C – dann sind Sie wieder bei A. Wenn Sie von A zu B und dann zu C gewechselt sind, führt das Schließen von C zu B und das Schließen von B zu A.",
+    "Zum Ausprobieren nach der Installation wechseln Sie zwischen zwei Tabs und schließen den aktuellen. Ein Pop-up oder eine Einstellungsseite gibt es nicht.",
+    "Die Reihenfolge, in der Sie die Tabs verwenden, bleibt nur für die aktuelle Sitzung in Ihrem Browser gespeichert und geht beim Neustart von Chrome verloren. Gibt es keinen früheren Tab, zu dem zurückgekehrt werden kann, wählt Chrome den nächsten Tab wie gewohnt. Geschlossene Tabs werden von dieser Erweiterung nicht wieder geöffnet.",
+    "Sie benötigt nur die Berechtigung „storage“ und liest weder Seitenadressen noch Titel oder Inhalte. Keine Analyse, kein Tracking, keine externen Verbindungen. Es werden keine Browserdaten übertragen.",
+    "Fragen oder Probleme? Hilfe finden Sie auf der Website, Probleme können Sie auf GitHub melden:\n{siteUrl}\n{issuesUrl}"
+  ],
+  "site": {
+    "title": "Last Tab Focus – Beim Schließen zum vorherigen Chrome-Tab zurückkehren",
+    "metaDescription": "Schließen Sie den aktuellen Chrome-Tab und kehren Sie zum zuvor aktiven Tab im selben Fenster zurück – nicht zum Nachbar-Tab und nicht zu einem wieder geöffneten Tab.",
+    "ogTitle": "Last Tab Focus – Beim Schließen zum vorherigen Tab",
+    "ogDescription": "Nach dem Schließen des aktuellen Tabs zum zuvor aktiven Chrome-Tab zurückkehren.",
+    "ldDescription": "Schließen Sie den aktuellen Chrome-Tab und kehren Sie zum zuvor aktiven Tab im selben Fenster zurück.",
+    "skipLink": "Zum Inhalt springen",
+    "languagesLink": "Sprachen",
+    "h1": "Nach dem Schließen des aktuellen Tabs zum zuvor aktiven Chrome-Tab zurückkehren",
+    "lede": "Link geprüft oder Suchergebnis gelesen? Schließen Sie den Tab und Sie sind wieder in dem Tab, den Sie gerade davor verwendet haben. Installieren Sie Last Tab Focus und surfen Sie wie gewohnt. Einrichten müssen Sie nichts.",
+    "installButton": "Im Chrome Web Store installieren",
+    "sourceButton": "Quellcode auf GitHub ansehen",
+    "introAlt": "Chrome kehrt vom geschlossenen aktuellen Tab zum zuvor aktiven Tab zurück",
+    "problemTitle": "Der Tab daneben ist nicht immer der Tab, von dem Sie kamen",
+    "problemText": "Wenn Sie einen Tab schließen, richtet sich Chrome bei der Auswahl des nächsten Tabs eventuell nach der Tableiste statt nach Ihrem tatsächlichen Weg. Dann landen Sie nicht dort, wo Sie es erwarten: bei dem, was Sie gerade davor gelesen haben.",
+    "stripLabel": "Reihenfolge in der Tableiste",
+    "stripHeading": "A · B · C",
+    "stripText": "Nach dem Wechsel von A zu C ist B der benachbarte Tab.",
+    "historyLabel": "Ihr tatsächlicher Verlauf",
+    "historyHeading": "A → C → schließen",
+    "historyText": "Last Tab Focus kehrt zu A zurück, weil A der zuvor aktive Tab war.",
+    "howTitle": "Eine Funktion, dreifach gezeigt",
+    "howText": "Die Erweiterung ändert den Fokus erst, nachdem der aktuelle Tab geschlossen wurde. Sie fügt kein Pop-up und keine Einstellungsseite hinzu.",
+    "shot1Alt": "Grundfunktion: schließen und zurückkehren",
+    "shot1Title": "Schließen und zurück",
+    "shot1Steps": [
+      "Tab A verwenden.",
+      "Zu Tab B wechseln.",
+      "B mit <kbd>Strg</kbd>+<kbd>W</kbd> oder <kbd>Command</kbd>+<kbd>W</kbd> schließen.",
+      "Chrome kehrt zu A zurück."
+    ],
+    "shot2Alt": "Rückkehr nach Nutzungsverlauf statt nach Reihenfolge der Nachbar-Tabs",
+    "shot2Title": "Nutzungsreihenfolge statt Tab-Position",
+    "shot2Text": "A verwenden, zu C wechseln, dann C schließen. Der Fokus kehrt zu A zurück, nicht zum benachbarten Tab B.",
+    "shot3Alt": "Beim Schließen mehrerer Tabs schrittweise durch den Fokusverlauf zurück",
+    "shot3Title": "Mehrere Tabs schließen",
+    "shot3Text": "Nach A → B → C führt das Schließen von C zurück zu B. Wird danach B geschlossen, geht es zurück zu A.",
+    "scopeTitle": "Geschlossene Tabs werden nicht wieder geöffnet",
+    "scopeText": "Beim erneuten Öffnen eines geschlossenen Tabs kehrt die geschlossene Seite zurück. Last Tab Focus macht etwas Engeres: Es bestimmt, welcher bereits geöffnete Tab den Fokus erhält, nachdem der aktuelle Tab geschlossen wurde.",
+    "sameWindowTitle": "Im selben Chrome-Fenster",
+    "sameWindowText": "Der Fokusverlauf wird für jedes Fenster getrennt geführt. Die Erweiterung springt daher nicht in ein anderes Chrome-Fenster.",
+    "notManagerTitle": "Kein Tab-Manager",
+    "notManagerText": "Keine Tabgruppen, keine Seitenleiste, kein Sitzungsmanager, keine gespeicherten Arbeitsbereiche, kein Konto und kein Synchronisierungsdienst.",
+    "privacyTitle": "Lokal und bewusst schlank",
+    "privacyText": "Der Fokusverlauf der Tabs bleibt im Sitzungsspeicher von Chrome und dient nur dazu, den vorherigen noch geöffneten Tab auszuwählen.",
+    "noAnalyticsTitle": "Keine Analyse",
+    "noAnalyticsText": "Kein Tracking-Skript, keine Cookies, keine Nutzungsanalyse.",
+    "noExternalTitle": "Keine externe Kommunikation",
+    "noExternalText": "Keine API-Aufrufe, keine externen Dienste, keine extern geladenen Schriftarten.",
+    "noSendTitle": "Keine Übertragung von Browserdaten",
+    "noSendText": "Ihr Tab-Verlauf wird nirgendwohin übertragen.",
+    "faqTitle": "Häufig gestellte Fragen",
+    "faq": [
+      {
+        "q": "Wie probiere ich die Erweiterung nach der Installation aus?",
+        "a": "Öffnen Sie zwei Tabs, wechseln Sie von A zu B und schließen Sie B. Wenn Sie wieder bei A landen, funktioniert sie. Sie müssen weder auf das Erweiterungssymbol klicken noch eine Einstellungsseite öffnen."
+      },
+      {
+        "q": "Bleibt die Tab-Reihenfolge nach einem Neustart von Chrome erhalten?",
+        "a": "Nein. Die Reihenfolge wird beim Neustart von Chrome zurückgesetzt. Wechseln Sie zwischen Tabs, um einen neuen Verlauf aufzubauen. Auch beim Deaktivieren oder Aktualisieren der Erweiterung wird sie zurückgesetzt."
+      },
+      {
+        "q": "Warum bin ich bei einem anderen Tab gelandet als erwartet?",
+        "a": "Wenn der Verlauf keinen früheren Tab enthält, etwa direkt nach der Installation, wählt Chrome den nächsten Tab wie gewohnt. Wechseln Sie im selben Fenster zwischen zwei Tabs und schließen Sie dann den aktuellen. Besteht das Problem weiterhin, melden Sie sich bitte über die Links unten."
+      },
+      {
+        "q": "Wie melde ich ein Problem?",
+        "a": "<a href=\"{bugReportUrl}\">Melden Sie einen Fehler auf GitHub</a> und geben Sie Ihre Chrome-Version, die Version der Erweiterung, Ihr Betriebssystem, die Reihenfolge Ihrer Tab-Wechsel und das Verhalten beim Schließen an. Sie können die Tabs A, B und C nennen; Seiteninhalte und URLs werden nicht benötigt. Wenn Sie GitHub nicht verwenden, können Sie auch <a href=\"{mailUrl}\">eine E-Mail senden</a>."
+      },
+      {
+        "q": "Stellt die Erweiterung einen bereits geschlossenen Tab wieder her?",
+        "a": "Nein. Verwenden Sie dafür den Chrome-Befehl zum erneuten Öffnen geschlossener Tabs. Last Tab Focus wählt nach dem Schließen des aktuellen Tabs einen noch geöffneten Tab aus."
+      },
+      {
+        "q": "Funktioniert es mit Strg+W und Command+W?",
+        "a": "Ja. Die Erweiterung reagiert, sobald Chrome den aktuellen Tab schließt – ob mit Strg+W unter Windows/Linux, mit Command+W unter macOS, über die Schaltfläche zum Schließen des Tabs oder auf einem anderen üblichen Weg."
+      },
+      {
+        "q": "Wechselt die Erweiterung zwischen Chrome-Fenstern?",
+        "a": "Nein. Sie kehrt zum zuvor aktiven Tab im selben Fenster zurück."
+      },
+      {
+        "q": "Werden Daten erfasst?",
+        "a": "Nein. Es gibt keine Analyse, kein Tracking, kein Konto, keine externe Kommunikation und keine Übertragung von Browserdaten. Den genauen Umfang finden Sie in der Datenschutzerklärung."
+      }
+    ],
+    "footerText": "Open-Source-Erweiterung für Chrome von sakataka.",
+    "footerNavLabel": "Fußzeile",
+    "privacyPolicy": "Datenschutzerklärung",
+    "languagesNavLabel": "Sprachen der Website"
+  },
+  "source": {
+    "messages": "826a9f964563",
+    "store": "8896d62a9eb7",
+    "site": "f932ca8ea7a5"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Last Tab Focus - Voltar à guia anterior ao fechar",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Ao fechar a guia atual, volte para a que você estava usando logo antes na mesma janela do Chrome. Não precisa configurar nada.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  }
+}

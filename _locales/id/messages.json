@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Last Tab Focus - Tutup Tab, Kembali ke Tab Sebelumnya",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Tutup tab dan kembali ke tab yang baru saja Anda gunakan di jendela Chrome yang sama. Tanpa perlu pengaturan.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  }
+}

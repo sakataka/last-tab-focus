@@ -1,0 +1,111 @@
+{
+  "locale": "no",
+  "nativeName": "Norsk",
+  "extensionName": "Last Tab Focus - Tilbake til forrige fane ved lukking",
+  "extensionDescription": "Lukk fanen og gå tilbake til den du brukte rett før i samme Chrome-vindu. Ingen innstillinger er nødvendige.",
+  "storeDescription": [
+    "Ferdig med å sjekke en lenke eller lese et søkeresultat? Lukk fanen og gå tilbake til den du nettopp brukte. Last Tab Focus husker i hvilken rekkefølge du bruker fanene i hvert Chrome-vindu. Du trenger ikke å stille inn noe.",
+    "Bruk Chrome som vanlig. Lukk den gjeldende fanen med lukkeknappen, Ctrl+W på Windows/Linux eller Command+W på Mac. Den sist brukte fanen som fortsatt er åpen i samme vindu, blir aktiv.",
+    "Et eksempel: Du har fanene A, B og C åpne, bytter fra A til C og lukker C. Da kommer du tilbake til A. Hvis du går fra A til B og deretter til C, kommer du tilbake til B når du lukker C, og til A når du lukker B.",
+    "Prøv etter installering: Bytt mellom to faner, og lukk den gjeldende. Utvidelsen har verken et forgrunnsvindu eller en innstillingsside.",
+    "Rekkefølgen du bruker fanene i, lagres bare i nettleseren for den gjeldende økten og tilbakestilles når du starter Chrome på nytt. Hvis det ikke finnes noen tidligere fane å gå tilbake til, velger Chrome neste fane som vanlig. Utvidelsen åpner ikke lukkede faner på nytt.",
+    "Den trenger bare tillatelsen storage og leser ikke sideadresser, titler eller innhold. Ingen analyse, sporing eller eksterne tilkoblinger. Ingen nettleserdata sendes noe sted.",
+    "Spørsmål eller problemer? Besøk nettstedet for hjelp, eller rapporter et problem på GitHub:\n{siteUrl}\n{issuesUrl}"
+  ],
+  "site": {
+    "title": "Last Tab Focus – Tilbake til forrige Chrome-fane når du lukker en fane",
+    "metaDescription": "Lukk den gjeldende Chrome-fanen og gå tilbake til fanen du sist brukte i samme vindu – ikke nabofanen og ikke en lukket fane som åpnes på nytt.",
+    "ogTitle": "Last Tab Focus – Forrige fane ved lukking",
+    "ogDescription": "Gå tilbake til den sist brukte Chrome-fanen når du lukker den gjeldende fanen.",
+    "ldDescription": "Lukk den gjeldende Chrome-fanen og gå tilbake til fanen du sist brukte i samme vindu.",
+    "skipLink": "Gå til innholdet",
+    "languagesLink": "Språk",
+    "h1": "Gå tilbake til den sist brukte Chrome-fanen når du lukker den gjeldende fanen",
+    "lede": "Ferdig med å sjekke en lenke eller lese et søkeresultat? Lukk fanen og gå tilbake til den du nettopp brukte. Installer Last Tab Focus og bruk nettleseren som vanlig. Du trenger ikke å stille inn noe.",
+    "installButton": "Installer fra Chrome Nettmarked",
+    "sourceButton": "Se kildekoden på GitHub",
+    "introAlt": "Chrome går tilbake fra den lukkede gjeldende fanen til den sist brukte fanen",
+    "problemTitle": "Fanen ved siden av er ikke alltid fanen du kom fra",
+    "problemText": "Når du lukker en fane, kan Chrome velge neste fane ut fra rekkefølgen i fanelinjen i stedet for veien du nettopp har gått. Da stemmer det ikke alltid at du kommer tilbake til det du nettopp leste når du lukker den gjeldende siden.",
+    "stripLabel": "Rekkefølge i fanelinjen",
+    "stripHeading": "A · B · C",
+    "stripText": "Etter at du har byttet fra A til C, er nabofanen B.",
+    "historyLabel": "Den faktiske historikken din",
+    "historyHeading": "A → C → lukk",
+    "historyText": "Last Tab Focus går tilbake til A, fordi A var den sist brukte fanen.",
+    "howTitle": "Én funksjon, vist på tre måter",
+    "howText": "Utvidelsen endrer bare fokus etter at den gjeldende fanen er lukket. Den legger ikke til noe forgrunnsvindu eller noen innstillingsside.",
+    "shot1Alt": "Grunnleggende funksjon: lukk og gå tilbake",
+    "shot1Title": "Lukk og gå tilbake",
+    "shot1Steps": [
+      "Bruk fane A.",
+      "Bytt til fane B.",
+      "Lukk B med <kbd>Ctrl</kbd>+<kbd>W</kbd> eller <kbd>Command</kbd>+<kbd>W</kbd>.",
+      "Chrome går tilbake til A."
+    ],
+    "shot2Alt": "Tilbake etter brukshistorikk i stedet for nabofanen",
+    "shot2Title": "Historikk, ikke plassering",
+    "shot2Text": "Bruk A, bytt til C, og lukk C. Fokus går tilbake til A i stedet for nabofanen B.",
+    "shot3Alt": "Tilbake gjennom fanehistorikken når flere faner lukkes",
+    "shot3Title": "Lukk flere faner",
+    "shot3Text": "Etter A → B → C tar lukking av C deg tilbake til B. Lukker du deretter B, kommer du tilbake til A.",
+    "scopeTitle": "Den åpner ikke lukkede faner på nytt",
+    "scopeText": "Når du åpner en lukket fane på nytt, kommer den lukkede siden tilbake. Last Tab Focus gjør noe mer avgrenset: Den velger hvilken fane som allerede er åpen, som får fokus når den gjeldende fanen lukkes.",
+    "sameWindowTitle": "Samme Chrome-vindu",
+    "sameWindowText": "Historikken holdes atskilt for hvert vindu, så utvidelsen hopper ikke til et annet Chrome-vindu.",
+    "notManagerTitle": "Ikke en fanebehandler",
+    "notManagerText": "Ingen fanegrupper, sidepanel, øktbehandling, lagrede arbeidsområder, konto eller synkronisering.",
+    "privacyTitle": "Lokal og bevisst enkel",
+    "privacyText": "Fanehistorikken ligger i Chromes øktlagring og brukes bare til å velge den forrige åpne fanen.",
+    "noAnalyticsTitle": "Ingen analyse",
+    "noAnalyticsText": "Ingen sporingsskript, informasjonskapsler eller bruksanalyse.",
+    "noExternalTitle": "Ingen ekstern kommunikasjon",
+    "noExternalText": "Ingen API-kall, eksterne tjenester eller eksterne skrifttyper.",
+    "noSendTitle": "Ingen nettleserdata sendes",
+    "noSendText": "Fanehistorikken din sendes ikke noe sted.",
+    "faqTitle": "Vanlige spørsmål",
+    "faq": [
+      {
+        "q": "Hvordan prøver jeg den etter installering?",
+        "a": "Åpne to faner, bytt fra A til B, og lukk B. Hvis du kommer tilbake til A, fungerer den. Du trenger ikke å klikke på utvidelsesikonet eller åpne en innstillingsside."
+      },
+      {
+        "q": "Husker den fanerekkefølgen når Chrome startes på nytt?",
+        "a": "Nei. Rekkefølgen tilbakestilles når Chrome starter på nytt. Bytt mellom faner for å bygge opp en ny historikk. Den tilbakestilles også når utvidelsen deaktiveres eller oppdateres."
+      },
+      {
+        "q": "Hvorfor kom jeg tilbake til en annen fane enn jeg forventet?",
+        "a": "Hvis det ikke finnes noen tidligere fane i historikken, for eksempel rett etter installering, velger Chrome neste fane som vanlig. Prøv å bytte mellom to faner i samme vindu, og lukk deretter den gjeldende. Hvis problemet vedvarer, kan du ta kontakt nedenfor."
+      },
+      {
+        "q": "Hvordan rapporterer jeg et problem?",
+        "a": "<a href=\"{bugReportUrl}\">Rapporter en feil på GitHub</a> med Chrome-versjonen, utvidelsesversjonen, operativsystemet, rekkefølgen du byttet faner i, og hva som skjedde da du lukket en. Du kan kalle fanene A, B og C; sideinnhold og URL-er er ikke nødvendig. Hvis du ikke bruker GitHub, kan du <a href=\"{mailUrl}\">sende en e-post</a>."
+      },
+      {
+        "q": "Gjenoppretter den en fane jeg allerede har lukket?",
+        "a": "Nei. Bruk Chromes kommando for å åpne en lukket fane på nytt til det. Last Tab Focus velger en fane som fortsatt er åpen, når den gjeldende fanen lukkes."
+      },
+      {
+        "q": "Fungerer den med Ctrl+W og Command+W?",
+        "a": "Ja. Den reagerer når Chrome lukker den gjeldende fanen, enten du bruker Ctrl+W på Windows/Linux, Command+W på macOS, lukkeknappen på fanen eller en annen vanlig måte å lukke på."
+      },
+      {
+        "q": "Bytter den mellom Chrome-vinduer?",
+        "a": "Nei. Den går tilbake til den sist brukte fanen i samme vindu."
+      },
+      {
+        "q": "Samler den inn data?",
+        "a": "Nei. Det finnes ingen analyse, sporing, konto, ekstern kommunikasjon eller overføring av nettleserdata. Se personvernerklæringen for nøyaktig omfang."
+      }
+    ],
+    "footerText": "Chrome-utvidelse med åpen kildekode fra sakataka.",
+    "footerNavLabel": "Bunntekst",
+    "privacyPolicy": "Personvernerklæring",
+    "languagesNavLabel": "Nettstedets språk"
+  },
+  "source": {
+    "messages": "826a9f964563",
+    "store": "8896d62a9eb7",
+    "site": "f932ca8ea7a5"
+  }
+}

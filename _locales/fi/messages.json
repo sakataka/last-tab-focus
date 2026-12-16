@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Last Tab Focus - Palaa edelliseen välilehteen, kun suljet nykyisen",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Kun suljet välilehden, palaat samassa Chrome-ikkunassa siihen välilehteen, jota käytit juuri sitä ennen. Ei asetuksia.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  }
+}

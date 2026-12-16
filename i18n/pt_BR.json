@@ -1,0 +1,111 @@
+{
+  "locale": "pt_BR",
+  "nativeName": "Português (Brasil)",
+  "extensionName": "Last Tab Focus - Voltar à guia anterior ao fechar",
+  "extensionDescription": "Ao fechar a guia atual, volte para a que você estava usando logo antes na mesma janela do Chrome. Não precisa configurar nada.",
+  "storeDescription": [
+    "Terminou de conferir um link ou de ler um resultado de pesquisa? Feche a guia e volte para a que você estava usando logo antes. O Last Tab Focus guarda a ordem em que você usa as guias em cada janela do Chrome. Não há nada para configurar.",
+    "Use o Chrome normalmente. Feche a guia atual pelo botão de fechar, com Ctrl+W no Windows/Linux ou com Command+W no Mac. Entre as guias que continuam abertas na mesma janela, a que você usou por último fica ativa.",
+    "Por exemplo, com as guias A, B e C abertas, passe de A para C e feche C: você volta para A. Se você usar A → B → C, fechar C leva você para B, e fechar B leva você para A.",
+    "Para testar depois de instalar, alterne entre duas guias e feche a atual. Não há pop-up nem tela de configurações.",
+    "A ordem de uso das guias fica salva no navegador apenas durante a sessão atual e é apagada quando você reinicia o Chrome. Se não houver uma guia anterior para a qual voltar, o Chrome escolhe a próxima guia como de costume. Esta extensão não reabre guias fechadas.",
+    "Ela precisa apenas da permissão de armazenamento (storage) e não lê endereços, títulos nem conteúdo das páginas. Sem análise de uso, rastreamento ou conexões externas. Nenhum dado de navegação é enviado para lugar nenhum.",
+    "Dúvidas ou problemas? Visite o site para obter ajuda ou relate um problema no GitHub:\n{siteUrl}\n{issuesUrl}"
+  ],
+  "site": {
+    "title": "Last Tab Focus – Volte à guia anterior do Chrome ao fechar uma guia",
+    "metaDescription": "Feche a guia atual do Chrome e volte para a que você usava logo antes na mesma janela. A posição das guias não importa, e as guias fechadas não são reabertas.",
+    "ogTitle": "Last Tab Focus – Guia anterior ao fechar",
+    "ogDescription": "Volte para a guia do Chrome que você estava usando antes depois de fechar a guia atual.",
+    "ldDescription": "Feche a guia atual do Chrome e volte para a guia que você estava usando antes, na mesma janela.",
+    "skipLink": "Pular para o conteúdo",
+    "languagesLink": "Idiomas",
+    "h1": "Ao fechar a guia atual, volte para a guia do Chrome que você estava usando logo antes",
+    "lede": "Terminou de conferir um link ou de ler um resultado de pesquisa? Feche a guia e volte para a que você estava usando antes. Instale o Last Tab Focus e navegue normalmente. Não há nada para configurar.",
+    "installButton": "Instalar pela Chrome Web Store",
+    "sourceButton": "Ver o código-fonte no GitHub",
+    "introAlt": "O Chrome saindo da guia atual fechada e voltando para a guia usada anteriormente",
+    "problemTitle": "A guia ao lado nem sempre é a guia de onde você veio",
+    "problemText": "Quando você fecha uma guia, o Chrome pode escolher a próxima seguindo a ordem da barra de guias, e não o caminho que você fez. Isso quebra a expectativa simples de que, ao fechar a página atual, você volta para o que estava lendo.",
+    "stripLabel": "Ordem na barra de guias",
+    "stripHeading": "A · B · C",
+    "stripText": "Depois de passar de A para C, a guia vizinha é B.",
+    "historyLabel": "O que você realmente usou",
+    "historyHeading": "A → C → fechar",
+    "historyText": "O Last Tab Focus volta para A, porque A foi a guia usada antes.",
+    "howTitle": "Um único comportamento, mostrado de três formas",
+    "howText": "A extensão só muda o foco depois que a guia atual é fechada. Ela não adiciona pop-up nem tela de configurações.",
+    "shot1Alt": "Comportamento básico: fechar e voltar",
+    "shot1Title": "Feche e volte",
+    "shot1Steps": [
+      "Use a guia A.",
+      "Passe para a guia B.",
+      "Feche B com <kbd>Ctrl</kbd>+<kbd>W</kbd> ou <kbd>Command</kbd>+<kbd>W</kbd>.",
+      "O Chrome volta para A."
+    ],
+    "shot2Alt": "Voltando pelo histórico de uso, e não pela ordem das guias vizinhas",
+    "shot2Title": "Ordem de uso, não posição",
+    "shot2Text": "Use A, passe para C e feche C. O foco volta para A, e não para a guia vizinha B.",
+    "shot3Alt": "Voltando pelo histórico de foco das guias ao fechar várias guias",
+    "shot3Title": "Feche várias guias",
+    "shot3Text": "Depois de usar A → B → C, fechar C volta para B. Em seguida, fechar B volta para A.",
+    "scopeTitle": "Não reabre guias fechadas",
+    "scopeText": "Reabrir uma guia fechada traz de volta a página que foi fechada. O Last Tab Focus faz algo mais restrito: escolhe qual das guias já abertas recebe o foco depois que a guia atual é fechada.",
+    "sameWindowTitle": "Mesma janela do Chrome",
+    "sameWindowText": "O histórico de foco é guardado separadamente para cada janela, então a extensão não pula para outra janela do Chrome.",
+    "notManagerTitle": "Não é um gerenciador de guias",
+    "notManagerText": "Sem grupos de guias, painel lateral, gerenciador de sessões, espaços de trabalho salvos, conta ou serviço de sincronização.",
+    "privacyTitle": "Local e propositalmente pequena",
+    "privacyText": "O histórico de foco das guias fica no armazenamento de sessão do Chrome e é usado apenas para escolher a guia anterior que ainda está aberta.",
+    "noAnalyticsTitle": "Sem análise de uso",
+    "noAnalyticsText": "Sem script de rastreamento, cookies ou análise de uso.",
+    "noExternalTitle": "Sem comunicação externa",
+    "noExternalText": "Sem chamadas de API, serviços remotos ou carregamento de fontes externas.",
+    "noSendTitle": "Nenhum dado de navegação enviado",
+    "noSendText": "Seu histórico de guias não é transmitido para lugar nenhum.",
+    "faqTitle": "Perguntas frequentes",
+    "faq": [
+      {
+        "q": "Como testo depois de instalar?",
+        "a": "Abra duas guias, passe de A para B e feche B. Se você voltar para A, está funcionando. Não é preciso clicar no ícone da extensão nem abrir uma tela de configurações."
+      },
+      {
+        "q": "Ela lembra a ordem das guias depois que reinicio o Chrome?",
+        "a": "Não. A ordem é zerada quando o Chrome é reiniciado. Alterne entre as guias para criar um novo histórico. Desativar ou atualizar a extensão também zera a ordem."
+      },
+      {
+        "q": "Por que voltou para uma guia diferente da que eu esperava?",
+        "a": "Se não houver uma guia anterior no histórico, como logo depois da instalação, o Chrome escolhe a próxima guia como de costume. Alterne entre duas guias na mesma janela e feche a atual. Se o problema continuar, entre em contato pelos links abaixo."
+      },
+      {
+        "q": "Como relato um problema?",
+        "a": "<a href=\"{bugReportUrl}\">Relate um bug no GitHub</a> informando a versão do Chrome, a versão da extensão, o sistema operacional, a ordem em que você alternou entre as guias e o que aconteceu ao fechar uma delas. Você pode chamar as guias de A, B e C; o conteúdo das páginas e os URLs não são necessários. Se você não usa o GitHub, pode <a href=\"{mailUrl}\">enviar um e-mail</a>."
+      },
+      {
+        "q": "Ela restaura uma guia que já fechei?",
+        "a": "Não. Para isso, use o comando do Chrome para reabrir a guia fechada. O Last Tab Focus escolhe uma guia que ainda está aberta depois que a guia atual é fechada."
+      },
+      {
+        "q": "Funciona com Ctrl+W e Command+W?",
+        "a": "Sim. Ela age sempre que o Chrome fecha a guia atual, seja com Ctrl+W no Windows/Linux, com Command+W no macOS, pelo botão de fechar da guia ou por outra forma padrão de fechar."
+      },
+      {
+        "q": "Ela muda de uma janela do Chrome para outra?",
+        "a": "Não. Ela volta para a guia usada anteriormente na mesma janela."
+      },
+      {
+        "q": "Ela coleta dados?",
+        "a": "Não. Não há análise de uso, rastreamento, conta, comunicação externa nem envio de dados de navegação. Consulte a política de privacidade para ver o escopo exato."
+      }
+    ],
+    "footerText": "Extensão de código aberto para o Chrome, criada por sakataka.",
+    "footerNavLabel": "Rodapé",
+    "privacyPolicy": "Política de privacidade",
+    "languagesNavLabel": "Idiomas do site"
+  },
+  "source": {
+    "messages": "826a9f964563",
+    "store": "8896d62a9eb7",
+    "site": "f932ca8ea7a5"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "last-tab-focus",
+  "private": true,
+  "scripts": {
+    "test": "node --test *.test.mjs && bun scripts/i18n.ts check",
+    "i18n:build": "bun scripts/i18n.ts build",
+    "i18n:check": "bun scripts/i18n.ts check",
+    "i18n:mark": "bun scripts/i18n.ts mark",
+    "package": "bun scripts/i18n.ts package"
+  }
+}

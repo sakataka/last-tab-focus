@@ -38,7 +38,7 @@ img { display: block; max-width: 100%; }
 .skip-link {
   position: absolute;
   top: -5rem;
-  left: 1rem;
+  inset-inline-start: 1rem;
   z-index: 10;
   padding: .7rem 1rem;
   background: var(--text);
@@ -125,7 +125,7 @@ p { margin: 0 0 1rem; }
 .screenshot-card { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(250px, .4fr); align-items: center; }
 .screenshot-card img { width: 100%; }
 .screenshot-copy { padding: 1.5rem; }
-.steps { margin: 0; padding-left: 1.25rem; }
+.steps { margin: 0; padding-inline-start: 1.25rem; }
 .steps li + li { margin-top: .45rem; }
 
 kbd {
@@ -145,6 +145,8 @@ details p { max-width: 72ch; margin: .8rem 0 0; color: var(--muted); }
 
 footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding-block: 2.2rem; color: var(--muted); font-size: .95rem; }
 footer nav { display: flex; flex-wrap: wrap; gap: 1rem; }
+footer .languages { flex-basis: 100%; gap: .35rem 1rem; padding-top: 1.2rem; border-top: 1px solid var(--line); scroll-margin-top: 1rem; }
+footer .languages [aria-current] { color: var(--text); font-weight: 700; }
 
 @media (max-width: 820px) {
   .intro { grid-template-columns: 1fr; padding-top: 2rem; }

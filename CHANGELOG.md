@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.14
+
+- Add 25 languages to the extension name, short description, store description and website: Romanian, German, French, Spanish (Spain and Latin America), Portuguese (Brazil and Portugal), Polish, Turkish, Korean, Dutch, Ukrainian, Czech, Hungarian, Swedish, Danish, Norwegian, Finnish, Greek, Bulgarian, Vietnamese, Indonesian, Thai, Arabic and Hindi (31 languages in total)
+- Review the existing Chinese, Russian and Italian texts and add website pages for them
+- Keep every translated text in `i18n/<locale>.json` and generate `_locales`, the store descriptions and the website from it, with an automated check
+- Link each store description to the website page in the same language
+- No extension behavior, permission, storage, or network changes
+
 ## 1.1.13
 
 - Remove the placeholder author field from the manifest

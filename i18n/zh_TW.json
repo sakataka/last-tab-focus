@@ -1,0 +1,111 @@
+{
+  "locale": "zh_TW",
+  "nativeName": "繁體中文",
+  "extensionName": "Last Tab Focus - 關閉目前分頁後回到上次使用的分頁",
+  "extensionDescription": "關閉分頁，回到同一個 Chrome 視窗中剛才瀏覽的分頁。不用設定，安裝後就能使用。",
+  "storeDescription": [
+    "查完資料、看完連結裡的內容，關掉分頁，就能回到先前使用的分頁。Last Tab Focus 會記住每個 Chrome 視窗中分頁的使用順序，不用另外設定。",
+    "照常使用 Chrome 就好。按一下分頁的關閉按鈕，或按 Ctrl+W（Windows/Linux）、Command+W（Mac）關閉目前的分頁，就會切換到同一個視窗中最近使用過、而且還開著的分頁。",
+    "例如，開著 A、B、C 三個分頁，從 A 切換到 C 後關閉 C，就會回到 A。如果依 A → B → C 的順序瀏覽，關閉 C 會回到 B，再關閉 B 就會回到 A。",
+    "安裝後，可以先在兩個分頁之間切換，再關閉目前的分頁，試試看效果。不用開啟擴充功能的彈出式視窗或設定頁面。",
+    "分頁的使用順序只保存在瀏覽器裡，重新啟動 Chrome 後就會清除。如果沒有可以切換回去的分頁，Chrome 會依原本的方式選擇下一個分頁。這個擴充功能不會重新開啟已關閉的分頁。",
+    "只需要 storage 權限，不讀取網頁的網址、標題或內容。不分析使用情況、不追蹤使用者、不連線到外部服務，也不傳送瀏覽資料。",
+    "使用說明與常見問題請見官網；遇到問題可以到 GitHub 回報：\n{siteUrl}\n{issuesUrl}"
+  ],
+  "site": {
+    "title": "Last Tab Focus – 關閉 Chrome 分頁後回到上次使用的分頁",
+    "metaDescription": "關閉目前的 Chrome 分頁後，回到同一個視窗中剛才使用的分頁——不是旁邊的分頁，也不是重新開啟已關閉的分頁。",
+    "ogTitle": "Last Tab Focus – 關閉後回到上一個分頁",
+    "ogDescription": "關閉目前的分頁後，回到剛才使用的 Chrome 分頁。",
+    "ldDescription": "關閉目前的 Chrome 分頁後，回到同一個視窗中剛才使用的分頁。",
+    "skipLink": "跳至主要內容",
+    "languagesLink": "語言",
+    "h1": "關閉目前的分頁後，回到剛才使用的 Chrome 分頁",
+    "lede": "查完資料、看完連結裡的內容，關掉分頁，就能回到剛才瀏覽的頁面。安裝 Last Tab Focus 後照常瀏覽就好，不用另外設定。",
+    "installButton": "從 Chrome 線上應用程式商店安裝",
+    "sourceButton": "在 GitHub 上查看原始碼",
+    "introAlt": "Chrome 關閉目前的分頁後回到剛才使用的分頁",
+    "problemTitle": "旁邊的分頁，不一定是你剛才看的那一個",
+    "problemText": "關閉分頁時，Chrome 可能會依分頁列的排列選擇下一個分頁，而不是依你最近的瀏覽路徑。這樣一來，「關掉目前的頁面就回到剛才看的內容」這個簡單的預期就落空了。",
+    "stripLabel": "分頁列順序",
+    "stripHeading": "A · B · C",
+    "stripText": "從 A 切換到 C 後，C 旁邊的是 B。",
+    "historyLabel": "實際使用紀錄",
+    "historyHeading": "A → C → 關閉",
+    "historyText": "Last Tab Focus 會回到 A，因為 A 是剛才使用的分頁。",
+    "howTitle": "一個功能，三個範例",
+    "howText": "這個擴充功能只在目前的分頁關閉後改變焦點，不會加入彈出式視窗或設定頁面。",
+    "shot1Alt": "關閉分頁後回到剛才分頁的基本操作",
+    "shot1Title": "關閉並返回",
+    "shot1Steps": [
+      "使用分頁 A。",
+      "切換到分頁 B。",
+      "按 <kbd>Ctrl</kbd>+<kbd>W</kbd> 或 <kbd>Command</kbd>+<kbd>W</kbd> 關閉 B。",
+      "Chrome 回到 A。"
+    ],
+    "shot2Alt": "依使用紀錄而不是分頁相鄰順序返回",
+    "shot2Title": "依使用順序，不依分頁位置",
+    "shot2Text": "使用 A 後切換到 C，再關閉 C，會回到 A，而不是旁邊的 B。",
+    "shot3Alt": "連續關閉多個分頁時沿著使用紀錄依序返回",
+    "shot3Title": "連續關閉多個分頁",
+    "shot3Text": "依 A → B → C 的順序使用後，關閉 C 會回到 B，再關閉 B 就會回到 A。",
+    "scopeTitle": "不會重新開啟已關閉的分頁",
+    "scopeText": "重新開啟已關閉的分頁，是把關掉的頁面找回來。Last Tab Focus 做的事更單純：目前的分頁關閉後，決定由哪個還開著的分頁取得焦點。",
+    "sameWindowTitle": "僅限同一個 Chrome 視窗",
+    "sameWindowText": "每個視窗的使用紀錄分開保存，所以不會跳到另一個 Chrome 視窗。",
+    "notManagerTitle": "不是分頁管理工具",
+    "notManagerText": "沒有分頁群組、側邊面板、工作階段管理、工作區儲存、帳戶或同步服務。",
+    "privacyTitle": "在本機運作，功能精簡",
+    "privacyText": "分頁的使用紀錄保存在 Chrome 的工作階段儲存空間中，只用來選擇剛才使用、而且還開著的分頁。",
+    "noAnalyticsTitle": "沒有數據分析",
+    "noAnalyticsText": "沒有追蹤指令碼、Cookie 或使用情況分析。",
+    "noExternalTitle": "沒有外部連線",
+    "noExternalText": "不呼叫 API、不連線到遠端服務，也不載入外部字型。",
+    "noSendTitle": "不傳送瀏覽資料",
+    "noSendText": "你的分頁使用紀錄不會傳送到任何地方。",
+    "faqTitle": "常見問題",
+    "faq": [
+      {
+        "q": "安裝後要怎麼試用？",
+        "a": "開啟兩個分頁，從 A 切換到 B，然後關閉 B。如果回到 A，就表示已經生效。不需要點擊擴充功能圖示，也不需要開啟設定頁面。"
+      },
+      {
+        "q": "重新啟動 Chrome 後還會記得分頁的使用順序嗎？",
+        "a": "不會。重新啟動 Chrome 後順序會清除，之後切換分頁會重新開始記錄。停用或更新擴充功能後也會清除。"
+      },
+      {
+        "q": "為什麼回到的分頁和預期的不一樣？",
+        "a": "如果使用紀錄中沒有可返回的分頁（例如剛安裝後），Chrome 會依原本的方式選擇下一個分頁。請先在同一個視窗中的兩個分頁之間切換，再關閉目前的分頁。如果問題仍然存在，請透過下方的方式聯絡。"
+      },
+      {
+        "q": "要怎麼回報問題？",
+        "a": "請<a href=\"{bugReportUrl}\">到 GitHub 回報錯誤</a>，並附上 Chrome 版本、擴充功能版本、作業系統、切換分頁的順序，以及關閉分頁後實際發生的情況。可以用 A、B、C 來代稱分頁，不需要提供網頁內容或網址。如果不使用 GitHub，也可以<a href=\"{mailUrl}\">寄送電子郵件</a>。"
+      },
+      {
+        "q": "會還原已經關閉的分頁嗎？",
+        "a": "不會。如需還原，請使用 Chrome 的「重新開啟已關閉的分頁」功能。Last Tab Focus 只會在目前的分頁關閉後，選擇一個還開著的分頁。"
+      },
+      {
+        "q": "按 Ctrl+W 和 Command+W 都有效嗎？",
+        "a": "有效。無論是 Windows/Linux 上的 Ctrl+W、macOS 上的 Command+W、分頁的關閉按鈕，還是其他一般的關閉方式，只要 Chrome 關閉了目前的分頁，就會生效。"
+      },
+      {
+        "q": "會在不同的 Chrome 視窗之間切換嗎？",
+        "a": "不會。只會回到同一個視窗中剛才使用的分頁。"
+      },
+      {
+        "q": "會收集資料嗎？",
+        "a": "不會。沒有數據分析、追蹤、帳戶、外部連線，也不傳送瀏覽資料。詳細範圍請參閱隱私權政策。"
+      }
+    ],
+    "footerText": "由 sakataka 開發的開放原始碼 Chrome 擴充功能。",
+    "footerNavLabel": "頁尾",
+    "privacyPolicy": "隱私權政策",
+    "languagesNavLabel": "網站語言"
+  },
+  "source": {
+    "messages": "826a9f964563",
+    "store": "8896d62a9eb7",
+    "site": "f932ca8ea7a5"
+  }
+}

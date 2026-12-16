@@ -1,0 +1,111 @@
+{
+  "locale": "fr",
+  "nativeName": "Français",
+  "extensionName": "Last Tab Focus - Revenir à l’onglet précédent",
+  "extensionDescription": "Fermez un onglet et revenez à celui que vous utilisiez juste avant, dans la même fenêtre Chrome. Aucune configuration.",
+  "storeDescription": [
+    "Vous avez fini de consulter un lien ou un résultat de recherche ? Fermez l’onglet et revenez à celui que vous utilisiez juste avant. Last Tab Focus mémorise l’ordre dans lequel vous utilisez les onglets dans chaque fenêtre Chrome. Il n’y a rien à configurer.",
+    "Utilisez Chrome comme d’habitude. Fermez l’onglet actuel avec son bouton de fermeture, avec Ctrl+W sous Windows/Linux ou avec Command+W sur Mac. Parmi les onglets encore ouverts dans la même fenêtre, celui que vous avez utilisé en dernier redevient actif.",
+    "Par exemple, avec les onglets A, B et C ouverts, passez de A à C puis fermez C : vous revenez à A. Si vous passez par A → B → C, fermer C vous ramène à B, puis fermer B vous ramène à A.",
+    "Pour l’essayer après l’installation, passez d’un onglet à l’autre, puis fermez l’onglet actuel. Aucune fenêtre pop-up ni page de paramètres n’est nécessaire.",
+    "L’ordre d’utilisation des onglets reste dans votre navigateur, uniquement pour la session en cours. Il n’est pas conservé au redémarrage de Chrome. S’il n’y a pas d’onglet précédent où revenir, Chrome choisit l’onglet suivant comme d’habitude. Cette extension ne rouvre pas les onglets fermés.",
+    "Elle ne demande que l’autorisation storage et ne lit ni l’adresse, ni le titre, ni le contenu des pages. Aucune statistique d’utilisation, aucun suivi, aucune connexion externe. Aucune donnée de navigation n’est envoyée.",
+    "Des questions ou un problème ? Consultez le site pour obtenir de l’aide, ou signalez un problème sur GitHub :\n{siteUrl}\n{issuesUrl}"
+  ],
+  "site": {
+    "title": "Last Tab Focus – Revenir à l’onglet Chrome précédent à la fermeture",
+    "metaDescription": "Fermez l’onglet Chrome actuel et revenez à l’onglet qui était actif juste avant dans la même fenêtre. Sa position ne compte pas et aucun onglet fermé n’est rouvert.",
+    "ogTitle": "Last Tab Focus – Revenir à l’onglet précédent",
+    "ogDescription": "Revenez à l’onglet Chrome actif précédent après avoir fermé l’onglet actuel.",
+    "ldDescription": "Fermez l’onglet Chrome actuel et revenez à l’onglet actif précédent dans la même fenêtre.",
+    "skipLink": "Aller au contenu",
+    "languagesLink": "Langues",
+    "h1": "Revenir à l’onglet Chrome utilisé juste avant en fermant l’onglet actuel",
+    "lede": "Vous avez fini de consulter un lien ou un résultat de recherche ? Fermez l’onglet et revenez à celui que vous utilisiez juste avant. Installez Last Tab Focus et naviguez comme d’habitude. Il n’y a rien à configurer.",
+    "installButton": "Installer depuis le Chrome Web Store",
+    "sourceButton": "Voir le code source sur GitHub",
+    "introAlt": "Chrome revient de l’onglet actuel fermé à l’onglet actif précédent",
+    "problemTitle": "L’onglet voisin n’est pas toujours celui d’où vous venez",
+    "problemText": "Quand vous fermez un onglet, Chrome peut choisir le suivant selon l’ordre de la barre d’onglets plutôt que selon votre parcours récent. Fermer la page actuelle ne vous ramène alors pas forcément à ce que vous lisiez juste avant.",
+    "stripLabel": "Ordre de la barre d’onglets",
+    "stripHeading": "A · B · C",
+    "stripText": "Après être passé de A à C, l’onglet voisin est B.",
+    "historyLabel": "Votre historique réel",
+    "historyHeading": "A → C → fermer",
+    "historyText": "Last Tab Focus revient à A, car A était l’onglet actif précédent.",
+    "howTitle": "Un seul comportement, trois exemples",
+    "howText": "L’extension change l’onglet actif uniquement après la fermeture de l’onglet actuel. Elle n’ajoute ni fenêtre pop-up ni page de paramètres.",
+    "shot1Alt": "Comportement de base : fermer et revenir",
+    "shot1Title": "Fermer et revenir",
+    "shot1Steps": [
+      "Utilisez l’onglet A.",
+      "Passez à l’onglet B.",
+      "Fermez B avec <kbd>Ctrl</kbd>+<kbd>W</kbd> ou <kbd>Command</kbd>+<kbd>W</kbd>.",
+      "Chrome revient à A."
+    ],
+    "shot2Alt": "Retour selon l’historique d’utilisation plutôt que selon l’ordre des onglets voisins",
+    "shot2Title": "L’ordre d’utilisation, pas la position",
+    "shot2Text": "Utilisez A, passez à C, puis fermez C. Vous revenez à A plutôt qu’à l’onglet voisin B.",
+    "shot3Alt": "Remonter l’historique des onglets en fermant plusieurs onglets",
+    "shot3Title": "Fermer plusieurs onglets",
+    "shot3Text": "Après avoir utilisé A → B → C, fermer C vous ramène à B. Fermer ensuite B vous ramène à A.",
+    "scopeTitle": "L’extension ne rouvre pas les onglets fermés",
+    "scopeText": "Rouvrir un onglet fermé fait revenir la page fermée. Last Tab Focus fait quelque chose de plus limité : il choisit quel onglet déjà ouvert devient actif après la fermeture de l’onglet actuel.",
+    "sameWindowTitle": "Même fenêtre Chrome",
+    "sameWindowText": "L’historique des onglets est conservé séparément pour chaque fenêtre : l’extension ne bascule donc jamais vers une autre fenêtre Chrome.",
+    "notManagerTitle": "Pas un gestionnaire d’onglets",
+    "notManagerText": "Pas de groupes d’onglets, de panneau latéral, de gestionnaire de sessions, d’espaces de travail enregistrés, de compte ni de synchronisation.",
+    "privacyTitle": "Locale et volontairement minimale",
+    "privacyText": "L’historique des onglets reste dans le stockage de session de Chrome et sert uniquement à choisir l’onglet précédent encore ouvert.",
+    "noAnalyticsTitle": "Aucune statistique",
+    "noAnalyticsText": "Aucun script de suivi, aucun cookie, aucune statistique d’utilisation.",
+    "noExternalTitle": "Aucune communication externe",
+    "noExternalText": "Aucun appel d’API, aucun service distant, aucune police chargée depuis l’extérieur.",
+    "noSendTitle": "Aucune donnée de navigation envoyée",
+    "noSendText": "Votre historique d’onglets n’est transmis nulle part.",
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Comment l’essayer après l’installation ?",
+        "a": "Ouvrez deux onglets, passez de A à B, puis fermez B. Si vous revenez à A, tout fonctionne. Inutile de cliquer sur l’icône de l’extension ou d’ouvrir une page de paramètres."
+      },
+      {
+        "q": "L’ordre des onglets est-il conservé après le redémarrage de Chrome ?",
+        "a": "Non. L’ordre est réinitialisé au redémarrage de Chrome. Passez d’un onglet à l’autre pour créer un nouvel historique. Désactiver ou mettre à jour l’extension le réinitialise aussi."
+      },
+      {
+        "q": "Pourquoi suis-je revenu à un autre onglet que celui attendu ?",
+        "a": "S’il n’y a pas d’onglet précédent dans l’historique, par exemple juste après l’installation, Chrome choisit l’onglet suivant comme d’habitude. Passez d’un onglet à l’autre dans la même fenêtre, puis fermez l’onglet actuel. Si le problème persiste, contactez-nous via les liens ci-dessous."
+      },
+      {
+        "q": "Comment signaler un problème ?",
+        "a": "<a href=\"{bugReportUrl}\">Signalez un bug sur GitHub</a> en indiquant votre version de Chrome, la version de l’extension, votre système d’exploitation, l’ordre dans lequel vous avez changé d’onglet et ce qui s’est passé à la fermeture. Vous pouvez nommer les onglets A, B et C ; le contenu des pages et les URL ne sont pas nécessaires. Si vous n’utilisez pas GitHub, vous pouvez <a href=\"{mailUrl}\">envoyer un e-mail</a>."
+      },
+      {
+        "q": "Restaure-t-il un onglet que j’ai déjà fermé ?",
+        "a": "Non. Pour cela, utilisez la commande de Chrome pour rouvrir l’onglet fermé. Last Tab Focus sélectionne un onglet encore ouvert après la fermeture de l’onglet actuel."
+      },
+      {
+        "q": "Fonctionne-t-il avec Ctrl+W et Command+W ?",
+        "a": "Oui. Il réagit quand Chrome ferme l’onglet actuel, que vous utilisiez Ctrl+W sous Windows/Linux, Command+W sous macOS, le bouton de fermeture de l’onglet ou une autre méthode de fermeture standard."
+      },
+      {
+        "q": "Passe-t-il d’une fenêtre Chrome à une autre ?",
+        "a": "Non. Il revient à l’onglet actif précédent dans la même fenêtre."
+      },
+      {
+        "q": "Collecte-t-il des données ?",
+        "a": "Non. Aucune statistique, aucun suivi, aucun compte, aucune communication externe ni transmission de données de navigation. Consultez les règles de confidentialité pour en connaître la portée exacte."
+      }
+    ],
+    "footerText": "Extension Chrome open source développée par sakataka.",
+    "footerNavLabel": "Pied de page",
+    "privacyPolicy": "Règles de confidentialité",
+    "languagesNavLabel": "Langues du site"
+  },
+  "source": {
+    "messages": "826a9f964563",
+    "store": "8896d62a9eb7",
+    "site": "f932ca8ea7a5"
+  }
+}

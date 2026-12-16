@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Last Tab Focus - Tilbake til forrige fane ved lukking",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Lukk fanen og gå tilbake til den du brukte rett før i samme Chrome-vindu. Ingen innstillinger er nødvendige.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  }
+}

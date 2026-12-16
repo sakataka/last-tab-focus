@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Last Tab Focus - Tillbaka till föregående flik när du stänger en flik",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Stäng en flik och gå tillbaka till fliken du nyss använde i samma Chrome-fönster. Ingenting behöver ställas in.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  }
+}

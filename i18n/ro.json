@@ -1,0 +1,111 @@
+{
+  "locale": "ro",
+  "nativeName": "Română",
+  "extensionName": "Last Tab Focus - Înapoi la fila anterioară",
+  "extensionDescription": "Închide fila curentă și revino la cea pe care o foloseai chiar înainte în aceeași fereastră Chrome. Nu necesită nicio configurare.",
+  "storeDescription": [
+    "Ai terminat de verificat un link sau de citit un rezultat al căutării? Închide fila și revino la cea pe care o foloseai chiar înainte. Last Tab Focus reține ordinea în care folosești filele în fiecare fereastră Chrome. Nu trebuie configurat nimic.",
+    "Folosește Chrome ca de obicei. Închide fila curentă cu butonul de închidere, cu Ctrl+W pe Windows/Linux sau cu Command+W pe Mac. Dintre filele rămase deschise în aceeași fereastră, devine activă cea pe care ai folosit-o cel mai recent.",
+    "De exemplu, ai deschise filele A, B și C. Treci de la A la C și închizi C: revii la A. Dacă folosești filele în ordinea A → B → C, când închizi C ajungi la B, iar când închizi B ajungi la A.",
+    "Ca să o încerci după instalare, comută între două file și închide-o pe cea curentă. Nu ai nevoie nici de o fereastră pop-up, nici de un ecran de setări.",
+    "Ordinea în care folosești filele rămâne în browser doar pe durata sesiunii curente și nu se păstrează după repornirea Chrome. Dacă nu există o filă anterioară la care să revii, Chrome alege următoarea filă ca de obicei. Extensia nu redeschide filele închise.",
+    "Are nevoie doar de permisiunea storage și nu citește adresele, titlurile sau conținutul paginilor. Fără statistici de utilizare, urmărire sau conexiuni externe. Datele de navigare nu sunt trimise nicăieri.",
+    "Ai întrebări sau probleme? Găsești ajutor pe site sau poți raporta o problemă pe GitHub:\n{siteUrl}\n{issuesUrl}"
+  ],
+  "site": {
+    "title": "Last Tab Focus – Revino la fila anterioară când închizi o filă în Chrome",
+    "metaDescription": "Închide fila curentă din Chrome și revino la fila folosită anterior în aceeași fereastră – nu neapărat la fila alăturată. Filele închise nu sunt redeschise.",
+    "ogTitle": "Last Tab Focus – Înapoi la fila anterioară",
+    "ogDescription": "Revino la fila Chrome folosită anterior după ce închizi fila curentă.",
+    "ldDescription": "Închide fila curentă din Chrome și revino la fila folosită anterior în aceeași fereastră.",
+    "skipLink": "Salt la conținut",
+    "languagesLink": "Limbi",
+    "h1": "Revino la fila Chrome folosită anterior după ce închizi fila curentă",
+    "lede": "Ai terminat de verificat un link sau de citit un rezultat al căutării? Închide fila și revii la cea pe care o foloseai chiar înainte. Instalează Last Tab Focus și navighează ca de obicei. Nu trebuie configurat nimic.",
+    "installButton": "Instalează din Magazinul Chrome Web",
+    "sourceButton": "Vezi codul sursă pe GitHub",
+    "introAlt": "Chrome revine de la fila curentă închisă la fila folosită anterior",
+    "problemTitle": "Fila de alături nu este întotdeauna fila din care ai venit",
+    "problemText": "Când închizi o filă, Chrome poate alege următoarea filă după ordinea din bara de file, nu după drumul tău recent. Asta contrazice așteptarea simplă că, dacă închizi pagina curentă, revii la ce citeai chiar înainte.",
+    "stripLabel": "Ordinea din bara de file",
+    "stripHeading": "A · B · C",
+    "stripText": "După ce treci de la A la C, fila vecină este B.",
+    "historyLabel": "Istoricul tău real",
+    "historyHeading": "A → C → închide",
+    "historyText": "Last Tab Focus revine la A, pentru că A a fost fila folosită anterior.",
+    "howTitle": "Un singur comportament, în trei exemple",
+    "howText": "Extensia schimbă fila activă doar după ce se închide fila curentă. Nu adaugă nicio fereastră pop-up și niciun ecran de setări.",
+    "shot1Alt": "Comportamentul de bază: închizi fila și revii",
+    "shot1Title": "Închizi și revii",
+    "shot1Steps": [
+      "Folosește fila A.",
+      "Treci la fila B.",
+      "Închide B cu <kbd>Ctrl</kbd>+<kbd>W</kbd> sau <kbd>Command</kbd>+<kbd>W</kbd>.",
+      "Chrome revine la A."
+    ],
+    "shot2Alt": "Revenire după istoricul de utilizare, nu după ordinea filelor vecine",
+    "shot2Title": "Contează ordinea utilizării, nu poziția filelor",
+    "shot2Text": "Folosește A, treci la C, apoi închide C. Revii la A, nu la fila vecină B.",
+    "shot3Alt": "Parcurgerea înapoi a istoricului de file când închizi mai multe file",
+    "shot3Title": "Închizi mai multe file",
+    "shot3Text": "După ce folosești A → B → C, când închizi C revii la B. Apoi, când închizi B, revii la A.",
+    "scopeTitle": "Nu redeschide filele închise",
+    "scopeText": "Redeschiderea unei file închise aduce înapoi pagina închisă. Last Tab Focus face ceva mai restrâns: alege care dintre filele deja deschise devine activă după ce se închide fila curentă.",
+    "sameWindowTitle": "Aceeași fereastră Chrome",
+    "sameWindowText": "Istoricul filelor este păstrat separat pentru fiecare fereastră, așa că extensia nu sare într-o altă fereastră Chrome.",
+    "notManagerTitle": "Nu este un manager de file",
+    "notManagerText": "Fără grupuri de file, panou lateral, manager de sesiuni, spații de lucru salvate, cont sau serviciu de sincronizare.",
+    "privacyTitle": "Locală și intenționat minimă",
+    "privacyText": "Istoricul filelor rămâne în spațiul de stocare al sesiunii Chrome și este folosit doar pentru a alege fila anterioară încă deschisă.",
+    "noAnalyticsTitle": "Fără statistici",
+    "noAnalyticsText": "Fără scripturi de urmărire, cookie-uri sau statistici de utilizare.",
+    "noExternalTitle": "Fără comunicare externă",
+    "noExternalText": "Fără apeluri API, servicii la distanță sau fonturi încărcate din exterior.",
+    "noSendTitle": "Datele de navigare nu sunt trimise",
+    "noSendText": "Istoricul filelor tale nu este transmis nicăieri.",
+    "faqTitle": "Întrebări frecvente",
+    "faq": [
+      {
+        "q": "Cum o încerc după instalare?",
+        "a": "Deschide două file, treci de la A la B, apoi închide B. Dacă revii la A, funcționează. Nu trebuie să dai clic pe pictograma extensiei sau să deschizi un ecran de setări."
+      },
+      {
+        "q": "Își amintește ordinea filelor după repornirea Chrome?",
+        "a": "Nu. Ordinea se resetează când repornești Chrome. Comută între file ca să se formeze un istoric nou. Și dezactivarea sau actualizarea extensiei resetează istoricul."
+      },
+      {
+        "q": "De ce am revenit la altă filă decât mă așteptam?",
+        "a": "Dacă nu există o filă anterioară în istoric, de exemplu imediat după instalare, Chrome alege următoarea filă ca de obicei. Comută între două file din aceeași fereastră, apoi închide-o pe cea curentă. Dacă problema persistă, contactează-ne folosind linkurile de mai jos."
+      },
+      {
+        "q": "Cum raportez o problemă?",
+        "a": "<a href=\"{bugReportUrl}\">Raportează o eroare pe GitHub</a> și menționează versiunea Chrome, versiunea extensiei, sistemul de operare, ordinea în care ai comutat între file și ce s-a întâmplat când ai închis una. Poți numi filele A, B și C; nu este nevoie de conținutul paginilor sau de adrese URL. Dacă nu folosești GitHub, poți <a href=\"{mailUrl}\">trimite un e-mail</a>."
+      },
+      {
+        "q": "Restabilește o filă pe care am închis-o deja?",
+        "a": "Nu. Pentru asta, folosește comanda Chrome de redeschidere a filei închise. Last Tab Focus alege o filă încă deschisă după ce se închide fila curentă."
+      },
+      {
+        "q": "Funcționează cu Ctrl+W și Command+W?",
+        "a": "Da. Reacționează când Chrome închide fila curentă, fie că folosești Ctrl+W pe Windows/Linux, Command+W pe macOS, butonul de închidere al filei sau altă metodă obișnuită de închidere."
+      },
+      {
+        "q": "Trece de la o fereastră Chrome la alta?",
+        "a": "Nu. Revine la fila folosită anterior în aceeași fereastră."
+      },
+      {
+        "q": "Colectează date?",
+        "a": "Nu. Nu există statistici, urmărire, cont, comunicare externă sau transmitere a datelor de navigare. Consultă politica de confidențialitate pentru detalii exacte."
+      }
+    ],
+    "footerText": "Extensie Chrome open-source creată de sakataka.",
+    "footerNavLabel": "Subsol",
+    "privacyPolicy": "Politica de confidențialitate",
+    "languagesNavLabel": "Limbile site-ului"
+  },
+  "source": {
+    "messages": "826a9f964563",
+    "store": "8896d62a9eb7",
+    "site": "f932ca8ea7a5"
+  }
+}

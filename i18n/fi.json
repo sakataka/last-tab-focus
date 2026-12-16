@@ -1,0 +1,111 @@
+{
+  "locale": "fi",
+  "nativeName": "Suomi",
+  "extensionName": "Last Tab Focus - Palaa edelliseen välilehteen, kun suljet nykyisen",
+  "extensionDescription": "Kun suljet välilehden, palaat samassa Chrome-ikkunassa siihen välilehteen, jota käytit juuri sitä ennen. Ei asetuksia.",
+  "storeDescription": [
+    "Linkki tarkistettu tai hakutulos luettu? Sulje välilehti, niin palaat siihen, jota käytit juuri sitä ennen. Last Tab Focus muistaa, missä järjestyksessä käytät välilehtiä kussakin Chrome-ikkunassa. Mitään ei tarvitse määrittää.",
+    "Käytä Chromea tavalliseen tapaan. Sulje nykyinen välilehti sulkemispainikkeella, Windowsissa tai Linuxissa näppäinyhdistelmällä Ctrl+W tai Macissa näppäinyhdistelmällä Command+W. Viimeksi käytetty välilehti, joka on yhä auki samassa ikkunassa, tulee aktiiviseksi.",
+    "Esimerkki: välilehdet A, B ja C ovat auki. Siirryt A:sta C:hen ja suljet C:n, jolloin palaat A:han. Jos käytät välilehtiä järjestyksessä A → B → C, C:n sulkeminen vie B:hen ja B:n sulkeminen A:han.",
+    "Kokeile asennuksen jälkeen: vaihda kahden välilehden välillä ja sulje nykyinen. Ponnahdusikkunaa tai asetussivua ei ole.",
+    "Välilehtien käyttöjärjestys säilyy vain selaimessa nykyisen istunnon ajan, ja nollautuu, kun käynnistät Chromen uudelleen. Jos aiempaa välilehteä ei ole, Chrome valitsee seuraavan välilehden tavalliseen tapaan. Laajennus ei avaa suljettuja välilehtiä uudelleen.",
+    "Se tarvitsee vain storage-luvan eikä lue sivujen osoitteita, otsikoita tai sisältöä. Ei analytiikkaa, seurantaa tai ulkoisia yhteyksiä. Selaustietoja ei lähetetä minnekään.",
+    "Kysyttävää tai ongelmia? Katso ohjeita verkkosivustolta tai ilmoita ongelmasta GitHubissa:\n{siteUrl}\n{issuesUrl}"
+  ],
+  "site": {
+    "title": "Last Tab Focus – Palaa edelliseen Chrome-välilehteen, kun suljet välilehden",
+    "metaDescription": "Sulje nykyinen Chrome-välilehti ja palaa samassa ikkunassa viimeksi käyttämääsi välilehteen – ei välttämättä viereiseen välilehteen. Suljettuja välilehtiä ei avata uudelleen.",
+    "ogTitle": "Last Tab Focus – Edelliseen välilehteen sulkiessa",
+    "ogDescription": "Palaa viimeksi käytettyyn Chrome-välilehteen, kun suljet nykyisen välilehden.",
+    "ldDescription": "Sulje nykyinen Chrome-välilehti ja palaa samassa ikkunassa viimeksi käyttämääsi välilehteen.",
+    "skipLink": "Siirry sisältöön",
+    "languagesLink": "Kielet",
+    "h1": "Palaa viimeksi käytettyyn Chrome-välilehteen, kun suljet nykyisen välilehden",
+    "lede": "Linkki tarkistettu tai hakutulos luettu? Sulje välilehti, niin palaat siihen, jota käytit juuri ennen. Asenna Last Tab Focus ja selaa tavalliseen tapaan. Mitään ei tarvitse määrittää.",
+    "installButton": "Asenna Chrome Web Storesta",
+    "sourceButton": "Näytä lähdekoodi GitHubissa",
+    "introAlt": "Chrome palaa suljetusta nykyisestä välilehdestä viimeksi käytettyyn välilehteen",
+    "problemTitle": "Viereinen välilehti ei aina ole se, josta tulit",
+    "problemText": "Kun suljet välilehden, Chrome voi valita seuraavan välilehden välilehtipalkin järjestyksen mukaan eikä sen mukaan, missä juuri kävit. Silloin nykyisen sivun sulkeminen ei välttämättä vie takaisin siihen, mitä juuri luit.",
+    "stripLabel": "Välilehtipalkin järjestys",
+    "stripHeading": "A · B · C",
+    "stripText": "Kun siirryt A:sta C:hen, viereinen välilehti on B.",
+    "historyLabel": "Todellinen käyttöhistoriasi",
+    "historyHeading": "A → C → sulje",
+    "historyText": "Last Tab Focus palaa A:han, koska A oli viimeksi käytetty välilehti.",
+    "howTitle": "Yksi toiminto kolmena esimerkkinä",
+    "howText": "Laajennus muuttaa kohdistusta vain sen jälkeen, kun nykyinen välilehti suljetaan. Se ei lisää ponnahdusikkunaa tai asetussivua.",
+    "shot1Alt": "Perustoiminto: sulje ja palaa",
+    "shot1Title": "Sulje ja palaa",
+    "shot1Steps": [
+      "Käytä välilehteä A.",
+      "Siirry välilehdelle B.",
+      "Sulje B painamalla <kbd>Ctrl</kbd>+<kbd>W</kbd> tai <kbd>Command</kbd>+<kbd>W</kbd>.",
+      "Chrome palaa A:han."
+    ],
+    "shot2Alt": "Paluu käyttöhistorian mukaan viereisen välilehden sijaan",
+    "shot2Title": "Käyttöjärjestys ratkaisee, ei sijainti",
+    "shot2Text": "Käytä A:ta, siirry C:hen ja sulje C. Kohdistus palaa A:han eikä viereiseen välilehteen B.",
+    "shot3Alt": "Välilehtihistoriassa taaksepäin, kun suljet useita välilehtiä",
+    "shot3Title": "Sulje useita välilehtiä",
+    "shot3Text": "Kun olet käyttänyt välilehtiä järjestyksessä A → B → C, C:n sulkeminen palauttaa B:hen. Kun sitten suljet B:n, palaat A:han.",
+    "scopeTitle": "Se ei avaa suljettuja välilehtiä uudelleen",
+    "scopeText": "Suljetun välilehden avaaminen uudelleen tuo suljetun sivun takaisin. Last Tab Focus tekee jotain rajatumpaa: se valitsee, mikä jo avoinna oleva välilehti saa kohdistuksen, kun nykyinen välilehti suljetaan.",
+    "sameWindowTitle": "Sama Chrome-ikkuna",
+    "sameWindowText": "Historia pidetään erikseen jokaiselle ikkunalle, joten laajennus ei hyppää toiseen Chrome-ikkunaan.",
+    "notManagerTitle": "Ei välilehtien hallintatyökalu",
+    "notManagerText": "Ei välilehtiryhmiä, sivupaneelia, istuntojen hallintaa, tallennettuja työtiloja, tiliä tai synkronointia.",
+    "privacyTitle": "Paikallinen ja tarkoituksella pieni",
+    "privacyText": "Välilehtien käyttöhistoria pysyy Chromen istuntotallennustilassa, ja sitä käytetään vain edellisen avoimen välilehden valitsemiseen.",
+    "noAnalyticsTitle": "Ei analytiikkaa",
+    "noAnalyticsText": "Ei seurantaskriptejä, evästeitä tai käyttöanalytiikkaa.",
+    "noExternalTitle": "Ei ulkoista tiedonsiirtoa",
+    "noExternalText": "Ei API-kutsuja, etäpalveluita tai ulkoisia fonttipyyntöjä.",
+    "noSendTitle": "Selaustietoja ei lähetetä",
+    "noSendText": "Välilehtihistoriaasi ei lähetetä minnekään.",
+    "faqTitle": "Usein kysytyt kysymykset",
+    "faq": [
+      {
+        "q": "Miten kokeilen sitä asennuksen jälkeen?",
+        "a": "Avaa kaksi välilehteä, vaihda A:sta B:hen ja sulje B. Jos palaat A:han, laajennus toimii. Laajennuksen kuvaketta ei tarvitse klikata eikä asetussivua avata."
+      },
+      {
+        "q": "Muistaako se välilehtien järjestyksen, kun Chrome käynnistetään uudelleen?",
+        "a": "Ei. Järjestys nollautuu, kun Chrome käynnistyy uudelleen. Vaihda välilehtien välillä, niin uusi historia kertyy. Myös laajennuksen poistaminen käytöstä tai päivittäminen nollaa sen."
+      },
+      {
+        "q": "Miksi palasin eri välilehteen kuin odotin?",
+        "a": "Jos historiassa ei ole aiempaa välilehteä, esimerkiksi heti asennuksen jälkeen, Chrome valitsee seuraavan välilehden tavalliseen tapaan. Vaihda kahden välilehden välillä samassa ikkunassa ja sulje sitten nykyinen. Jos ongelma jatkuu, ota yhteyttä alla olevien linkkien kautta."
+      },
+      {
+        "q": "Miten voin ilmoittaa ongelmasta?",
+        "a": "<a href=\"{bugReportUrl}\">Ilmoita virheestä GitHubissa</a> ja kerro Chromen versio, laajennuksen versio, käyttöjärjestelmä, järjestys, jossa vaihdoit välilehtiä, sekä mitä tapahtui, kun suljit välilehden. Voit nimetä välilehdet A, B ja C; sivujen sisältöä tai URL-osoitteita ei tarvita. Jos et käytä GitHubia, voit <a href=\"{mailUrl}\">lähettää sähköpostia</a>."
+      },
+      {
+        "q": "Palauttaako se välilehden, jonka olen jo sulkenut?",
+        "a": "Ei. Käytä siihen Chromen komentoa suljetun välilehden avaamiseksi uudelleen. Last Tab Focus valitsee yhä avoinna olevan välilehden, kun nykyinen välilehti suljetaan."
+      },
+      {
+        "q": "Toimiiko se Ctrl+W- ja Command+W-pikanäppäimillä?",
+        "a": "Kyllä. Se toimii, kun Chrome sulkee nykyisen välilehden, käytitpä Windowsissa/Linuxissa Ctrl+W, macOS:ssä Command+W, välilehden sulkemispainiketta tai muuta tavallista sulkemistapaa."
+      },
+      {
+        "q": "Siirtyykö se Chrome-ikkunasta toiseen?",
+        "a": "Ei. Se palaa viimeksi käytettyyn välilehteen samassa ikkunassa."
+      },
+      {
+        "q": "Kerääkö se tietoja?",
+        "a": "Ei. Analytiikkaa, seurantaa, tiliä, ulkoista tiedonsiirtoa tai selaustietojen lähettämistä ei ole. Tarkka laajuus kerrotaan tietosuojakäytännössä."
+      }
+    ],
+    "footerText": "Avoimen lähdekoodin Chrome-laajennus, tekijä sakataka.",
+    "footerNavLabel": "Alatunniste",
+    "privacyPolicy": "Tietosuojakäytäntö",
+    "languagesNavLabel": "Sivuston kielet"
+  },
+  "source": {
+    "messages": "826a9f964563",
+    "store": "8896d62a9eb7",
+    "site": "f932ca8ea7a5"
+  }
+}

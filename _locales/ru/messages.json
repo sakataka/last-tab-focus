@@ -1,10 +1,10 @@
 {
   "extensionName": {
-    "message": "Last Tab Focus — предыдущая вкладка",
-    "description": "Название расширения в Chrome и Интернет-магазине Chrome."
+    "message": "Last Tab Focus - Возврат к предыдущей вкладке при закрытии",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
   },
   "extensionDescription": {
-    "message": "Закройте вкладку и вернитесь к той, которой пользовались перед ней в том же окне Chrome. Настройка не нужна.",
-    "description": "Краткое описание расширения в Chrome и Интернет-магазине Chrome."
+    "message": "Закройте вкладку и вернитесь к той, которая была активна непосредственно перед этим в том же окне Chrome. Настройка не нужна.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
   }
 }

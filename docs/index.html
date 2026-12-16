@@ -9,6 +9,35 @@
   <link rel="canonical" href="https://sakataka.github.io/last-tab-focus/">
   <link rel="alternate" hreflang="en" href="https://sakataka.github.io/last-tab-focus/">
   <link rel="alternate" hreflang="ja" href="https://sakataka.github.io/last-tab-focus/ja/">
+  <link rel="alternate" hreflang="zh-CN" href="https://sakataka.github.io/last-tab-focus/zh-cn/">
+  <link rel="alternate" hreflang="zh-TW" href="https://sakataka.github.io/last-tab-focus/zh-tw/">
+  <link rel="alternate" hreflang="ko" href="https://sakataka.github.io/last-tab-focus/ko/">
+  <link rel="alternate" hreflang="ru" href="https://sakataka.github.io/last-tab-focus/ru/">
+  <link rel="alternate" hreflang="uk" href="https://sakataka.github.io/last-tab-focus/uk/">
+  <link rel="alternate" hreflang="it" href="https://sakataka.github.io/last-tab-focus/it/">
+  <link rel="alternate" hreflang="ro" href="https://sakataka.github.io/last-tab-focus/ro/">
+  <link rel="alternate" hreflang="de" href="https://sakataka.github.io/last-tab-focus/de/">
+  <link rel="alternate" hreflang="fr" href="https://sakataka.github.io/last-tab-focus/fr/">
+  <link rel="alternate" hreflang="es" href="https://sakataka.github.io/last-tab-focus/es/">
+  <link rel="alternate" hreflang="es-419" href="https://sakataka.github.io/last-tab-focus/es-419/">
+  <link rel="alternate" hreflang="pt-BR" href="https://sakataka.github.io/last-tab-focus/pt-br/">
+  <link rel="alternate" hreflang="pt-PT" href="https://sakataka.github.io/last-tab-focus/pt-pt/">
+  <link rel="alternate" hreflang="nl" href="https://sakataka.github.io/last-tab-focus/nl/">
+  <link rel="alternate" hreflang="pl" href="https://sakataka.github.io/last-tab-focus/pl/">
+  <link rel="alternate" hreflang="cs" href="https://sakataka.github.io/last-tab-focus/cs/">
+  <link rel="alternate" hreflang="hu" href="https://sakataka.github.io/last-tab-focus/hu/">
+  <link rel="alternate" hreflang="bg" href="https://sakataka.github.io/last-tab-focus/bg/">
+  <link rel="alternate" hreflang="el" href="https://sakataka.github.io/last-tab-focus/el/">
+  <link rel="alternate" hreflang="tr" href="https://sakataka.github.io/last-tab-focus/tr/">
+  <link rel="alternate" hreflang="sv" href="https://sakataka.github.io/last-tab-focus/sv/">
+  <link rel="alternate" hreflang="da" href="https://sakataka.github.io/last-tab-focus/da/">
+  <link rel="alternate" hreflang="nb" href="https://sakataka.github.io/last-tab-focus/no/">
+  <link rel="alternate" hreflang="fi" href="https://sakataka.github.io/last-tab-focus/fi/">
+  <link rel="alternate" hreflang="vi" href="https://sakataka.github.io/last-tab-focus/vi/">
+  <link rel="alternate" hreflang="id" href="https://sakataka.github.io/last-tab-focus/id/">
+  <link rel="alternate" hreflang="th" href="https://sakataka.github.io/last-tab-focus/th/">
+  <link rel="alternate" hreflang="hi" href="https://sakataka.github.io/last-tab-focus/hi/">
+  <link rel="alternate" hreflang="ar" href="https://sakataka.github.io/last-tab-focus/ar/">
   <link rel="alternate" hreflang="x-default" href="https://sakataka.github.io/last-tab-focus/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Last Tab Focus – Previous Tab on Close">
@@ -25,11 +54,18 @@
     "name": "Last Tab Focus",
     "description": "Close the current Chrome tab and return to the previously active tab in the same window.",
     "url": "https://sakataka.github.io/last-tab-focus/",
+    "inLanguage": "en",
     "downloadUrl": "https://chromewebstore.google.com/detail/last-tab-focus/ajcopfjanohkekmmpcjncmoicfgfebag",
-    "sameAs": ["https://github.com/sakataka/last-tab-focus"],
+    "sameAs": [
+      "https://github.com/sakataka/last-tab-focus"
+    ],
     "applicationCategory": "BrowserApplication",
     "operatingSystem": "Chrome",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
   }
   </script>
 </head>
@@ -37,7 +73,7 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <a class="brand" href="./"><img src="assets/icon128.png" width="36" height="36" alt=""><span>Last Tab Focus</span></a>
-    <a class="language-link" lang="ja" hreflang="ja" href="ja/">日本語</a>
+    <a class="language-link" href="#languages">Languages</a>
   </header>
   <main id="main">
     <section class="intro">
@@ -60,7 +96,7 @@
         <p>When you close a tab, Chrome’s next selection can follow the tab strip rather than your recent path. That can break the simple expectation that closing the current page takes you back to what you were just reading.</p>
       </div>
       <div class="comparison">
-        <article class="card"><p class="label">Tab-strip order</p><h3>A · B · C</h3><p>After moving from A to C, the neighboring tab is B.</p></article>
+        <article class="card"><p class="label">Tab-strip order</p><h3 dir="ltr">A · B · C</h3><p>After moving from A to C, the neighboring tab is B.</p></article>
         <article class="card"><p class="label">Your actual history</p><h3>A → C → close</h3><p>Last Tab Focus returns to A, because A was the previously active tab.</p></article>
       </div>
     </section>
@@ -106,6 +142,7 @@
   <footer>
     <span>Open-source Chrome extension by sakataka.</span>
     <nav aria-label="Footer"><a href="https://github.com/sakataka/last-tab-focus/blob/main/PRIVACY.md">Privacy policy</a><a href="https://github.com/sakataka/last-tab-focus">GitHub</a><a href="https://chromewebstore.google.com/detail/last-tab-focus/ajcopfjanohkekmmpcjncmoicfgfebag">Chrome Web Store</a></nav>
+    <nav id="languages" class="languages" aria-label="Website languages"><a lang="en" aria-current="page">English</a><a lang="ja" hreflang="ja" href="ja/">日本語</a><a lang="zh-CN" hreflang="zh-CN" href="zh-cn/">简体中文</a><a lang="zh-TW" hreflang="zh-TW" href="zh-tw/">繁體中文</a><a lang="ko" hreflang="ko" href="ko/">한국어</a><a lang="ru" hreflang="ru" href="ru/">Русский</a><a lang="uk" hreflang="uk" href="uk/">Українська</a><a lang="it" hreflang="it" href="it/">Italiano</a><a lang="ro" hreflang="ro" href="ro/">Română</a><a lang="de" hreflang="de" href="de/">Deutsch</a><a lang="fr" hreflang="fr" href="fr/">Français</a><a lang="es" hreflang="es" href="es/">Español (España)</a><a lang="es-419" hreflang="es-419" href="es-419/">Español (Latinoamérica)</a><a lang="pt-BR" hreflang="pt-BR" href="pt-br/">Português (Brasil)</a><a lang="pt-PT" hreflang="pt-PT" href="pt-pt/">Português (Portugal)</a><a lang="nl" hreflang="nl" href="nl/">Nederlands</a><a lang="pl" hreflang="pl" href="pl/">Polski</a><a lang="cs" hreflang="cs" href="cs/">Čeština</a><a lang="hu" hreflang="hu" href="hu/">Magyar</a><a lang="bg" hreflang="bg" href="bg/">Български</a><a lang="el" hreflang="el" href="el/">Ελληνικά</a><a lang="tr" hreflang="tr" href="tr/">Türkçe</a><a lang="sv" hreflang="sv" href="sv/">Svenska</a><a lang="da" hreflang="da" href="da/">Dansk</a><a lang="nb" hreflang="nb" href="no/">Norsk</a><a lang="fi" hreflang="fi" href="fi/">Suomi</a><a lang="vi" hreflang="vi" href="vi/">Tiếng Việt</a><a lang="id" hreflang="id" href="id/">Bahasa Indonesia</a><a lang="th" hreflang="th" href="th/">ไทย</a><a lang="hi" hreflang="hi" href="hi/">हिन्दी</a><a lang="ar" hreflang="ar" href="ar/">العربية</a></nav>
   </footer>
 </body>
 </html>

@@ -1,10 +1,10 @@
 {
   "extensionName": {
-    "message": "Last Tab Focus - 关闭后回到上个标签页",
-    "description": "显示在 Chrome 和 Chrome 网上应用店中的扩展程序名称。"
+    "message": "Last Tab Focus - 关闭当前标签页后回到上次使用的标签页",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
   },
   "extensionDescription": {
     "message": "关闭标签页，回到同一 Chrome 窗口中刚才浏览的标签页。无需设置，安装后即可使用。",
-    "description": "显示在 Chrome 和 Chrome 网上应用店中的简短说明。"
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
   }
 }

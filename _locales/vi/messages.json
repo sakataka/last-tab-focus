@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Last Tab Focus - Đóng thẻ, quay lại thẻ dùng ngay trước đó",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Đóng một thẻ và quay lại thẻ bạn vừa dùng trước đó trong cùng cửa sổ Chrome. Không cần thiết lập.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  }
+}

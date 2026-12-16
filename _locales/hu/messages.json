@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Last Tab Focus - Vissza az előző lapra bezáráskor",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Zárja be a lapot, és visszajut az ugyanabban a Chrome-ablakban legutóbb használt lapra. Nincs mit beállítani.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  }
+}

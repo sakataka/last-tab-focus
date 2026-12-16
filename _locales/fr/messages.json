@@ -1,0 +1,10 @@
+{
+  "extensionName": {
+    "message": "Last Tab Focus - Revenir à l’onglet précédent",
+    "description": "Extension name shown in Chrome and the Chrome Web Store."
+  },
+  "extensionDescription": {
+    "message": "Fermez un onglet et revenez à celui que vous utilisiez juste avant, dans la même fenêtre Chrome. Aucune configuration.",
+    "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  }
+}

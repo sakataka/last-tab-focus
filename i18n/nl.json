@@ -1,0 +1,111 @@
+{
+  "locale": "nl",
+  "nativeName": "Nederlands",
+  "extensionName": "Last Tab Focus - Terug naar het vorige tabblad bij sluiten",
+  "extensionDescription": "Sluit een tabblad en ga terug naar het tabblad dat je net gebruikte, in hetzelfde Chrome-venster. Je hoeft niets in te stellen.",
+  "storeDescription": [
+    "Heb je een link bekeken of een zoekresultaat gelezen? Sluit het tabblad en je bent terug in het tabblad dat je net daarvoor gebruikte. Last Tab Focus onthoudt per Chrome-venster in welke volgorde je tabbladen gebruikt. Je hoeft niets in te stellen.",
+    "Gebruik Chrome zoals altijd. Sluit het huidige tabblad met de sluitknop, met Ctrl+W op Windows/Linux of met Command+W op een Mac. Het laatst gebruikte tabblad dat nog open is in hetzelfde venster wordt dan actief.",
+    "Een voorbeeld: tabbladen A, B en C zijn open. Je gaat van A naar C en sluit C: je komt terug bij A. Ben je van A naar B en daarna naar C gegaan, dan brengt het sluiten van C je naar B, en het sluiten van B naar A.",
+    "Uitproberen na de installatie? Wissel tussen twee tabbladen en sluit het huidige. Er is geen pop-up of instellingenscherm nodig.",
+    "De volgorde waarin je de tabbladen gebruikt blijft alleen tijdens de huidige sessie in je browser bewaard en verdwijnt als je Chrome opnieuw start. Is er geen eerder tabblad om naar terug te gaan, dan kiest Chrome zoals gewoonlijk het volgende tabblad. Deze extensie opent geen gesloten tabbladen opnieuw.",
+    "De extensie heeft alleen toestemming voor opslag (storage) nodig en leest geen webadressen, titels of pagina-inhoud. Geen analytics, tracking of externe verbindingen. Er worden geen browsegegevens verstuurd.",
+    "Vragen of problemen? Bekijk de website voor hulp of meld een probleem op GitHub:\n{siteUrl}\n{issuesUrl}"
+  ],
+  "site": {
+    "title": "Last Tab Focus – Terug naar het vorige Chrome-tabblad bij sluiten",
+    "metaDescription": "Sluit het huidige Chrome-tabblad en ga terug naar het eerder actieve tabblad in hetzelfde venster – niet per se naar het tabblad ernaast. Gesloten tabbladen worden niet opnieuw geopend.",
+    "ogTitle": "Last Tab Focus – Vorig tabblad bij sluiten",
+    "ogDescription": "Ga na het sluiten van het huidige tabblad terug naar het eerder actieve Chrome-tabblad.",
+    "ldDescription": "Sluit het huidige Chrome-tabblad en ga terug naar het eerder actieve tabblad in hetzelfde venster.",
+    "skipLink": "Naar de inhoud",
+    "languagesLink": "Talen",
+    "h1": "Na het sluiten van het huidige tabblad terug naar het eerder actieve Chrome-tabblad",
+    "lede": "Klaar met een link bekijken of een zoekresultaat lezen? Sluit het tabblad en je bent terug in het tabblad dat je net daarvoor gebruikte. Installeer Last Tab Focus en browse zoals altijd. Je hoeft niets in te stellen.",
+    "installButton": "Installeren via de Chrome Web Store",
+    "sourceButton": "Broncode bekijken op GitHub",
+    "introAlt": "Chrome gaat van het gesloten huidige tabblad terug naar het eerder actieve tabblad",
+    "problemTitle": "Het tabblad ernaast is niet altijd het tabblad waar je vandaan kwam",
+    "problemText": "Als je een tabblad sluit, kan Chrome het volgende tabblad kiezen op basis van de tabbladbalk in plaats van de weg die je net hebt afgelegd. Dan kom je niet terug bij wat je net aan het lezen was, terwijl je dat wel verwacht.",
+    "stripLabel": "Volgorde in de tabbladbalk",
+    "stripHeading": "A · B · C",
+    "stripText": "Na de overstap van A naar C is B het tabblad ernaast.",
+    "historyLabel": "Wat je echt hebt gedaan",
+    "historyHeading": "A → C → sluiten",
+    "historyText": "Last Tab Focus gaat terug naar A, omdat A het eerder actieve tabblad was.",
+    "howTitle": "Eén functie, op drie manieren getoond",
+    "howText": "De extensie verandert de focus pas nadat het huidige tabblad is gesloten. Er komt geen pop-up of instellingenscherm bij.",
+    "shot1Alt": "Basiswerking: sluiten en teruggaan",
+    "shot1Title": "Sluiten en teruggaan",
+    "shot1Steps": [
+      "Gebruik tabblad A.",
+      "Ga naar tabblad B.",
+      "Sluit B met <kbd>Ctrl</kbd>+<kbd>W</kbd> of <kbd>Command</kbd>+<kbd>W</kbd>.",
+      "Chrome gaat terug naar A."
+    ],
+    "shot2Alt": "Teruggaan op basis van gebruiksgeschiedenis in plaats van de volgorde van naastgelegen tabbladen",
+    "shot2Title": "Gebruiksvolgorde, niet de positie",
+    "shot2Text": "Gebruik A, ga naar C en sluit C. De focus gaat terug naar A, niet naar het tabblad ernaast, B.",
+    "shot3Alt": "Stap voor stap terug door de focusgeschiedenis bij het sluiten van meerdere tabbladen",
+    "shot3Title": "Meerdere tabbladen sluiten",
+    "shot3Text": "Na A → B → C brengt het sluiten van C je terug naar B. Sluit je daarna B, dan ga je terug naar A.",
+    "scopeTitle": "Opent geen gesloten tabbladen opnieuw",
+    "scopeText": "Een gesloten tabblad heropenen haalt de gesloten pagina terug. Last Tab Focus doet iets beperkters: het kiest welk tabblad dat al open is de focus krijgt nadat het huidige tabblad is gesloten.",
+    "sameWindowTitle": "Hetzelfde Chrome-venster",
+    "sameWindowText": "De focusgeschiedenis wordt per venster apart bijgehouden, dus de extensie springt niet naar een ander Chrome-venster.",
+    "notManagerTitle": "Geen tabbladbeheerder",
+    "notManagerText": "Geen tabbladgroepen, zijpaneel, sessiebeheer, opgeslagen werkruimten, account of synchronisatiedienst.",
+    "privacyTitle": "Lokaal en bewust klein",
+    "privacyText": "De focusgeschiedenis van tabbladen blijft in de sessieopslag van Chrome en wordt alleen gebruikt om het vorige, nog geopende tabblad te kiezen.",
+    "noAnalyticsTitle": "Geen analytics",
+    "noAnalyticsText": "Geen trackingscript, cookies of gebruiksanalyse.",
+    "noExternalTitle": "Geen externe communicatie",
+    "noExternalText": "Geen API-aanroepen, externe diensten of extern geladen lettertypen.",
+    "noSendTitle": "Geen browsegegevens verstuurd",
+    "noSendText": "Je tabbladgeschiedenis wordt nergens naartoe verstuurd.",
+    "faqTitle": "Veelgestelde vragen",
+    "faq": [
+      {
+        "q": "Hoe probeer ik het uit na de installatie?",
+        "a": "Open twee tabbladen, ga van A naar B en sluit B. Kom je terug bij A, dan werkt het. Je hoeft niet op het extensiepictogram te klikken of een instellingenscherm te openen."
+      },
+      {
+        "q": "Onthoudt het de volgorde van mijn tabbladen na een herstart van Chrome?",
+        "a": "Nee. De volgorde wordt gewist als Chrome opnieuw start. Wissel tussen tabbladen om een nieuwe geschiedenis op te bouwen. Ook bij het uitschakelen of updaten van de extensie wordt de volgorde gewist."
+      },
+      {
+        "q": "Waarom ging het naar een ander tabblad dan ik verwachtte?",
+        "a": "Als er geen eerder tabblad in de geschiedenis staat, bijvoorbeeld direct na de installatie, kiest Chrome zoals gewoonlijk het volgende tabblad. Wissel in hetzelfde venster tussen twee tabbladen en sluit dan het huidige. Blijft het probleem bestaan, neem dan contact op via de links hieronder."
+      },
+      {
+        "q": "Hoe meld ik een probleem?",
+        "a": "<a href=\"{bugReportUrl}\">Meld een bug op GitHub</a> met je Chrome-versie, de versie van de extensie, je besturingssysteem, de volgorde waarin je tussen tabbladen wisselde en wat er gebeurde toen je er een sloot. Je kunt de tabbladen A, B en C noemen; pagina-inhoud en URL's zijn niet nodig. Gebruik je GitHub niet, dan kun je ook <a href=\"{mailUrl}\">een e-mail sturen</a>."
+      },
+      {
+        "q": "Herstelt het een tabblad dat ik al heb gesloten?",
+        "a": "Nee. Gebruik daarvoor de Chrome-opdracht om een gesloten tabblad opnieuw te openen. Last Tab Focus kiest na het sluiten van het huidige tabblad een tabblad dat nog open is."
+      },
+      {
+        "q": "Werkt het met Ctrl+W en Command+W?",
+        "a": "Ja. Het reageert zodra Chrome het huidige tabblad sluit, of je nu Ctrl+W gebruikt op Windows/Linux, Command+W op macOS, de sluitknop van het tabblad of een andere standaardmanier om te sluiten."
+      },
+      {
+        "q": "Springt het tussen Chrome-vensters?",
+        "a": "Nee. Het gaat terug naar het eerder actieve tabblad in hetzelfde venster."
+      },
+      {
+        "q": "Verzamelt het gegevens?",
+        "a": "Nee. Er is geen analytics, tracking, account, externe communicatie of verzending van browsegegevens. Zie het privacybeleid voor de precieze reikwijdte."
+      }
+    ],
+    "footerText": "Opensource-extensie voor Chrome door sakataka.",
+    "footerNavLabel": "Voettekst",
+    "privacyPolicy": "Privacybeleid",
+    "languagesNavLabel": "Talen van de website"
+  },
+  "source": {
+    "messages": "826a9f964563",
+    "store": "8896d62a9eb7",
+    "site": "f932ca8ea7a5"
+  }
+}
