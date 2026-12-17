@@ -125,3 +125,9 @@ Automated background tests use a simulated Chrome event/API boundary. They cover
   - Before the fix (HEAD c45733e): with every delay the neighbor stayed active and became the head of history; `chrome.tabs.remove([C, D])` with a 100ms delay ended on the next neighbor; selecting E right after the close kept E but left the neighbor in history.
   - After the fix, 8 of 8 runs: each delay restored B and history equaled the pre-close history without C; the batch close restored B; the immediate selection of E kept E, followed by the pre-close history. In 3 of 3 runs, a switch to A 200ms before closing background C kept A, and a switch 100ms before the close was rewound to B, as designed for the 150ms window.
 - The activation-before-removal ordering did not occur in this Chrome, so it is covered only by the simulated tests. Native close-button, keyboard, and multi-selection input were not exercised; checklist items 13 to 15 remain manual checks.
+
+## Investigation recorded on 2026-12-17 and 2026-12-18
+
+See the [Chrome 159 investigation and reproduction steps (Japanese)](./TAB_RESTORE_INVESTIGATION.md) before changing how the extension handles unloaded tabs or collapsed groups. Changing `openerTabId` reduced unintended page requests in the test sequences, but also changed where later links opened and which tab Chrome selected after history ran out. The prototypes were not shipped.
+
+In a separate autoplay test, switching back to the previous tab before closing the original tab kept the video tab unloaded in all eight trials. A dedicated shortcut would leave the standard close button and keyboard shortcuts unchanged, so we decided against adding one.
