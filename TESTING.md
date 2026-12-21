@@ -130,4 +130,6 @@ Automated background tests use a simulated Chrome event/API boundary. They cover
 
 See the [Chrome 159 investigation and reproduction steps (Japanese)](./TAB_RESTORE_INVESTIGATION.md) before changing how the extension handles unloaded tabs or collapsed groups. Changing `openerTabId` reduced unintended page requests in the test sequences, but also changed where later links opened and which tab Chrome selected after history ran out. The prototypes were not shipped.
 
+A follow-up on 2026-12-22 found a workable approach for each problem: unloading the neighbor again right after the restore, and returning to the previous tab when a group collapses (needs the optional `tabGroups` permission). Neither is shipped. The report lists the results, side effects, and what still needs a check with real clicks and a visible window.
+
 In a separate autoplay test, switching back to the previous tab before closing the original tab kept the video tab unloaded in all eight trials. A dedicated shortcut would leave the standard close button and keyboard shortcuts unchanged, so we decided against adding one.
