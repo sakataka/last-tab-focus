@@ -2,7 +2,7 @@
 
 Last Tab Focus is a Chrome extension focused on one thing: when you close the current tab, it brings focus back to the tab you were using just before it in the same window.
 
-It is intentionally narrow in scope. It does not try to be a full tab manager. It only changes close behavior, and it keeps that behavior local to your browser session.
+You can also choose to go back when you collapse the current tab group. Focus history stays in the current browser session.
 
 - [Official website](https://sakataka.github.io/last-tab-focus/)
 - [日本語の公式ページ](https://sakataka.github.io/last-tab-focus/ja/)
@@ -16,7 +16,8 @@ The extension, its Chrome Web Store listing and the website are available in 31 
 
 - **Last-used tab restore**: Returns to the tab you were actually using, not simply the tab to the left or right
 - **Same-window behavior**: Restores focus only within the same browser window
-- **Single-purpose behavior**: No tab grouping, session management, or other broader tab features
+- **Sleeping tabs**: If Chrome briefly activates an unloaded neighbor on the way back, Last Tab Focus tries to put it back to sleep after restoring focus
+- **Optional tab group support**: Return to the last tab used outside the group when collapsing it and skip collapsed groups when going back
 - **Small and local**: No analytics, no remote services, and no external data transmission
 
 ## Installation
@@ -47,10 +48,16 @@ Install the published extension from the Chrome Web Store listing if you want au
 4. The extension will automatically focus the last tab you were using in the same window
 5. If no valid history entry exists, Chrome keeps its default tab-selection behavior
 
+Open **Extensions → Manage Extensions → Last Tab Focus → Details → Extension options** to enable tab group support. Chrome asks for permission to view and manage tab groups. Last Tab Focus only checks group membership and collapse state. Turning the switch off removes this permission. A rapid manual switch just before collapsing a group can be mistaken for Chrome's automatic selection.
+
+Chrome may start loading a sleeping neighbor before focus returns. The first request, a brief flash or playback may still occur. Closing several tabs next to the same sleeping tab can trigger repeated requests. Tabs that were already loaded are left alone.
+
+日本語では、拡張機能の詳細から「拡張機能のオプション」を開き、「タブグループを折りたたんだときも前のタブに戻る」をオンにします。初期設定はオフです。
+
 ## Technical Details
 
 - **Manifest Version**: 3 (latest Chrome extension standard)
-- **Permissions**: `storage` only; the tab events used by the extension do not require the broader `tabs` permission
+- **Permissions**: `storage` is required. Only the optional group feature requests `tabGroups`. No `tabs` or host permissions are requested.
 - **Architecture**: Service Worker background script
 - **Session Storage**: `chrome.storage.session` keeps in-memory history across service worker restarts
 - **Minimum Chrome Version**: 102

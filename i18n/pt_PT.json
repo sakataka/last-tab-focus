@@ -3,13 +3,19 @@
   "nativeName": "Português (Portugal)",
   "extensionName": "Last Tab Focus - Voltar ao separador anterior ao fechar",
   "extensionDescription": "Ao fechar um separador, volte ao que estava a utilizar antes, na mesma janela do Chrome. Não é preciso configurar nada.",
+  "options": {
+    "groupLabel": "Voltar ao separador anterior ao reduzir um grupo de separadores",
+    "groupDetails": "Se o separador ativo estiver no grupo, volta ao último separador utilizado fora do grupo. Permita o acesso aos grupos de separadores para detetar quando são reduzidos.",
+    "groupError": "Não foi possível alterar a definição. Tente novamente."
+  },
   "storeDescription": [
     "Acabou de ver uma ligação ou de ler um resultado de pesquisa? Feche o separador e volte ao que estava a utilizar antes. O Last Tab Focus memoriza a ordem pela qual utiliza os separadores em cada janela do Chrome. Não há nada para configurar.",
     "Utilize o Chrome como de costume. Feche o separador atual com o botão de fechar, com Ctrl+W no Windows/Linux ou com Command+W no Mac. O separador utilizado mais recentemente que ainda esteja aberto na mesma janela passa a ser o separador ativo.",
     "Por exemplo, com os separadores A, B e C abertos, passe de A para C e feche C: volta a A. Se utilizar A → B → C, ao fechar C regressa a B e, ao fechar B, regressa a A.",
     "Para experimentar depois de instalar, alterne entre dois separadores e feche o atual. Não há pop-up nem ecrã de definições.",
     "A ordem de utilização dos separadores fica guardada no seu navegador apenas durante a sessão atual e não se mantém quando reinicia o Chrome. Se não houver um separador anterior ao qual regressar, o Chrome escolhe o separador seguinte como habitualmente. Esta extensão não reabre separadores fechados.",
-    "Precisa apenas da autorização de armazenamento (storage) e não lê endereços, títulos nem conteúdo das páginas. Sem análise de utilização, rastreio ou ligações externas. Nenhum dado de navegação é enviado para lado nenhum.",
+    "Por predefinição, precisa apenas da autorização de armazenamento (storage) e não lê endereços, títulos nem conteúdo das páginas. Sem análise de utilização, rastreio ou ligações externas. Nenhum dado de navegação é enviado para lado nenhum.",
+    "Nas opções da extensão, pode ativar o regresso ao separador anterior ao reduzir um grupo de separadores. A funcionalidade está desativada por predefinição e requer a autorização opcional tabGroups.",
     "Tem dúvidas ou problemas? Visite o site para obter ajuda ou comunique um problema no GitHub:\n{siteUrl}\n{issuesUrl}"
   ],
   "site": {
@@ -34,7 +40,7 @@
     "historyHeading": "A → C → fechar",
     "historyText": "O Last Tab Focus regressa a A, porque A foi o separador utilizado antes.",
     "howTitle": "Um único comportamento, mostrado de três formas",
-    "howText": "A extensão só muda o foco depois de o separador atual ser fechado. Não acrescenta nenhum pop-up nem ecrã de definições.",
+    "howText": "Utilize o Chrome como de costume. Feche o separador atual com o botão de fechar, com Ctrl+W no Windows/Linux ou com Command+W no Mac. O separador utilizado mais recentemente que ainda esteja aberto na mesma janela passa a ser o separador ativo.",
     "shot1Alt": "Comportamento básico: fechar e regressar",
     "shot1Title": "Fechar e regressar",
     "shot1Steps": [
@@ -53,8 +59,6 @@
     "scopeText": "Reabrir um separador fechado faz voltar a página que foi fechada. O Last Tab Focus faz algo mais limitado: escolhe qual dos separadores já abertos recebe o foco depois de o separador atual ser fechado.",
     "sameWindowTitle": "Mesma janela do Chrome",
     "sameWindowText": "O histórico de foco é guardado em separado para cada janela, pelo que a extensão não salta para outra janela do Chrome.",
-    "notManagerTitle": "Não é um gestor de separadores",
-    "notManagerText": "Sem grupos de separadores, painel lateral, gestor de sessões, áreas de trabalho guardadas, conta nem serviço de sincronização.",
     "privacyTitle": "Local e propositadamente pequena",
     "privacyText": "O histórico de foco dos separadores fica no armazenamento de sessão do Chrome e é utilizado apenas para escolher o separador anterior que ainda está aberto.",
     "noAnalyticsTitle": "Sem análise de utilização",
@@ -101,11 +105,13 @@
     "footerText": "Extensão de código aberto para o Chrome, criada por sakataka.",
     "footerNavLabel": "Rodapé",
     "privacyPolicy": "Política de privacidade",
-    "languagesNavLabel": "Idiomas do site"
+    "languagesNavLabel": "Idiomas do site",
+    "groupTitle": "Grupos de separadores",
+    "groupText": "Nas opções da extensão, pode ativar o regresso ao separador anterior ao reduzir um grupo de separadores. A funcionalidade está desativada por predefinição e requer a autorização opcional tabGroups."
   },
   "source": {
-    "messages": "826a9f964563",
-    "store": "8896d62a9eb7",
-    "site": "f932ca8ea7a5"
+    "messages": "3487dbda6348",
+    "store": "532ca9b93415",
+    "site": "48ec8535450f"
   }
 }

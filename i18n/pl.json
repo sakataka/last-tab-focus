@@ -3,13 +3,19 @@
   "nativeName": "Polski",
   "extensionName": "Last Tab Focus - Poprzednia karta po zamknięciu",
   "extensionDescription": "Zamknij kartę i wróć do ostatnio używanej karty w tym samym oknie Chrome. Nie wymaga konfiguracji.",
+  "options": {
+    "groupLabel": "Wracaj do poprzedniej karty po zwinięciu grupy kart",
+    "groupDetails": "Jeśli aktywna karta jest w grupie, wrócisz do ostatnio używanej karty poza grupą. Zezwól na dostęp do grup kart, aby rozszerzenie mogło wykryć ich zwinięcie.",
+    "groupError": "Nie udało się zmienić ustawienia. Spróbuj ponownie."
+  },
   "storeDescription": [
     "Po sprawdzeniu linku lub przeczytaniu wyniku wyszukiwania zamknij kartę, aby wrócić do tej, która była aktywna tuż wcześniej. Last Tab Focus zapamiętuje kolejność odwiedzania kart w każdym oknie Chrome. Niczego nie trzeba konfigurować.",
     "Korzystaj z Chrome jak zwykle. Zamknij bieżącą kartę przyciskiem zamykania, skrótem Ctrl+W w systemie Windows/Linux lub Command+W na Macu. Aktywna stanie się ostatnio używana karta, która jest nadal otwarta w tym samym oknie.",
     "Przykład: masz otwarte karty A, B i C. Przejdź z A do C i zamknij C – wrócisz do A. Jeśli odwiedzasz karty w kolejności A → B → C, zamknięcie C przeniesie Cię do B, a zamknięcie B – do A.",
     "Aby wypróbować rozszerzenie po instalacji, przełącz się między dwiema kartami i zamknij bieżącą. Nie ma wyskakującego okienka ani ekranu ustawień.",
     "Kolejność korzystania z kart jest przechowywana w przeglądarce tylko w bieżącej sesji i nie jest zachowywana po ponownym uruchomieniu Chrome. Jeśli nie ma wcześniejszej karty, do której można wrócić, Chrome wybiera następną kartę jak zwykle. Rozszerzenie nie przywraca zamkniętych kart.",
-    "Wymaga tylko uprawnienia storage i nie odczytuje adresów, tytułów ani zawartości stron. Brak analityki, śledzenia i połączeń zewnętrznych. Żadne dane przeglądania nie są nigdzie wysyłane.",
+    "Domyślnie wymaga tylko uprawnienia storage i nie odczytuje adresów, tytułów ani zawartości stron. Brak analityki, śledzenia i połączeń zewnętrznych. Żadne dane przeglądania nie są nigdzie wysyłane.",
+    "W opcjach rozszerzenia możesz włączyć powrót do poprzedniej karty po zwinięciu grupy kart. Ta funkcja jest domyślnie wyłączona i wymaga opcjonalnego uprawnienia tabGroups.",
     "Pytania lub problemy? Pomoc znajdziesz na stronie internetowej, a problem możesz zgłosić w serwisie GitHub:\n{siteUrl}\n{issuesUrl}"
   ],
   "site": {
@@ -34,7 +40,7 @@
     "historyHeading": "A → C → zamknij",
     "historyText": "Last Tab Focus wraca do A, bo to A była poprzednio aktywną kartą.",
     "howTitle": "Jedno działanie, trzy przykłady",
-    "howText": "Rozszerzenie zmienia aktywną kartę dopiero po zamknięciu bieżącej. Nie dodaje wyskakującego okienka ani ekranu ustawień.",
+    "howText": "Korzystaj z Chrome jak zwykle. Zamknij bieżącą kartę przyciskiem zamykania, skrótem Ctrl+W w systemie Windows/Linux lub Command+W na Macu. Aktywna stanie się ostatnio używana karta, która jest nadal otwarta w tym samym oknie.",
     "shot1Alt": "Podstawowe działanie: zamknięcie i powrót",
     "shot1Title": "Zamknij i wróć",
     "shot1Steps": [
@@ -53,8 +59,6 @@
     "scopeText": "Ponowne otwarcie zamkniętej karty przywraca zamkniętą stronę. Last Tab Focus robi coś węższego: wybiera, która z już otwartych kart stanie się aktywna po zamknięciu bieżącej.",
     "sameWindowTitle": "To samo okno Chrome",
     "sameWindowText": "Historia aktywnych kart jest prowadzona osobno dla każdego okna, więc rozszerzenie nie przeskakuje do innego okna Chrome.",
-    "notManagerTitle": "To nie jest menedżer kart",
-    "notManagerText": "Bez grup kart, panelu bocznego, menedżera sesji, zapisanych obszarów roboczych, konta i synchronizacji.",
     "privacyTitle": "Lokalne i celowo proste",
     "privacyText": "Historia aktywnych kart pozostaje w pamięci sesji Chrome i służy wyłącznie do wybrania poprzedniej otwartej karty.",
     "noAnalyticsTitle": "Bez analityki",
@@ -101,11 +105,13 @@
     "footerText": "Rozszerzenie Chrome o otwartym kodzie źródłowym autorstwa sakataka.",
     "footerNavLabel": "Stopka",
     "privacyPolicy": "Polityka prywatności",
-    "languagesNavLabel": "Języki strony"
+    "languagesNavLabel": "Języki strony",
+    "groupTitle": "Grupy kart",
+    "groupText": "W opcjach rozszerzenia możesz włączyć powrót do poprzedniej karty po zwinięciu grupy kart. Ta funkcja jest domyślnie wyłączona i wymaga opcjonalnego uprawnienia tabGroups."
   },
   "source": {
-    "messages": "826a9f964563",
-    "store": "8896d62a9eb7",
-    "site": "f932ca8ea7a5"
+    "messages": "3487dbda6348",
+    "store": "532ca9b93415",
+    "site": "48ec8535450f"
   }
 }

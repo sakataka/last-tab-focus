@@ -6,5 +6,14 @@
   "extensionDescription": {
     "message": "Cierra una pestaña y vuelve a la que estabas usando justo antes en la misma ventana de Chrome. Sin configurar nada.",
     "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "groupLabel": {
+    "message": "Volver a la pestaña anterior al contraer un grupo de pestañas"
+  },
+  "groupDetails": {
+    "message": "Si la pestaña activa está en el grupo, volverás a la última que usaste fuera de él. Permite el acceso a los grupos de pestañas para detectar cuándo se contraen."
+  },
+  "groupError": {
+    "message": "No se ha podido cambiar el ajuste. Vuelve a intentarlo."
   }
 }

@@ -6,5 +6,14 @@
   "extensionDescription": {
     "message": "Kun suljet välilehden, palaat samassa Chrome-ikkunassa siihen välilehteen, jota käytit juuri sitä ennen. Ei asetuksia.",
     "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "groupLabel": {
+    "message": "Palaa edelliseen välilehteen, kun kutistat välilehtiryhmän"
+  },
+  "groupDetails": {
+    "message": "Jos aktiivinen välilehti on ryhmässä, palaat viimeksi käyttämääsi välilehteen ryhmän ulkopuolella. Salli välilehtiryhmien käyttö, jotta laajennus havaitsee ryhmän kutistamisen."
+  },
+  "groupError": {
+    "message": "Asetusta ei voitu muuttaa. Yritä uudelleen."
   }
 }

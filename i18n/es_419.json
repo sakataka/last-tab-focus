@@ -3,13 +3,19 @@
   "nativeName": "Español (Latinoamérica)",
   "extensionName": "Last Tab Focus - Regresar a la pestaña anterior",
   "extensionDescription": "Cierra una pestaña y regresa a la que estabas usando justo antes en la misma ventana de Chrome. No requiere configuración.",
+  "options": {
+    "groupLabel": "Volver a la pestaña anterior al contraer un grupo de pestañas",
+    "groupDetails": "Si la pestaña activa está en el grupo, volverás a la última que usaste fuera de él. Permite el acceso a los grupos de pestañas para detectar cuándo se contraen.",
+    "groupError": "No se pudo cambiar la configuración. Vuelve a intentarlo."
+  },
   "storeDescription": [
     "¿Terminaste de revisar un enlace o de leer un resultado de búsqueda? Cierra la pestaña y regresa a la que estabas usando justo antes. Last Tab Focus recuerda el orden en que usas las pestañas en cada ventana de Chrome. No hay nada que configurar.",
     "Usa Chrome como siempre. Cierra la pestaña actual con el botón de cierre, con Ctrl+W en Windows/Linux o con Command+W en Mac. Se activará la última pestaña que usaste y que sigue abierta en la misma ventana.",
     "Por ejemplo, con las pestañas A, B y C abiertas, cambia de A a C y cierra C: regresas a A. Si pasas por A → B → C, al cerrar C regresas a B, y al cerrar B regresas a A.",
     "Para probarla después de instalarla, cambia entre dos pestañas y cierra la actual. No necesitas ninguna ventana emergente ni pantalla de configuración.",
     "El orden de uso de las pestañas se guarda en tu navegador solo durante la sesión actual y no se conserva al reiniciar Chrome. Si no hay una pestaña anterior a la cual regresar, Chrome elige la siguiente pestaña como de costumbre. Esta extensión no vuelve a abrir pestañas cerradas.",
-    "Solo necesita el permiso storage y no lee las direcciones, los títulos ni el contenido de las páginas. Sin estadísticas de uso, rastreo ni conexiones externas. No se envía ningún dato de navegación.",
+    "De forma predeterminada, solo necesita el permiso storage y no lee las direcciones, los títulos ni el contenido de las páginas. Sin estadísticas de uso, rastreo ni conexiones externas. No se envía ningún dato de navegación.",
+    "En las opciones de la extensión puedes volver a la pestaña anterior al contraer un grupo de pestañas. Esta función está desactivada de forma predeterminada y requiere el permiso opcional tabGroups.",
     "¿Tienes preguntas o problemas? Visita el sitio web para obtener ayuda o reporta un problema en GitHub:\n{siteUrl}\n{issuesUrl}"
   ],
   "site": {
@@ -34,7 +40,7 @@
     "historyHeading": "A → C → cerrar",
     "historyText": "Last Tab Focus regresa a A, porque A era la pestaña que usabas antes.",
     "howTitle": "Un solo comportamiento, tres ejemplos",
-    "howText": "La extensión solo cambia la pestaña activa después de cerrar la actual. No agrega ninguna ventana emergente ni pantalla de configuración.",
+    "howText": "Usa Chrome como siempre. Cierra la pestaña actual con el botón de cierre, con Ctrl+W en Windows/Linux o con Command+W en Mac. Se activará la última pestaña que usaste y que sigue abierta en la misma ventana.",
     "shot1Alt": "Comportamiento básico: cerrar y regresar",
     "shot1Title": "Cerrar y regresar",
     "shot1Steps": [
@@ -53,8 +59,6 @@
     "scopeText": "Volver a abrir una pestaña cerrada recupera la página cerrada. Last Tab Focus hace algo más específico: elige qué pestaña ya abierta pasa a estar activa después de cerrar la actual.",
     "sameWindowTitle": "Misma ventana de Chrome",
     "sameWindowText": "El historial de pestañas se guarda por separado para cada ventana, así que la extensión no salta a otra ventana de Chrome.",
-    "notManagerTitle": "No es un administrador de pestañas",
-    "notManagerText": "Sin grupos de pestañas, panel lateral, administrador de sesiones, espacios de trabajo guardados, cuenta ni sincronización.",
     "privacyTitle": "Local y deliberadamente sencilla",
     "privacyText": "El historial de pestañas se queda en el almacenamiento de sesión de Chrome y solo se usa para elegir la pestaña anterior que sigue abierta.",
     "noAnalyticsTitle": "Sin estadísticas",
@@ -101,11 +105,13 @@
     "footerText": "Extensión de Chrome de código abierto creada por sakataka.",
     "footerNavLabel": "Pie de página",
     "privacyPolicy": "Política de privacidad",
-    "languagesNavLabel": "Idiomas del sitio web"
+    "languagesNavLabel": "Idiomas del sitio web",
+    "groupTitle": "Grupos de pestañas",
+    "groupText": "En las opciones de la extensión puedes volver a la pestaña anterior al contraer un grupo de pestañas. Esta función está desactivada de forma predeterminada y requiere el permiso opcional tabGroups."
   },
   "source": {
-    "messages": "826a9f964563",
-    "store": "8896d62a9eb7",
-    "site": "f932ca8ea7a5"
+    "messages": "3487dbda6348",
+    "store": "532ca9b93415",
+    "site": "48ec8535450f"
   }
 }

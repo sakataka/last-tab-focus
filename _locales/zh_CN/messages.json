@@ -6,5 +6,14 @@
   "extensionDescription": {
     "message": "关闭标签页，回到同一 Chrome 窗口中刚才浏览的标签页。无需设置，安装后即可使用。",
     "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "groupLabel": {
+    "message": "收起标签页组时也返回上一个标签页"
+  },
+  "groupDetails": {
+    "message": "如果当前标签页在组内，您会返回上次在组外使用的标签页。请允许扩展程序访问标签页组，以便检测组何时收起。"
+  },
+  "groupError": {
+    "message": "无法更改设置，请重试。"
   }
 }

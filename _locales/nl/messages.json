@@ -6,5 +6,14 @@
   "extensionDescription": {
     "message": "Sluit een tabblad en ga terug naar het tabblad dat je net gebruikte, in hetzelfde Chrome-venster. Je hoeft niets in te stellen.",
     "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "groupLabel": {
+    "message": "Terug naar het vorige tabblad bij het samenvouwen van een tabbladgroep"
+  },
+  "groupDetails": {
+    "message": "Als het actieve tabblad in de groep staat, ga je terug naar het laatst gebruikte tabblad erbuiten. Geef toegang tot tabbladgroepen om te zien wanneer ze worden samengevouwen."
+  },
+  "groupError": {
+    "message": "De instelling kon niet worden gewijzigd. Probeer het opnieuw."
   }
 }

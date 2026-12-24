@@ -6,5 +6,14 @@
   "extensionDescription": {
     "message": "關閉分頁，回到同一個 Chrome 視窗中剛才瀏覽的分頁。不用設定，安裝後就能使用。",
     "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "groupLabel": {
+    "message": "收合分頁群組時也返回上一個分頁"
+  },
+  "groupDetails": {
+    "message": "如果目前的分頁在群組內，系統會返回上次在群組外使用的分頁。請允許擴充功能存取分頁群組，以便偵測群組何時收合。"
+  },
+  "groupError": {
+    "message": "無法變更設定，請再試一次。"
   }
 }

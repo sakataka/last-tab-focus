@@ -3,13 +3,19 @@
   "nativeName": "Português (Brasil)",
   "extensionName": "Last Tab Focus - Voltar à guia anterior ao fechar",
   "extensionDescription": "Ao fechar a guia atual, volte para a que você estava usando logo antes na mesma janela do Chrome. Não precisa configurar nada.",
+  "options": {
+    "groupLabel": "Voltar à guia anterior ao recolher um grupo de guias",
+    "groupDetails": "Se a guia ativa estiver no grupo, você voltará à última guia usada fora dele. Permita o acesso aos grupos de guias para detectar quando eles são recolhidos.",
+    "groupError": "Não foi possível alterar a configuração. Tente novamente."
+  },
   "storeDescription": [
     "Terminou de conferir um link ou de ler um resultado de pesquisa? Feche a guia e volte para a que você estava usando logo antes. O Last Tab Focus guarda a ordem em que você usa as guias em cada janela do Chrome. Não há nada para configurar.",
     "Use o Chrome normalmente. Feche a guia atual pelo botão de fechar, com Ctrl+W no Windows/Linux ou com Command+W no Mac. Entre as guias que continuam abertas na mesma janela, a que você usou por último fica ativa.",
     "Por exemplo, com as guias A, B e C abertas, passe de A para C e feche C: você volta para A. Se você usar A → B → C, fechar C leva você para B, e fechar B leva você para A.",
     "Para testar depois de instalar, alterne entre duas guias e feche a atual. Não há pop-up nem tela de configurações.",
     "A ordem de uso das guias fica salva no navegador apenas durante a sessão atual e é apagada quando você reinicia o Chrome. Se não houver uma guia anterior para a qual voltar, o Chrome escolhe a próxima guia como de costume. Esta extensão não reabre guias fechadas.",
-    "Ela precisa apenas da permissão de armazenamento (storage) e não lê endereços, títulos nem conteúdo das páginas. Sem análise de uso, rastreamento ou conexões externas. Nenhum dado de navegação é enviado para lugar nenhum.",
+    "Por padrão, ela precisa apenas da permissão de armazenamento (storage) e não lê endereços, títulos nem conteúdo das páginas. Sem análise de uso, rastreamento ou conexões externas. Nenhum dado de navegação é enviado para lugar nenhum.",
+    "Nas opções da extensão, você pode ativar o retorno à guia anterior ao recolher um grupo de guias. O recurso vem desativado e requer a permissão opcional tabGroups.",
     "Dúvidas ou problemas? Visite o site para obter ajuda ou relate um problema no GitHub:\n{siteUrl}\n{issuesUrl}"
   ],
   "site": {
@@ -34,7 +40,7 @@
     "historyHeading": "A → C → fechar",
     "historyText": "O Last Tab Focus volta para A, porque A foi a guia usada antes.",
     "howTitle": "Um único comportamento, mostrado de três formas",
-    "howText": "A extensão só muda o foco depois que a guia atual é fechada. Ela não adiciona pop-up nem tela de configurações.",
+    "howText": "Use o Chrome normalmente. Feche a guia atual pelo botão de fechar, com Ctrl+W no Windows/Linux ou com Command+W no Mac. Entre as guias que continuam abertas na mesma janela, a que você usou por último fica ativa.",
     "shot1Alt": "Comportamento básico: fechar e voltar",
     "shot1Title": "Feche e volte",
     "shot1Steps": [
@@ -53,8 +59,6 @@
     "scopeText": "Reabrir uma guia fechada traz de volta a página que foi fechada. O Last Tab Focus faz algo mais restrito: escolhe qual das guias já abertas recebe o foco depois que a guia atual é fechada.",
     "sameWindowTitle": "Mesma janela do Chrome",
     "sameWindowText": "O histórico de foco é guardado separadamente para cada janela, então a extensão não pula para outra janela do Chrome.",
-    "notManagerTitle": "Não é um gerenciador de guias",
-    "notManagerText": "Sem grupos de guias, painel lateral, gerenciador de sessões, espaços de trabalho salvos, conta ou serviço de sincronização.",
     "privacyTitle": "Local e propositalmente pequena",
     "privacyText": "O histórico de foco das guias fica no armazenamento de sessão do Chrome e é usado apenas para escolher a guia anterior que ainda está aberta.",
     "noAnalyticsTitle": "Sem análise de uso",
@@ -101,11 +105,13 @@
     "footerText": "Extensão de código aberto para o Chrome, criada por sakataka.",
     "footerNavLabel": "Rodapé",
     "privacyPolicy": "Política de privacidade",
-    "languagesNavLabel": "Idiomas do site"
+    "languagesNavLabel": "Idiomas do site",
+    "groupTitle": "Grupos de guias",
+    "groupText": "Nas opções da extensão, você pode ativar o retorno à guia anterior ao recolher um grupo de guias. O recurso vem desativado e requer a permissão opcional tabGroups."
   },
   "source": {
-    "messages": "826a9f964563",
-    "store": "8896d62a9eb7",
-    "site": "f932ca8ea7a5"
+    "messages": "3487dbda6348",
+    "store": "532ca9b93415",
+    "site": "48ec8535450f"
   }
 }

@@ -1,10 +1,10 @@
 # Privacy Policy for Last Tab Focus
 
-**Last Updated: September 25, 2026**
+**Last Updated: December 24, 2026**
 
 ## Overview
 
-Last Tab Focus is a single-purpose Chrome extension. It only changes tab close behavior so focus returns to the previously used tab in the same window. This privacy policy explains how that limited functionality handles data.
+Last Tab Focus returns focus to a previously used tab in the same window after a tab closes or, optionally, a tab group collapses.
 
 ## Data Collection and Usage
 
@@ -15,8 +15,10 @@ Last Tab Focus is a single-purpose Chrome extension. It only changes tab close b
 - Tab IDs and window IDs provided by Chrome's Tab API
 - Tab opener relationships used to return to the previously used tab after closing
 - Tab focus history within the current browser session
+- Tab load and selection state to identify an unloaded tab that Chrome temporarily selected and check whether it can be discarded again
+- With your permission, tab group IDs, membership and collapse state to choose a visible tab outside the collapsed group
 
-The extension requests only the `storage` permission. It does not request the `tabs` permission or any host permissions, so it cannot read page URLs, titles, or content.
+The only required permission is `storage`. If you turn on tab group support, Chrome asks for the optional `tabGroups` permission to view and manage tab groups. The extension does not modify your groups or use their names or colors. Turning off the option removes this permission. The extension does not request the `tabs` permission or any host permissions and does not read page URLs, titles, or content.
 
 ### How We Use Data
 
@@ -34,10 +36,12 @@ The extension requests only the `storage` permission. It does not request the `t
 
 ## Data Storage and Retention
 
-- **Local Only**: Tab IDs, window IDs, opener relationships, and focus history are stored with Chrome's `storage.session` API, which keeps data in memory and does not write it to disk
+- **Local Only**: Tab IDs (including those of unloaded tabs), window IDs, opener relationships, and focus history are stored with Chrome's `storage.session` API in memory. Group information is not saved. Chrome remembers the optional permission across restarts.
 - **Session-Based**: Tab history is kept only for the current browser session and is reset when Chrome restarts or the extension is reloaded/updated
 - **No URLs or Page Data**: The extension never stores page URLs, titles, or content
 - **No External Servers**: The extension does not communicate with any external servers
+
+Chrome may reload a page when it temporarily selects an unloaded tab. Returning it to the unloaded state cannot undo page requests already made. If Chrome selects the tab again, the page may make new requests to its site.
 
 ## Third-Party Data Sharing
 

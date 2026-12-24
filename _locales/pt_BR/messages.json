@@ -6,5 +6,14 @@
   "extensionDescription": {
     "message": "Ao fechar a guia atual, volte para a que você estava usando logo antes na mesma janela do Chrome. Não precisa configurar nada.",
     "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "groupLabel": {
+    "message": "Voltar à guia anterior ao recolher um grupo de guias"
+  },
+  "groupDetails": {
+    "message": "Se a guia ativa estiver no grupo, você voltará à última guia usada fora dele. Permita o acesso aos grupos de guias para detectar quando eles são recolhidos."
+  },
+  "groupError": {
+    "message": "Não foi possível alterar a configuração. Tente novamente."
   }
 }

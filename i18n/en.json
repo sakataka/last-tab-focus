@@ -3,13 +3,19 @@
   "nativeName": "English",
   "extensionName": "Last Tab Focus - Previous Tab on Close",
   "extensionDescription": "Close a tab and return to the one you were just using in the same Chrome window. No setup needed.",
+  "options": {
+    "groupLabel": "Return to the previous tab when collapsing a tab group",
+    "groupDetails": "If your active tab is in the group, you’ll return to the last tab you used outside it. Chrome needs your permission to detect when a group collapses.",
+    "groupError": "Couldn’t change this setting. Please try again."
+  },
   "storeDescription": [
     "Finished checking a link or reading a search result? Close the tab and return to the one you were just using. Last Tab Focus remembers the order you visit tabs in each Chrome window. There is nothing to set up.",
     "Use Chrome as usual. Close the current tab with its close button, Ctrl+W on Windows/Linux, or Command+W on Mac. The most recently used tab that is still open in the same window becomes active.",
     "For example, with tabs A, B and C open, switch from A to C and close C: you return to A. If you visit A → B → C, closing C takes you to B, and closing B takes you to A.",
     "To try it after installing, switch between two tabs and close the current one. No popup or settings screen is needed.",
     "Your tab order stays in your browser for the current session. It is not kept when you restart Chrome. If there is no earlier tab to return to, Chrome chooses the next tab as usual. This extension does not reopen closed tabs.",
-    "It needs only the storage permission and does not read page addresses, titles, or content. No analytics, tracking, or external connections. No browsing data is sent anywhere.",
+    "By default, it needs only the storage permission and does not read page addresses, titles, or content. No analytics, tracking, or external connections. No browsing data is sent anywhere.",
+    "In the extension options, you can also return to the previous tab when you collapse a tab group. This is off by default and requires the optional tabGroups permission.",
     "Questions or problems? Visit the website for help, or report an issue on GitHub:\n{siteUrl}\n{issuesUrl}"
   ],
   "site": {
@@ -34,7 +40,7 @@
     "historyHeading": "A → C → close",
     "historyText": "Last Tab Focus returns to A, because A was the previously active tab.",
     "howTitle": "One behavior, shown three ways",
-    "howText": "The extension changes focus only after the current tab closes. It does not add a popup or settings screen.",
+    "howText": "Use Chrome as usual. Close the current tab with its close button, Ctrl+W on Windows/Linux, or Command+W on Mac. The most recently used tab that is still open in the same window becomes active.",
     "shot1Alt": "Basic close and return behavior",
     "shot1Title": "Close and go back",
     "shot1Steps": [
@@ -53,8 +59,6 @@
     "scopeText": "Reopening a closed tab brings the closed page back. Last Tab Focus does something narrower: it chooses which already-open tab receives focus after the current tab closes.",
     "sameWindowTitle": "Same Chrome window",
     "sameWindowText": "Focus history is kept separately for each window, so the extension does not jump to another Chrome window.",
-    "notManagerTitle": "Not a tab manager",
-    "notManagerText": "No tab groups, side panel, session manager, saved workspace, account, or sync service.",
     "privacyTitle": "Local and deliberately small",
     "privacyText": "Tab focus history stays in Chrome’s session storage and is used only to select the previous open tab.",
     "noAnalyticsTitle": "No analytics",
@@ -101,6 +105,8 @@
     "footerText": "Open-source Chrome extension by sakataka.",
     "footerNavLabel": "Footer",
     "privacyPolicy": "Privacy policy",
-    "languagesNavLabel": "Website languages"
+    "languagesNavLabel": "Website languages",
+    "groupTitle": "Tab groups",
+    "groupText": "In the extension options, you can also return to the previous tab when you collapse a tab group. This is off by default and requires the optional tabGroups permission."
   }
 }

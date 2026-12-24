@@ -3,13 +3,19 @@
   "nativeName": "Nederlands",
   "extensionName": "Last Tab Focus - Terug naar het vorige tabblad bij sluiten",
   "extensionDescription": "Sluit een tabblad en ga terug naar het tabblad dat je net gebruikte, in hetzelfde Chrome-venster. Je hoeft niets in te stellen.",
+  "options": {
+    "groupLabel": "Terug naar het vorige tabblad bij het samenvouwen van een tabbladgroep",
+    "groupDetails": "Als het actieve tabblad in de groep staat, ga je terug naar het laatst gebruikte tabblad erbuiten. Geef toegang tot tabbladgroepen om te zien wanneer ze worden samengevouwen.",
+    "groupError": "De instelling kon niet worden gewijzigd. Probeer het opnieuw."
+  },
   "storeDescription": [
     "Heb je een link bekeken of een zoekresultaat gelezen? Sluit het tabblad en je bent terug in het tabblad dat je net daarvoor gebruikte. Last Tab Focus onthoudt per Chrome-venster in welke volgorde je tabbladen gebruikt. Je hoeft niets in te stellen.",
     "Gebruik Chrome zoals altijd. Sluit het huidige tabblad met de sluitknop, met Ctrl+W op Windows/Linux of met Command+W op een Mac. Het laatst gebruikte tabblad dat nog open is in hetzelfde venster wordt dan actief.",
     "Een voorbeeld: tabbladen A, B en C zijn open. Je gaat van A naar C en sluit C: je komt terug bij A. Ben je van A naar B en daarna naar C gegaan, dan brengt het sluiten van C je naar B, en het sluiten van B naar A.",
     "Uitproberen na de installatie? Wissel tussen twee tabbladen en sluit het huidige. Er is geen pop-up of instellingenscherm nodig.",
     "De volgorde waarin je de tabbladen gebruikt blijft alleen tijdens de huidige sessie in je browser bewaard en verdwijnt als je Chrome opnieuw start. Is er geen eerder tabblad om naar terug te gaan, dan kiest Chrome zoals gewoonlijk het volgende tabblad. Deze extensie opent geen gesloten tabbladen opnieuw.",
-    "De extensie heeft alleen toestemming voor opslag (storage) nodig en leest geen webadressen, titels of pagina-inhoud. Geen analytics, tracking of externe verbindingen. Er worden geen browsegegevens verstuurd.",
+    "Standaard heeft de extensie alleen toestemming voor opslag (storage) nodig en leest geen webadressen, titels of pagina-inhoud. Geen analytics, tracking of externe verbindingen. Er worden geen browsegegevens verstuurd.",
+    "In de extensieopties kun je instellen dat je bij het samenvouwen van een tabbladgroep teruggaat naar het vorige tabblad. Deze functie staat standaard uit en vereist de optionele toestemming tabGroups.",
     "Vragen of problemen? Bekijk de website voor hulp of meld een probleem op GitHub:\n{siteUrl}\n{issuesUrl}"
   ],
   "site": {
@@ -34,7 +40,7 @@
     "historyHeading": "A → C → sluiten",
     "historyText": "Last Tab Focus gaat terug naar A, omdat A het eerder actieve tabblad was.",
     "howTitle": "Eén functie, op drie manieren getoond",
-    "howText": "De extensie verandert de focus pas nadat het huidige tabblad is gesloten. Er komt geen pop-up of instellingenscherm bij.",
+    "howText": "Gebruik Chrome zoals altijd. Sluit het huidige tabblad met de sluitknop, met Ctrl+W op Windows/Linux of met Command+W op een Mac. Het laatst gebruikte tabblad dat nog open is in hetzelfde venster wordt dan actief.",
     "shot1Alt": "Basiswerking: sluiten en teruggaan",
     "shot1Title": "Sluiten en teruggaan",
     "shot1Steps": [
@@ -53,8 +59,6 @@
     "scopeText": "Een gesloten tabblad heropenen haalt de gesloten pagina terug. Last Tab Focus doet iets beperkters: het kiest welk tabblad dat al open is de focus krijgt nadat het huidige tabblad is gesloten.",
     "sameWindowTitle": "Hetzelfde Chrome-venster",
     "sameWindowText": "De focusgeschiedenis wordt per venster apart bijgehouden, dus de extensie springt niet naar een ander Chrome-venster.",
-    "notManagerTitle": "Geen tabbladbeheerder",
-    "notManagerText": "Geen tabbladgroepen, zijpaneel, sessiebeheer, opgeslagen werkruimten, account of synchronisatiedienst.",
     "privacyTitle": "Lokaal en bewust klein",
     "privacyText": "De focusgeschiedenis van tabbladen blijft in de sessieopslag van Chrome en wordt alleen gebruikt om het vorige, nog geopende tabblad te kiezen.",
     "noAnalyticsTitle": "Geen analytics",
@@ -101,11 +105,13 @@
     "footerText": "Opensource-extensie voor Chrome door sakataka.",
     "footerNavLabel": "Voettekst",
     "privacyPolicy": "Privacybeleid",
-    "languagesNavLabel": "Talen van de website"
+    "languagesNavLabel": "Talen van de website",
+    "groupTitle": "Tabbladgroepen",
+    "groupText": "In de extensieopties kun je instellen dat je bij het samenvouwen van een tabbladgroep teruggaat naar het vorige tabblad. Deze functie staat standaard uit en vereist de optionele toestemming tabGroups."
   },
   "source": {
-    "messages": "826a9f964563",
-    "store": "8896d62a9eb7",
-    "site": "f932ca8ea7a5"
+    "messages": "3487dbda6348",
+    "store": "532ca9b93415",
+    "site": "48ec8535450f"
   }
 }

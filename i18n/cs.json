@@ -3,13 +3,19 @@
   "nativeName": "Čeština",
   "extensionName": "Last Tab Focus - Předchozí karta po zavření",
   "extensionDescription": "Zavřete kartu a vraťte se na naposledy použitou kartu ve stejném okně Chrome. Nic není potřeba nastavovat.",
+  "options": {
+    "groupLabel": "Při sbalení skupiny karet se vrátit na předchozí kartu",
+    "groupDetails": "Pokud je aktivní karta ve skupině, vrátíte se na poslední použitou kartu mimo skupinu. Povolte přístup ke skupinám karet, aby rozšíření poznalo, kdy je sbalíte.",
+    "groupError": "Nastavení se nepodařilo změnit. Zkuste to znovu."
+  },
   "storeDescription": [
     "Prohlédli jste si odkaz nebo výsledek vyhledávání? Zavřete kartu a vrátíte se na tu, kterou jste používali těsně před ní. Last Tab Focus si pamatuje, v jakém pořadí karty v každém okně Chrome používáte. Nic není potřeba nastavovat.",
     "Používejte Chrome jako obvykle. Zavřete aktuální kartu tlačítkem Zavřít, zkratkou Ctrl+W ve Windows/Linuxu nebo Command+W na Macu. Aktivní se stane naposledy použitá karta, která je ve stejném okně stále otevřená.",
     "Příklad: máte otevřené karty A, B a C. Přepněte z A na C a zavřete C – vrátíte se na A. Pokud karty procházíte v pořadí A → B → C, zavřením C se vrátíte na B a zavřením B na A.",
     "Po instalaci si to vyzkoušíte tak, že přepnete mezi dvěma kartami a zavřete aktuální. Žádné vyskakovací okno ani nastavení není potřeba.",
     "Pořadí používání karet zůstává jen ve vašem prohlížeči po dobu aktuální relace a po restartu Chrome se neuchovává. Pokud není kam se vrátit, vybere Chrome další kartu jako obvykle. Rozšíření neotevírá znovu zavřené karty.",
-    "Potřebuje pouze oprávnění storage a nečte adresy, názvy ani obsah stránek. Žádná analytika, sledování ani externí připojení. Žádná data o prohlížení se nikam neodesílají.",
+    "Ve výchozím nastavení potřebuje pouze oprávnění storage a nečte adresy, názvy ani obsah stránek. Žádná analytika, sledování ani externí připojení. Žádná data o prohlížení se nikam neodesílají.",
+    "V možnostech rozšíření můžete zapnout návrat na předchozí kartu při sbalení skupiny karet. Tato funkce je ve výchozím nastavení vypnutá a vyžaduje volitelné oprávnění tabGroups.",
     "Máte dotaz nebo problém? Nápovědu najdete na webu a problém můžete nahlásit na GitHubu:\n{siteUrl}\n{issuesUrl}"
   ],
   "site": {
@@ -34,7 +40,7 @@
     "historyHeading": "A → C → zavřít",
     "historyText": "Last Tab Focus se vrátí na A, protože A byla předchozí aktivní karta.",
     "howTitle": "Jedno chování, tři ukázky",
-    "howText": "Rozšíření mění aktivní kartu až po zavření aktuální karty. Nepřidává vyskakovací okno ani nastavení.",
+    "howText": "Používejte Chrome jako obvykle. Zavřete aktuální kartu tlačítkem Zavřít, zkratkou Ctrl+W ve Windows/Linuxu nebo Command+W na Macu. Aktivní se stane naposledy použitá karta, která je ve stejném okně stále otevřená.",
     "shot1Alt": "Základní chování: zavření a návrat",
     "shot1Title": "Zavřít a vrátit se",
     "shot1Steps": [
@@ -53,8 +59,6 @@
     "scopeText": "Znovuotevření zavřené karty vrátí zavřenou stránku. Last Tab Focus dělá něco užšího: vybírá, která z již otevřených karet se po zavření aktuální karty stane aktivní.",
     "sameWindowTitle": "Stejné okno Chrome",
     "sameWindowText": "Historie aktivních karet se vede pro každé okno zvlášť, takže rozšíření nepřeskočí do jiného okna Chrome.",
-    "notManagerTitle": "Není to správce karet",
-    "notManagerText": "Žádné skupiny karet, postranní panel, správce relací, uložené pracovní prostory, účet ani synchronizace.",
     "privacyTitle": "Lokální a záměrně jednoduché",
     "privacyText": "Historie aktivních karet zůstává v úložišti relace Chrome a slouží jen k výběru předchozí otevřené karty.",
     "noAnalyticsTitle": "Žádná analytika",
@@ -101,11 +105,13 @@
     "footerText": "Open-source rozšíření pro Chrome od autora sakataka.",
     "footerNavLabel": "Zápatí",
     "privacyPolicy": "Zásady ochrany soukromí",
-    "languagesNavLabel": "Jazyky webu"
+    "languagesNavLabel": "Jazyky webu",
+    "groupTitle": "Skupiny karet",
+    "groupText": "V možnostech rozšíření můžete zapnout návrat na předchozí kartu při sbalení skupiny karet. Tato funkce je ve výchozím nastavení vypnutá a vyžaduje volitelné oprávnění tabGroups."
   },
   "source": {
-    "messages": "826a9f964563",
-    "store": "8896d62a9eb7",
-    "site": "f932ca8ea7a5"
+    "messages": "3487dbda6348",
+    "store": "532ca9b93415",
+    "site": "48ec8535450f"
   }
 }

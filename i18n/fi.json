@@ -3,13 +3,19 @@
   "nativeName": "Suomi",
   "extensionName": "Last Tab Focus - Palaa edelliseen välilehteen, kun suljet nykyisen",
   "extensionDescription": "Kun suljet välilehden, palaat samassa Chrome-ikkunassa siihen välilehteen, jota käytit juuri sitä ennen. Ei asetuksia.",
+  "options": {
+    "groupLabel": "Palaa edelliseen välilehteen, kun kutistat välilehtiryhmän",
+    "groupDetails": "Jos aktiivinen välilehti on ryhmässä, palaat viimeksi käyttämääsi välilehteen ryhmän ulkopuolella. Salli välilehtiryhmien käyttö, jotta laajennus havaitsee ryhmän kutistamisen.",
+    "groupError": "Asetusta ei voitu muuttaa. Yritä uudelleen."
+  },
   "storeDescription": [
     "Linkki tarkistettu tai hakutulos luettu? Sulje välilehti, niin palaat siihen, jota käytit juuri sitä ennen. Last Tab Focus muistaa, missä järjestyksessä käytät välilehtiä kussakin Chrome-ikkunassa. Mitään ei tarvitse määrittää.",
     "Käytä Chromea tavalliseen tapaan. Sulje nykyinen välilehti sulkemispainikkeella, Windowsissa tai Linuxissa näppäinyhdistelmällä Ctrl+W tai Macissa näppäinyhdistelmällä Command+W. Viimeksi käytetty välilehti, joka on yhä auki samassa ikkunassa, tulee aktiiviseksi.",
     "Esimerkki: välilehdet A, B ja C ovat auki. Siirryt A:sta C:hen ja suljet C:n, jolloin palaat A:han. Jos käytät välilehtiä järjestyksessä A → B → C, C:n sulkeminen vie B:hen ja B:n sulkeminen A:han.",
     "Kokeile asennuksen jälkeen: vaihda kahden välilehden välillä ja sulje nykyinen. Ponnahdusikkunaa tai asetussivua ei ole.",
     "Välilehtien käyttöjärjestys säilyy vain selaimessa nykyisen istunnon ajan, ja nollautuu, kun käynnistät Chromen uudelleen. Jos aiempaa välilehteä ei ole, Chrome valitsee seuraavan välilehden tavalliseen tapaan. Laajennus ei avaa suljettuja välilehtiä uudelleen.",
-    "Se tarvitsee vain storage-luvan eikä lue sivujen osoitteita, otsikoita tai sisältöä. Ei analytiikkaa, seurantaa tai ulkoisia yhteyksiä. Selaustietoja ei lähetetä minnekään.",
+    "Oletuksena se tarvitsee vain storage-luvan eikä lue sivujen osoitteita, otsikoita tai sisältöä. Ei analytiikkaa, seurantaa tai ulkoisia yhteyksiä. Selaustietoja ei lähetetä minnekään.",
+    "Laajennuksen asetuksista voit ottaa käyttöön paluun edelliseen välilehteen, kun kutistat välilehtiryhmän. Toiminto on oletuksena pois päältä ja vaatii valinnaisen tabGroups-luvan.",
     "Kysyttävää tai ongelmia? Katso ohjeita verkkosivustolta tai ilmoita ongelmasta GitHubissa:\n{siteUrl}\n{issuesUrl}"
   ],
   "site": {
@@ -34,7 +40,7 @@
     "historyHeading": "A → C → sulje",
     "historyText": "Last Tab Focus palaa A:han, koska A oli viimeksi käytetty välilehti.",
     "howTitle": "Yksi toiminto kolmena esimerkkinä",
-    "howText": "Laajennus muuttaa kohdistusta vain sen jälkeen, kun nykyinen välilehti suljetaan. Se ei lisää ponnahdusikkunaa tai asetussivua.",
+    "howText": "Käytä Chromea tavalliseen tapaan. Sulje nykyinen välilehti sulkemispainikkeella, Windowsissa tai Linuxissa näppäinyhdistelmällä Ctrl+W tai Macissa näppäinyhdistelmällä Command+W. Viimeksi käytetty välilehti, joka on yhä auki samassa ikkunassa, tulee aktiiviseksi.",
     "shot1Alt": "Perustoiminto: sulje ja palaa",
     "shot1Title": "Sulje ja palaa",
     "shot1Steps": [
@@ -53,8 +59,6 @@
     "scopeText": "Suljetun välilehden avaaminen uudelleen tuo suljetun sivun takaisin. Last Tab Focus tekee jotain rajatumpaa: se valitsee, mikä jo avoinna oleva välilehti saa kohdistuksen, kun nykyinen välilehti suljetaan.",
     "sameWindowTitle": "Sama Chrome-ikkuna",
     "sameWindowText": "Historia pidetään erikseen jokaiselle ikkunalle, joten laajennus ei hyppää toiseen Chrome-ikkunaan.",
-    "notManagerTitle": "Ei välilehtien hallintatyökalu",
-    "notManagerText": "Ei välilehtiryhmiä, sivupaneelia, istuntojen hallintaa, tallennettuja työtiloja, tiliä tai synkronointia.",
     "privacyTitle": "Paikallinen ja tarkoituksella pieni",
     "privacyText": "Välilehtien käyttöhistoria pysyy Chromen istuntotallennustilassa, ja sitä käytetään vain edellisen avoimen välilehden valitsemiseen.",
     "noAnalyticsTitle": "Ei analytiikkaa",
@@ -101,11 +105,13 @@
     "footerText": "Avoimen lähdekoodin Chrome-laajennus, tekijä sakataka.",
     "footerNavLabel": "Alatunniste",
     "privacyPolicy": "Tietosuojakäytäntö",
-    "languagesNavLabel": "Sivuston kielet"
+    "languagesNavLabel": "Sivuston kielet",
+    "groupTitle": "Välilehtiryhmät",
+    "groupText": "Laajennuksen asetuksista voit ottaa käyttöön paluun edelliseen välilehteen, kun kutistat välilehtiryhmän. Toiminto on oletuksena pois päältä ja vaatii valinnaisen tabGroups-luvan."
   },
   "source": {
-    "messages": "826a9f964563",
-    "store": "8896d62a9eb7",
-    "site": "f932ca8ea7a5"
+    "messages": "3487dbda6348",
+    "store": "532ca9b93415",
+    "site": "48ec8535450f"
   }
 }

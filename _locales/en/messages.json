@@ -6,5 +6,14 @@
   "extensionDescription": {
     "message": "Close a tab and return to the one you were just using in the same Chrome window. No setup needed.",
     "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "groupLabel": {
+    "message": "Return to the previous tab when collapsing a tab group"
+  },
+  "groupDetails": {
+    "message": "If your active tab is in the group, you’ll return to the last tab you used outside it. Chrome needs your permission to detect when a group collapses."
+  },
+  "groupError": {
+    "message": "Couldn’t change this setting. Please try again."
   }
 }

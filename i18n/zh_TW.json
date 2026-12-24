@@ -3,13 +3,19 @@
   "nativeName": "繁體中文",
   "extensionName": "Last Tab Focus - 關閉目前分頁後回到上次使用的分頁",
   "extensionDescription": "關閉分頁，回到同一個 Chrome 視窗中剛才瀏覽的分頁。不用設定，安裝後就能使用。",
+  "options": {
+    "groupLabel": "收合分頁群組時也返回上一個分頁",
+    "groupDetails": "如果目前的分頁在群組內，系統會返回上次在群組外使用的分頁。請允許擴充功能存取分頁群組，以便偵測群組何時收合。",
+    "groupError": "無法變更設定，請再試一次。"
+  },
   "storeDescription": [
     "查完資料、看完連結裡的內容，關掉分頁，就能回到先前使用的分頁。Last Tab Focus 會記住每個 Chrome 視窗中分頁的使用順序，不用另外設定。",
     "照常使用 Chrome 就好。按一下分頁的關閉按鈕，或按 Ctrl+W（Windows/Linux）、Command+W（Mac）關閉目前的分頁，就會切換到同一個視窗中最近使用過、而且還開著的分頁。",
     "例如，開著 A、B、C 三個分頁，從 A 切換到 C 後關閉 C，就會回到 A。如果依 A → B → C 的順序瀏覽，關閉 C 會回到 B，再關閉 B 就會回到 A。",
     "安裝後，可以先在兩個分頁之間切換，再關閉目前的分頁，試試看效果。不用開啟擴充功能的彈出式視窗或設定頁面。",
     "分頁的使用順序只保存在瀏覽器裡，重新啟動 Chrome 後就會清除。如果沒有可以切換回去的分頁，Chrome 會依原本的方式選擇下一個分頁。這個擴充功能不會重新開啟已關閉的分頁。",
-    "只需要 storage 權限，不讀取網頁的網址、標題或內容。不分析使用情況、不追蹤使用者、不連線到外部服務，也不傳送瀏覽資料。",
+    "預設只需要 storage 權限，不讀取網頁的網址、標題或內容。不分析使用情況、不追蹤使用者、不連線到外部服務，也不傳送瀏覽資料。",
+    "你可以在擴充功能選項中啟用收合分頁群組時返回上一個分頁的功能。這項功能預設為關閉，啟用時需要授予選用的 tabGroups 權限。",
     "使用說明與常見問題請見官網；遇到問題可以到 GitHub 回報：\n{siteUrl}\n{issuesUrl}"
   ],
   "site": {
@@ -34,7 +40,7 @@
     "historyHeading": "A → C → 關閉",
     "historyText": "Last Tab Focus 會回到 A，因為 A 是剛才使用的分頁。",
     "howTitle": "一個功能，三個範例",
-    "howText": "這個擴充功能只在目前的分頁關閉後改變焦點，不會加入彈出式視窗或設定頁面。",
+    "howText": "照常使用 Chrome 就好。按一下分頁的關閉按鈕，或按 Ctrl+W（Windows/Linux）、Command+W（Mac）關閉目前的分頁，就會切換到同一個視窗中最近使用過、而且還開著的分頁。",
     "shot1Alt": "關閉分頁後回到剛才分頁的基本操作",
     "shot1Title": "關閉並返回",
     "shot1Steps": [
@@ -53,8 +59,6 @@
     "scopeText": "重新開啟已關閉的分頁，是把關掉的頁面找回來。Last Tab Focus 做的事更單純：目前的分頁關閉後，決定由哪個還開著的分頁取得焦點。",
     "sameWindowTitle": "僅限同一個 Chrome 視窗",
     "sameWindowText": "每個視窗的使用紀錄分開保存，所以不會跳到另一個 Chrome 視窗。",
-    "notManagerTitle": "不是分頁管理工具",
-    "notManagerText": "沒有分頁群組、側邊面板、工作階段管理、工作區儲存、帳戶或同步服務。",
     "privacyTitle": "在本機運作，功能精簡",
     "privacyText": "分頁的使用紀錄保存在 Chrome 的工作階段儲存空間中，只用來選擇剛才使用、而且還開著的分頁。",
     "noAnalyticsTitle": "沒有數據分析",
@@ -101,11 +105,13 @@
     "footerText": "由 sakataka 開發的開放原始碼 Chrome 擴充功能。",
     "footerNavLabel": "頁尾",
     "privacyPolicy": "隱私權政策",
-    "languagesNavLabel": "網站語言"
+    "languagesNavLabel": "網站語言",
+    "groupTitle": "分頁群組",
+    "groupText": "你可以在擴充功能選項中啟用收合分頁群組時返回上一個分頁的功能。這項功能預設為關閉，啟用時需要授予選用的 tabGroups 權限。"
   },
   "source": {
-    "messages": "826a9f964563",
-    "store": "8896d62a9eb7",
-    "site": "f932ca8ea7a5"
+    "messages": "3487dbda6348",
+    "store": "532ca9b93415",
+    "site": "48ec8535450f"
   }
 }

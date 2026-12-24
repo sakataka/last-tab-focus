@@ -6,5 +6,14 @@
   "extensionDescription": {
     "message": "탭을 닫으면 같은 Chrome 창에서 바로 전에 사용하던 탭으로 돌아갑니다. 따로 설정할 필요가 없습니다.",
     "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "groupLabel": {
+    "message": "탭 그룹을 접을 때도 이전 탭으로 돌아가기"
+  },
+  "groupDetails": {
+    "message": "현재 탭이 그룹 안에 있으면 그룹 밖에서 마지막으로 사용한 탭으로 돌아갑니다. 그룹을 접었는지 감지하려면 탭 그룹 액세스를 허용하세요."
+  },
+  "groupError": {
+    "message": "설정을 변경하지 못했습니다. 다시 시도하세요."
   }
 }

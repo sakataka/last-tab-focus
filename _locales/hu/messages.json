@@ -6,5 +6,14 @@
   "extensionDescription": {
     "message": "Zárja be a lapot, és visszajut az ugyanabban a Chrome-ablakban legutóbb használt lapra. Nincs mit beállítani.",
     "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "groupLabel": {
+    "message": "Visszatérés az előző lapra lapcsoport összecsukásakor"
+  },
+  "groupDetails": {
+    "message": "Ha az aktív lap a csoportban van, a csoporton kívül legutóbb használt lapra tér vissza. Engedélyezze a lapcsoportok elérését, hogy a bővítmény észlelje az összecsukást."
+  },
+  "groupError": {
+    "message": "Nem sikerült módosítani a beállítást. Próbálja újra."
   }
 }

@@ -50,7 +50,9 @@ To try it after installing, switch between two tabs and close the current one. N
 
 Your tab order stays in your browser for the current session. It is not kept when you restart Chrome. If there is no earlier tab to return to, Chrome chooses the next tab as usual. This extension does not reopen closed tabs.
 
-It needs only the storage permission and does not read page addresses, titles, or content. No analytics, tracking, or external connections. No browsing data is sent anywhere.
+By default, it needs only the storage permission and does not read page addresses, titles, or content. No analytics, tracking, or external connections. No browsing data is sent anywhere.
+
+In the extension options, you can also return to the previous tab when you collapse a tab group. This is off by default and requires the optional tabGroups permission.
 
 Questions or problems? Visit the website for help, or report an issue on GitHub:
 https://sakataka.github.io/last-tab-focus/
@@ -68,7 +70,9 @@ https://github.com/sakataka/last-tab-focus/issues
 
 タブを使った順番はブラウザ内だけに保存し、Chrome を再起動するとリセットされます。戻れる履歴がない場合は、Chrome の通常の動作になります。閉じたタブを開き直す機能ではありません。
 
-必要な権限は storage のみで、ページの URL やタイトル、内容は読み取りません。利用状況の解析やトラッキング、外部通信は行いません。閲覧データが外部に送られることもありません。
+通常の動作に必要な権限は storage のみで、ページの URL やタイトル、内容は読み取りません。利用状況の解析やトラッキング、外部通信は行いません。閲覧データが外部に送られることもありません。
+
+拡張機能のオプションで、タブグループを折りたたんだときも、グループの外で最後に見ていたタブに戻るようにできます。初期設定はオフです。オンにするときだけ tabGroups 権限が必要です。
 
 使い方で迷ったときは公式サイトをご覧ください。不具合は GitHub で受け付けています。日本語で報告できます。
 https://sakataka.github.io/last-tab-focus/ja/
@@ -86,7 +90,9 @@ https://github.com/sakataka/last-tab-focus/issues
 
 标签页的使用顺序只保存在浏览器内，重启 Chrome 后会清空。如果没有可切换回去的标签页，Chrome 会按原来的方式选择下一个标签页。本扩展程序不会重新打开已关闭的标签页。
 
-仅需要 storage 权限，不读取网页地址、标题或内容。不做使用情况分析，不跟踪用户，不连接外部服务，也不发送浏览数据。
+默认仅需要 storage 权限，不读取网页地址、标题或内容。不做使用情况分析，不跟踪用户，不连接外部服务，也不发送浏览数据。
+
+您可以在扩展程序选项中启用收起标签页组时返回上一个标签页的功能。此功能默认关闭，启用时需要授予可选的 tabGroups 权限。
 
 使用说明和常见问题请见官网；遇到问题可在 GitHub 反馈：
 https://sakataka.github.io/last-tab-focus/zh-cn/
@@ -104,7 +110,9 @@ https://github.com/sakataka/last-tab-focus/issues
 
 分頁的使用順序只保存在瀏覽器裡，重新啟動 Chrome 後就會清除。如果沒有可以切換回去的分頁，Chrome 會依原本的方式選擇下一個分頁。這個擴充功能不會重新開啟已關閉的分頁。
 
-只需要 storage 權限，不讀取網頁的網址、標題或內容。不分析使用情況、不追蹤使用者、不連線到外部服務，也不傳送瀏覽資料。
+預設只需要 storage 權限，不讀取網頁的網址、標題或內容。不分析使用情況、不追蹤使用者、不連線到外部服務，也不傳送瀏覽資料。
+
+你可以在擴充功能選項中啟用收合分頁群組時返回上一個分頁的功能。這項功能預設為關閉，啟用時需要授予選用的 tabGroups 權限。
 
 使用說明與常見問題請見官網；遇到問題可以到 GitHub 回報：
 https://sakataka.github.io/last-tab-focus/zh-tw/
@@ -122,7 +130,9 @@ https://github.com/sakataka/last-tab-focus/issues
 
 탭을 사용한 순서는 현재 세션 동안 브라우저 안에만 저장되며, Chrome을 다시 시작하면 초기화됩니다. 돌아갈 이전 탭 기록이 없으면 Chrome이 평소대로 다음 탭을 선택합니다. 이 확장 프로그램은 닫은 탭을 다시 열지 않습니다.
 
-storage 권한만 사용하며 페이지 주소, 제목, 내용은 읽지 않습니다. 사용 현황을 분석하거나 사용자를 추적하지 않으며, 외부에 연결하거나 인터넷 사용 기록을 전송하지 않습니다.
+기본적으로 storage 권한만 사용하며 페이지 주소, 제목, 내용은 읽지 않습니다. 사용 현황을 분석하거나 사용자를 추적하지 않으며, 외부에 연결하거나 인터넷 사용 기록을 전송하지 않습니다.
+
+확장 프로그램 옵션에서 탭 그룹을 접을 때도 이전 탭으로 돌아가도록 설정할 수 있습니다. 기본적으로 꺼져 있으며 켜려면 선택 권한인 tabGroups가 필요합니다.
 
 궁금한 점이나 문제가 있으면 웹사이트에서 도움말을 확인하거나 GitHub에 문제를 보고해 주세요.
 https://sakataka.github.io/last-tab-focus/ko/
@@ -140,7 +150,9 @@ https://github.com/sakataka/last-tab-focus/issues
 
 Порядок использования вкладок хранится только в браузере в течение текущего сеанса и сбрасывается при перезапуске Chrome. Если вернуться не к чему, Chrome выбирает следующую вкладку как обычно. Уже закрытые вкладки расширение заново не открывает.
 
-Расширению нужно только разрешение storage; оно не читает адреса, заголовки и содержимое страниц. Нет аналитики, отслеживания и обращений к внешним сервисам. Данные о просмотре никуда не отправляются.
+По умолчанию расширению нужно только разрешение storage; оно не читает адреса, заголовки и содержимое страниц. Нет аналитики, отслеживания и обращений к внешним сервисам. Данные о просмотре никуда не отправляются.
+
+В настройках расширения можно включить возврат к предыдущей вкладке при сворачивании группы вкладок. По умолчанию функция отключена. Для неё нужно дополнительное разрешение tabGroups.
 
 Инструкции и ответы на частые вопросы — на сайте. Об ошибке можно сообщить на GitHub:
 https://sakataka.github.io/last-tab-focus/ru/
@@ -158,7 +170,9 @@ https://github.com/sakataka/last-tab-focus/issues
 
 Порядок використання вкладок зберігається лише у вашому браузері протягом поточного сеансу й скидається після перезапуску Chrome. Якщо повертатися немає куди, Chrome вибирає наступну вкладку як зазвичай. Розширення не відкриває знову закриті вкладки.
 
-Потрібен лише дозвіл storage; розширення не читає адреси, заголовки та вміст сторінок. Без аналітики, відстеження й зовнішніх з’єднань. Жодні дані про перегляд нікуди не надсилаються.
+За замовчуванням потрібен лише дозвіл storage; розширення не читає адреси, заголовки та вміст сторінок. Без аналітики, відстеження й зовнішніх з’єднань. Жодні дані про перегляд нікуди не надсилаються.
+
+У налаштуваннях розширення можна ввімкнути повернення до попередньої вкладки під час згортання групи вкладок. Типово цю функцію вимкнено. Для неї потрібен додатковий дозвіл tabGroups.
 
 Маєте запитання чи проблему? Довідку можна знайти на вебсайті, а про помилку повідомити на GitHub:
 https://sakataka.github.io/last-tab-focus/uk/
@@ -176,7 +190,9 @@ Per provarla dopo l’installazione, passa da una scheda all’altra e chiudi qu
 
 L’ordine di utilizzo delle schede rimane nel browser solo per la sessione corrente e viene azzerato al riavvio di Chrome. Se non c’è una scheda precedente a cui tornare, Chrome sceglie la scheda successiva come al solito. L’estensione non riapre le schede già chiuse.
 
-Richiede solo l’autorizzazione storage e non legge indirizzi, titoli o contenuti delle pagine. Nessuna analisi dell’utilizzo, nessun tracciamento e nessuna connessione a servizi esterni. I dati di navigazione non vengono inviati da nessuna parte.
+Per impostazione predefinita richiede solo l’autorizzazione storage e non legge indirizzi, titoli o contenuti delle pagine. Nessuna analisi dell’utilizzo, nessun tracciamento e nessuna connessione a servizi esterni. I dati di navigazione non vengono inviati da nessuna parte.
+
+Nelle opzioni dell’estensione puoi attivare il ritorno alla scheda precedente quando comprimi un gruppo di schede. La funzione è disattivata per impostazione predefinita e richiede l’autorizzazione facoltativa tabGroups.
 
 Trovi le istruzioni e le risposte alle domande frequenti sul sito. Per segnalare un problema, usa GitHub:
 https://sakataka.github.io/last-tab-focus/it/
@@ -194,7 +210,9 @@ Ca să o încerci după instalare, comută între două file și închide-o pe c
 
 Ordinea în care folosești filele rămâne în browser doar pe durata sesiunii curente și nu se păstrează după repornirea Chrome. Dacă nu există o filă anterioară la care să revii, Chrome alege următoarea filă ca de obicei. Extensia nu redeschide filele închise.
 
-Are nevoie doar de permisiunea storage și nu citește adresele, titlurile sau conținutul paginilor. Fără statistici de utilizare, urmărire sau conexiuni externe. Datele de navigare nu sunt trimise nicăieri.
+În mod prestabilit, are nevoie doar de permisiunea storage și nu citește adresele, titlurile sau conținutul paginilor. Fără statistici de utilizare, urmărire sau conexiuni externe. Datele de navigare nu sunt trimise nicăieri.
+
+În opțiunile extensiei poți activa revenirea la fila anterioară când restrângi un grup de file. Funcția este dezactivată în mod prestabilit și necesită permisiunea opțională tabGroups.
 
 Ai întrebări sau probleme? Găsești ajutor pe site sau poți raporta o problemă pe GitHub:
 https://sakataka.github.io/last-tab-focus/ro/
@@ -212,7 +230,9 @@ Zum Ausprobieren nach der Installation wechseln Sie zwischen zwei Tabs und schli
 
 Die Reihenfolge, in der Sie die Tabs verwenden, bleibt nur für die aktuelle Sitzung in Ihrem Browser gespeichert und geht beim Neustart von Chrome verloren. Gibt es keinen früheren Tab, zu dem zurückgekehrt werden kann, wählt Chrome den nächsten Tab wie gewohnt. Geschlossene Tabs werden von dieser Erweiterung nicht wieder geöffnet.
 
-Sie benötigt nur die Berechtigung „storage“ und liest weder Seitenadressen noch Titel oder Inhalte. Keine Analyse, kein Tracking, keine externen Verbindungen. Es werden keine Browserdaten übertragen.
+Standardmäßig benötigt sie nur die Berechtigung „storage“ und liest weder Seitenadressen noch Titel oder Inhalte. Keine Analyse, kein Tracking, keine externen Verbindungen. Es werden keine Browserdaten übertragen.
+
+In den Erweiterungsoptionen kannst du beim Minimieren einer Tabgruppe zum vorherigen Tab zurückkehren. Die Funktion ist standardmäßig deaktiviert und erfordert die optionale Berechtigung „tabGroups“.
 
 Fragen oder Probleme? Hilfe finden Sie auf der Website, Probleme können Sie auf GitHub melden:
 https://sakataka.github.io/last-tab-focus/de/
@@ -230,7 +250,9 @@ Pour l’essayer après l’installation, passez d’un onglet à l’autre, pui
 
 L’ordre d’utilisation des onglets reste dans votre navigateur, uniquement pour la session en cours. Il n’est pas conservé au redémarrage de Chrome. S’il n’y a pas d’onglet précédent où revenir, Chrome choisit l’onglet suivant comme d’habitude. Cette extension ne rouvre pas les onglets fermés.
 
-Elle ne demande que l’autorisation storage et ne lit ni l’adresse, ni le titre, ni le contenu des pages. Aucune statistique d’utilisation, aucun suivi, aucune connexion externe. Aucune donnée de navigation n’est envoyée.
+Par défaut, elle ne demande que l’autorisation storage et ne lit ni l’adresse, ni le titre, ni le contenu des pages. Aucune statistique d’utilisation, aucun suivi, aucune connexion externe. Aucune donnée de navigation n’est envoyée.
+
+Les options de l’extension permettent de revenir à l’onglet précédent quand vous réduisez un groupe d’onglets. Cette fonction est désactivée par défaut et nécessite l’autorisation facultative tabGroups.
 
 Des questions ou un problème ? Consultez le site pour obtenir de l’aide, ou signalez un problème sur GitHub :
 https://sakataka.github.io/last-tab-focus/fr/
@@ -248,7 +270,9 @@ Para probarla después de instalarla, cambia entre dos pestañas y cierra la act
 
 El orden de uso de las pestañas se guarda en tu navegador solo durante la sesión actual y no se conserva al reiniciar Chrome. Si no hay una pestaña anterior a la que volver, Chrome elige la siguiente pestaña como de costumbre. Esta extensión no vuelve a abrir pestañas cerradas.
 
-Solo necesita el permiso storage y no lee las direcciones, los títulos ni el contenido de las páginas. Sin estadísticas de uso, seguimiento ni conexiones externas. No se envía ningún dato de navegación.
+De forma predeterminada, solo necesita el permiso storage y no lee las direcciones, los títulos ni el contenido de las páginas. Sin estadísticas de uso, seguimiento ni conexiones externas. No se envía ningún dato de navegación.
+
+En las opciones de la extensión puedes activar la vuelta a la pestaña anterior al contraer un grupo de pestañas. Esta función está desactivada de forma predeterminada y requiere el permiso opcional tabGroups.
 
 ¿Tienes dudas o problemas? Consulta el sitio web para obtener ayuda o informa de un problema en GitHub:
 https://sakataka.github.io/last-tab-focus/es/
@@ -266,7 +290,9 @@ Para probarla después de instalarla, cambia entre dos pestañas y cierra la act
 
 El orden de uso de las pestañas se guarda en tu navegador solo durante la sesión actual y no se conserva al reiniciar Chrome. Si no hay una pestaña anterior a la cual regresar, Chrome elige la siguiente pestaña como de costumbre. Esta extensión no vuelve a abrir pestañas cerradas.
 
-Solo necesita el permiso storage y no lee las direcciones, los títulos ni el contenido de las páginas. Sin estadísticas de uso, rastreo ni conexiones externas. No se envía ningún dato de navegación.
+De forma predeterminada, solo necesita el permiso storage y no lee las direcciones, los títulos ni el contenido de las páginas. Sin estadísticas de uso, rastreo ni conexiones externas. No se envía ningún dato de navegación.
+
+En las opciones de la extensión puedes volver a la pestaña anterior al contraer un grupo de pestañas. Esta función está desactivada de forma predeterminada y requiere el permiso opcional tabGroups.
 
 ¿Tienes preguntas o problemas? Visita el sitio web para obtener ayuda o reporta un problema en GitHub:
 https://sakataka.github.io/last-tab-focus/es-419/
@@ -284,7 +310,9 @@ Para testar depois de instalar, alterne entre duas guias e feche a atual. Não h
 
 A ordem de uso das guias fica salva no navegador apenas durante a sessão atual e é apagada quando você reinicia o Chrome. Se não houver uma guia anterior para a qual voltar, o Chrome escolhe a próxima guia como de costume. Esta extensão não reabre guias fechadas.
 
-Ela precisa apenas da permissão de armazenamento (storage) e não lê endereços, títulos nem conteúdo das páginas. Sem análise de uso, rastreamento ou conexões externas. Nenhum dado de navegação é enviado para lugar nenhum.
+Por padrão, ela precisa apenas da permissão de armazenamento (storage) e não lê endereços, títulos nem conteúdo das páginas. Sem análise de uso, rastreamento ou conexões externas. Nenhum dado de navegação é enviado para lugar nenhum.
+
+Nas opções da extensão, você pode ativar o retorno à guia anterior ao recolher um grupo de guias. O recurso vem desativado e requer a permissão opcional tabGroups.
 
 Dúvidas ou problemas? Visite o site para obter ajuda ou relate um problema no GitHub:
 https://sakataka.github.io/last-tab-focus/pt-br/
@@ -302,7 +330,9 @@ Para experimentar depois de instalar, alterne entre dois separadores e feche o a
 
 A ordem de utilização dos separadores fica guardada no seu navegador apenas durante a sessão atual e não se mantém quando reinicia o Chrome. Se não houver um separador anterior ao qual regressar, o Chrome escolhe o separador seguinte como habitualmente. Esta extensão não reabre separadores fechados.
 
-Precisa apenas da autorização de armazenamento (storage) e não lê endereços, títulos nem conteúdo das páginas. Sem análise de utilização, rastreio ou ligações externas. Nenhum dado de navegação é enviado para lado nenhum.
+Por predefinição, precisa apenas da autorização de armazenamento (storage) e não lê endereços, títulos nem conteúdo das páginas. Sem análise de utilização, rastreio ou ligações externas. Nenhum dado de navegação é enviado para lado nenhum.
+
+Nas opções da extensão, pode ativar o regresso ao separador anterior ao reduzir um grupo de separadores. A funcionalidade está desativada por predefinição e requer a autorização opcional tabGroups.
 
 Tem dúvidas ou problemas? Visite o site para obter ajuda ou comunique um problema no GitHub:
 https://sakataka.github.io/last-tab-focus/pt-pt/
@@ -320,7 +350,9 @@ Uitproberen na de installatie? Wissel tussen twee tabbladen en sluit het huidige
 
 De volgorde waarin je de tabbladen gebruikt blijft alleen tijdens de huidige sessie in je browser bewaard en verdwijnt als je Chrome opnieuw start. Is er geen eerder tabblad om naar terug te gaan, dan kiest Chrome zoals gewoonlijk het volgende tabblad. Deze extensie opent geen gesloten tabbladen opnieuw.
 
-De extensie heeft alleen toestemming voor opslag (storage) nodig en leest geen webadressen, titels of pagina-inhoud. Geen analytics, tracking of externe verbindingen. Er worden geen browsegegevens verstuurd.
+Standaard heeft de extensie alleen toestemming voor opslag (storage) nodig en leest geen webadressen, titels of pagina-inhoud. Geen analytics, tracking of externe verbindingen. Er worden geen browsegegevens verstuurd.
+
+In de extensieopties kun je instellen dat je bij het samenvouwen van een tabbladgroep teruggaat naar het vorige tabblad. Deze functie staat standaard uit en vereist de optionele toestemming tabGroups.
 
 Vragen of problemen? Bekijk de website voor hulp of meld een probleem op GitHub:
 https://sakataka.github.io/last-tab-focus/nl/
@@ -338,7 +370,9 @@ Aby wypróbować rozszerzenie po instalacji, przełącz się między dwiema kart
 
 Kolejność korzystania z kart jest przechowywana w przeglądarce tylko w bieżącej sesji i nie jest zachowywana po ponownym uruchomieniu Chrome. Jeśli nie ma wcześniejszej karty, do której można wrócić, Chrome wybiera następną kartę jak zwykle. Rozszerzenie nie przywraca zamkniętych kart.
 
-Wymaga tylko uprawnienia storage i nie odczytuje adresów, tytułów ani zawartości stron. Brak analityki, śledzenia i połączeń zewnętrznych. Żadne dane przeglądania nie są nigdzie wysyłane.
+Domyślnie wymaga tylko uprawnienia storage i nie odczytuje adresów, tytułów ani zawartości stron. Brak analityki, śledzenia i połączeń zewnętrznych. Żadne dane przeglądania nie są nigdzie wysyłane.
+
+W opcjach rozszerzenia możesz włączyć powrót do poprzedniej karty po zwinięciu grupy kart. Ta funkcja jest domyślnie wyłączona i wymaga opcjonalnego uprawnienia tabGroups.
 
 Pytania lub problemy? Pomoc znajdziesz na stronie internetowej, a problem możesz zgłosić w serwisie GitHub:
 https://sakataka.github.io/last-tab-focus/pl/
@@ -356,7 +390,9 @@ Po instalaci si to vyzkoušíte tak, že přepnete mezi dvěma kartami a zavřet
 
 Pořadí používání karet zůstává jen ve vašem prohlížeči po dobu aktuální relace a po restartu Chrome se neuchovává. Pokud není kam se vrátit, vybere Chrome další kartu jako obvykle. Rozšíření neotevírá znovu zavřené karty.
 
-Potřebuje pouze oprávnění storage a nečte adresy, názvy ani obsah stránek. Žádná analytika, sledování ani externí připojení. Žádná data o prohlížení se nikam neodesílají.
+Ve výchozím nastavení potřebuje pouze oprávnění storage a nečte adresy, názvy ani obsah stránek. Žádná analytika, sledování ani externí připojení. Žádná data o prohlížení se nikam neodesílají.
+
+V možnostech rozšíření můžete zapnout návrat na předchozí kartu při sbalení skupiny karet. Tato funkce je ve výchozím nastavení vypnutá a vyžaduje volitelné oprávnění tabGroups.
 
 Máte dotaz nebo problém? Nápovědu najdete na webu a problém můžete nahlásit na GitHubu:
 https://sakataka.github.io/last-tab-focus/cs/
@@ -374,7 +410,9 @@ Telepítés után úgy próbálhatja ki, hogy vált két lap között, majd bez�
 
 A lapok használati sorrendje csak az aktuális munkamenet idejére marad meg a böngészőben, a Chrome újraindításakor elvész. Ha nincs korábbi lap, amelyre vissza lehetne térni, a Chrome a szokásos módon választja ki a következő lapot. A bővítmény nem nyitja meg újra a bezárt lapokat.
 
-Csak a storage engedélyre van szüksége, és nem olvassa be az oldalak URL-jét, címét vagy tartalmát. Nincs adatelemzés, nyomon követés vagy külső kapcsolat. Semmilyen böngészési adatot nem küld el sehová.
+Alapértelmezés szerint csak a storage engedélyre van szüksége, és nem olvassa be az oldalak URL-jét, címét vagy tartalmát. Nincs adatelemzés, nyomon követés vagy külső kapcsolat. Semmilyen böngészési adatot nem küld el sehová.
+
+A bővítmény beállításaiban bekapcsolhatja az előző lapra való visszatérést a lapcsoport összecsukásakor. A funkció alapértelmezés szerint ki van kapcsolva, és a választható tabGroups engedélyt igényli.
 
 Kérdése vagy problémája van? Segítséget a weboldalon talál, a hibákat pedig a GitHubon jelentheti:
 https://sakataka.github.io/last-tab-focus/hu/
@@ -392,7 +430,9 @@ https://github.com/sakataka/last-tab-focus/issues
 
 Редът на използване на разделите се пази само в браузъра ви за текущата сесия и не се запазва след рестартиране на Chrome. Ако няма предишен раздел, към който да се върнете, Chrome избира следващия раздел както обикновено. Разширението не отваря отново затворени раздели.
 
-Нуждае се само от разрешението storage и не чете адресите, заглавията или съдържанието на страниците. Без анализи, проследяване и външни връзки. Никакви данни за сърфирането не се изпращат никъде.
+По подразбиране разширението се нуждае само от разрешението storage и не чете адресите, заглавията или съдържанието на страниците. Без анализи, проследяване и външни връзки. Никакви данни за сърфирането не се изпращат никъде.
+
+В опциите на разширението можете да включите връщането към предишния раздел при свиване на група раздели. Функцията е изключена по подразбиране и изисква незадължителното разрешение tabGroups.
 
 Имате въпрос или проблем? Помощ ще намерите на уебсайта, а за проблем можете да сигнализирате в GitHub:
 https://sakataka.github.io/last-tab-focus/bg/
@@ -410,7 +450,9 @@ https://github.com/sakataka/last-tab-focus/issues
 
 Η σειρά με την οποία χρησιμοποιείτε τις καρτέλες σας μένει μόνο στο πρόγραμμα περιήγησης για την τρέχουσα περίοδο σύνδεσης και δεν διατηρείται μετά από επανεκκίνηση του Chrome. Αν δεν υπάρχει προηγούμενη καρτέλα για επιστροφή, το Chrome επιλέγει την επόμενη καρτέλα όπως συνήθως. Η επέκταση δεν ανοίγει ξανά κλειστές καρτέλες.
 
-Χρειάζεται μόνο την άδεια storage και δεν διαβάζει διευθύνσεις, τίτλους ή περιεχόμενο σελίδων. Χωρίς αναλύσεις, παρακολούθηση ή εξωτερικές συνδέσεις. Κανένα δεδομένο περιήγησης δεν αποστέλλεται πουθενά.
+Από προεπιλογή χρειάζεται μόνο την άδεια storage και δεν διαβάζει διευθύνσεις, τίτλους ή περιεχόμενο σελίδων. Χωρίς αναλύσεις, παρακολούθηση ή εξωτερικές συνδέσεις. Κανένα δεδομένο περιήγησης δεν αποστέλλεται πουθενά.
+
+Στις επιλογές της επέκτασης μπορείτε να ενεργοποιήσετε την επιστροφή στην προηγούμενη καρτέλα κατά τη σύμπτυξη ομάδας καρτελών. Η λειτουργία είναι απενεργοποιημένη από προεπιλογή και απαιτεί την προαιρετική άδεια tabGroups.
 
 Ερωτήσεις ή προβλήματα; Επισκεφθείτε τον ιστότοπο για βοήθεια ή αναφέρετε ένα πρόβλημα στο GitHub:
 https://sakataka.github.io/last-tab-focus/el/
@@ -428,7 +470,9 @@ Yükledikten sonra denemek için iki sekme arasında geçiş yapın ve geçerli 
 
 Sekmeleri kullanma sıranız yalnızca geçerli oturum boyunca tarayıcınızda tutulur ve Chrome’u yeniden başlattığınızda sıfırlanır. Dönülecek önceki bir sekme yoksa Chrome her zamanki gibi sonraki sekmeyi seçer. Bu uzantı kapatılan sekmeleri yeniden açmaz.
 
-Yalnızca storage iznine ihtiyaç duyar; sayfa adreslerini, başlıklarını veya içeriğini okumaz. Analiz, izleme veya harici bağlantı yoktur. Tarama verileriniz hiçbir yere gönderilmez.
+Varsayılan olarak yalnızca storage iznine ihtiyaç duyar; sayfa adreslerini, başlıklarını veya içeriğini okumaz. Analiz, izleme veya harici bağlantı yoktur. Tarama verileriniz hiçbir yere gönderilmez.
+
+Uzantı seçeneklerinde sekme grubunu daraltınca önceki sekmeye dönme özelliğini açabilirsiniz. Bu özellik varsayılan olarak kapalıdır ve isteğe bağlı tabGroups iznini gerektirir.
 
 Sorunuz veya sorununuz mu var? Yardım için web sitesini ziyaret edin ya da GitHub’da sorun bildirin:
 https://sakataka.github.io/last-tab-focus/tr/
@@ -446,7 +490,9 @@ Vill du testa efter installationen? Växla mellan två flikar och stäng den akt
 
 Den ordning som du använder flikarna i sparas bara i webbläsaren under den aktuella sessionen och försvinner när du startar om Chrome. Om det inte finns någon tidigare flik att gå tillbaka till väljer Chrome nästa flik som vanligt. Tillägget öppnar inte stängda flikar igen.
 
-Tillägget behöver bara behörigheten storage (lagring) och läser inte sidadresser, titlar eller sidinnehåll. Ingen analys, ingen spårning och inga externa anslutningar. Ingen webbinformation skickas någonstans.
+Som standard behöver tillägget bara behörigheten storage (lagring) och läser inte sidadresser, titlar eller sidinnehåll. Ingen analys, ingen spårning och inga externa anslutningar. Ingen webbinformation skickas någonstans.
+
+I tilläggets alternativ kan du välja att återgå till föregående flik när du komprimerar en flikgrupp. Funktionen är avstängd som standard och kräver den valfria behörigheten tabGroups.
 
 Frågor eller problem? Besök webbplatsen för hjälp eller rapportera ett problem på GitHub:
 https://sakataka.github.io/last-tab-focus/sv/
@@ -464,7 +510,9 @@ Prøv det efter installationen: Skift mellem to faner, og luk den aktuelle. Der 
 
 Den rækkefølge, du bruger fanerne i, gemmes kun i browseren i den aktuelle session og nulstilles, når du genstarter Chrome. Hvis der ikke er nogen tidligere fane at vende tilbage til, vælger Chrome den næste fane som normalt. Udvidelsen genåbner ikke lukkede faner.
 
-Den kræver kun tilladelsen storage og læser ikke sidernes adresser, titler eller indhold. Ingen analyse, sporing eller eksterne forbindelser. Ingen browserdata sendes nogen steder hen.
+Som standard kræver den kun tilladelsen storage og læser ikke sidernes adresser, titler eller indhold. Ingen analyse, sporing eller eksterne forbindelser. Ingen browserdata sendes nogen steder hen.
+
+I udvidelsens indstillinger kan du vælge at gå tilbage til den forrige fane, når du skjuler en fanegruppe. Funktionen er som standard slået fra og kræver den valgfrie tilladelse tabGroups.
 
 Spørgsmål eller problemer? Besøg websitet for at få hjælp, eller rapportér et problem på GitHub:
 https://sakataka.github.io/last-tab-focus/da/
@@ -482,7 +530,9 @@ Prøv etter installering: Bytt mellom to faner, og lukk den gjeldende. Utvidelse
 
 Rekkefølgen du bruker fanene i, lagres bare i nettleseren for den gjeldende økten og tilbakestilles når du starter Chrome på nytt. Hvis det ikke finnes noen tidligere fane å gå tilbake til, velger Chrome neste fane som vanlig. Utvidelsen åpner ikke lukkede faner på nytt.
 
-Den trenger bare tillatelsen storage og leser ikke sideadresser, titler eller innhold. Ingen analyse, sporing eller eksterne tilkoblinger. Ingen nettleserdata sendes noe sted.
+Som standard trenger den bare tillatelsen storage og leser ikke sideadresser, titler eller innhold. Ingen analyse, sporing eller eksterne tilkoblinger. Ingen nettleserdata sendes noe sted.
+
+I innstillingene for utvidelsen kan du velge å gå tilbake til forrige fane når du skjuler en fanegruppe. Funksjonen er slått av som standard og krever den valgfrie tillatelsen tabGroups.
 
 Spørsmål eller problemer? Besøk nettstedet for hjelp, eller rapporter et problem på GitHub:
 https://sakataka.github.io/last-tab-focus/no/
@@ -500,7 +550,9 @@ Kokeile asennuksen jälkeen: vaihda kahden välilehden välillä ja sulje nykyin
 
 Välilehtien käyttöjärjestys säilyy vain selaimessa nykyisen istunnon ajan, ja nollautuu, kun käynnistät Chromen uudelleen. Jos aiempaa välilehteä ei ole, Chrome valitsee seuraavan välilehden tavalliseen tapaan. Laajennus ei avaa suljettuja välilehtiä uudelleen.
 
-Se tarvitsee vain storage-luvan eikä lue sivujen osoitteita, otsikoita tai sisältöä. Ei analytiikkaa, seurantaa tai ulkoisia yhteyksiä. Selaustietoja ei lähetetä minnekään.
+Oletuksena se tarvitsee vain storage-luvan eikä lue sivujen osoitteita, otsikoita tai sisältöä. Ei analytiikkaa, seurantaa tai ulkoisia yhteyksiä. Selaustietoja ei lähetetä minnekään.
+
+Laajennuksen asetuksista voit ottaa käyttöön paluun edelliseen välilehteen, kun kutistat välilehtiryhmän. Toiminto on oletuksena pois päältä ja vaatii valinnaisen tabGroups-luvan.
 
 Kysyttävää tai ongelmia? Katso ohjeita verkkosivustolta tai ilmoita ongelmasta GitHubissa:
 https://sakataka.github.io/last-tab-focus/fi/
@@ -518,7 +570,9 @@ Ví dụ, khi đang mở ba thẻ A, B và C, nếu bạn chuyển từ A sang C
 
 Thứ tự sử dụng thẻ chỉ được lưu trong trình duyệt cho phiên hiện tại và sẽ bị xóa khi bạn khởi động lại Chrome. Nếu không có thẻ nào trước đó để quay lại, Chrome sẽ chọn thẻ tiếp theo như bình thường. Tiện ích này không mở lại các thẻ đã đóng.
 
-Tiện ích chỉ cần quyền storage và không đọc địa chỉ, tiêu đề hay nội dung trang. Không phân tích, không theo dõi, không kết nối bên ngoài. Không gửi dữ liệu duyệt web đi đâu cả.
+Theo mặc định, tiện ích chỉ cần quyền storage và không đọc địa chỉ, tiêu đề hay nội dung trang. Không phân tích, không theo dõi, không kết nối bên ngoài. Không gửi dữ liệu duyệt web đi đâu cả.
+
+Trong phần tuỳ chọn của tiện ích, bạn có thể bật tính năng quay lại thẻ trước khi thu gọn nhóm thẻ. Tính năng này mặc định tắt và cần quyền tuỳ chọn tabGroups.
 
 Có câu hỏi hoặc gặp sự cố? Hãy xem trang web để được hướng dẫn, hoặc báo cáo sự cố trên GitHub:
 https://sakataka.github.io/last-tab-focus/vi/
@@ -536,7 +590,9 @@ Untuk mencobanya setelah dipasang, beralihlah di antara dua tab lalu tutup tab s
 
 Urutan penggunaan tab Anda hanya disimpan di browser selama sesi saat ini dan direset saat Chrome dimulai ulang. Jika tidak ada tab sebelumnya untuk dituju, Chrome memilih tab berikutnya seperti biasa. Ekstensi ini tidak membuka kembali tab yang sudah ditutup.
 
-Ekstensi ini hanya memerlukan izin storage dan tidak membaca alamat, judul, atau konten halaman. Tanpa analitik, pelacakan, atau koneksi eksternal. Tidak ada data penjelajahan yang dikirim ke mana pun.
+Secara default, ekstensi ini hanya memerlukan izin storage dan tidak membaca alamat, judul, atau konten halaman. Tanpa analitik, pelacakan, atau koneksi eksternal. Tidak ada data penjelajahan yang dikirim ke mana pun.
+
+Di opsi ekstensi, Anda dapat mengaktifkan fitur kembali ke tab sebelumnya saat menciutkan grup tab. Fitur ini nonaktif secara default dan memerlukan izin opsional tabGroups.
 
 Ada pertanyaan atau masalah? Kunjungi situs web untuk bantuan, atau laporkan masalah di GitHub:
 https://sakataka.github.io/last-tab-focus/id/
@@ -554,7 +610,9 @@ https://github.com/sakataka/last-tab-focus/issues
 
 ลำดับการใช้แท็บจะเก็บไว้ในเบราว์เซอร์เฉพาะเซสชันปัจจุบัน และจะถูกล้างเมื่อรีสตาร์ท Chrome หากไม่มีแท็บก่อนหน้าให้กลับไป Chrome จะเลือกแท็บถัดไปตามปกติ ส่วนขยายนี้ไม่ได้เปิดแท็บที่ปิดไปแล้วขึ้นมาใหม่
 
-ต้องการเพียงสิทธิ์ storage เท่านั้น และไม่อ่านที่อยู่ ชื่อ หรือเนื้อหาของหน้าเว็บ ไม่มีการวิเคราะห์การใช้งาน การติดตาม หรือการเชื่อมต่อภายนอก ไม่มีการส่งข้อมูลการท่องเว็บไปที่ใด
+โดยค่าเริ่มต้น ต้องการเพียงสิทธิ์ storage เท่านั้น และไม่อ่านที่อยู่ ชื่อ หรือเนื้อหาของหน้าเว็บ ไม่มีการวิเคราะห์การใช้งาน การติดตาม หรือการเชื่อมต่อภายนอก ไม่มีการส่งข้อมูลการท่องเว็บไปที่ใด
+
+คุณเปิดใช้การกลับไปยังแท็บก่อนหน้าเมื่อยุบกลุ่มแท็บได้ในตัวเลือกของส่วนขยาย ฟีเจอร์นี้ปิดอยู่โดยค่าเริ่มต้นและต้องใช้สิทธิ์เพิ่มเติม tabGroups
 
 มีคำถามหรือพบปัญหา ดูความช่วยเหลือได้ที่เว็บไซต์ หรือรายงานปัญหาบน GitHub:
 https://sakataka.github.io/last-tab-focus/th/
@@ -572,7 +630,9 @@ Chrome को हमेशा की तरह इस्तेमाल कर�
 
 टैब के इस्तेमाल का क्रम सिर्फ़ मौजूदा सेशन के दौरान आपके ब्राउज़र में सेव रहता है। Chrome को रीस्टार्ट करने पर यह रीसेट हो जाता है। अगर लौटने के लिए कोई पिछला टैब नहीं है, तो Chrome हमेशा की तरह अगला टैब चुनता है। यह एक्सटेंशन बंद किए गए टैब दोबारा नहीं खोलता।
 
-इसे सिर्फ़ storage की अनुमति चाहिए और यह पेज के पते, टाइटल या कॉन्टेंट नहीं पढ़ता। कोई एनालिटिक्स, ट्रैकिंग या बाहरी कनेक्शन नहीं। ब्राउज़िंग का कोई भी डेटा कहीं नहीं भेजा जाता।
+डिफ़ॉल्ट रूप से इसे सिर्फ़ storage की अनुमति चाहिए और यह पेज के पते, टाइटल या कॉन्टेंट नहीं पढ़ता। कोई एनालिटिक्स, ट्रैकिंग या बाहरी कनेक्शन नहीं। ब्राउज़िंग का कोई भी डेटा कहीं नहीं भेजा जाता।
+
+एक्सटेंशन के विकल्पों में आप टैब ग्रुप को छोटा करने पर पिछले टैब पर लौटने की सुविधा चालू कर सकते हैं। यह डिफ़ॉल्ट रूप से बंद है और इसके लिए tabGroups की वैकल्पिक अनुमति चाहिए।
 
 कोई सवाल या समस्या? मदद के लिए वेबसाइट देखें या GitHub पर समस्या की रिपोर्ट करें:
 https://sakataka.github.io/last-tab-focus/hi/
@@ -590,7 +650,9 @@ https://github.com/sakataka/last-tab-focus/issues
 
 يبقى ترتيب استخدام علامات التبويب في متصفحك خلال الجلسة الحالية فقط، ولا يُحتفَظ به عند إعادة تشغيل Chrome. وإذا لم تكن هناك علامة تبويب سابقة للعودة إليها، يختار Chrome علامة التبويب التالية كالمعتاد. لا تعيد هذه الإضافة فتح علامات التبويب المغلقة.
 
-لا تحتاج الإضافة إلا إلى إذن التخزين (storage)، ولا تقرأ عناوين URL للصفحات ولا عناوينها ولا محتواها. لا تحليلات ولا تتبّع ولا اتصالات خارجية، ولا تُرسَل أي بيانات تصفّح إلى أي مكان.
+بشكل تلقائي، لا تحتاج الإضافة إلا إلى إذن التخزين (storage)، ولا تقرأ عناوين URL للصفحات ولا عناوينها ولا محتواها. لا تحليلات ولا تتبّع ولا اتصالات خارجية، ولا تُرسَل أي بيانات تصفّح إلى أي مكان.
+
+يمكنك تفعيل العودة إلى علامة التبويب السابقة عند تصغير مجموعة علامات التبويب من خيارات الإضافة. هذه الميزة غير مفعّلة تلقائيًا وتتطلب الإذن الاختياري tabGroups.
 
 لديك سؤال أو مشكلة؟ زُر الموقع للحصول على المساعدة، أو أبلِغ عن مشكلة على GitHub:
 https://sakataka.github.io/last-tab-focus/ar/

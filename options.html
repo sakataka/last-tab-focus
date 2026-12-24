@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light dark">
+  <title>Last Tab Focus</title>
+  <style>
+    body { margin: 0; font: 14px/22px system-ui, sans-serif; }
+    main { box-sizing: border-box; width: 440px; max-width: 100%; padding: 16px 24px 20px; }
+    label { display: flex; align-items: center; gap: 14px; font-weight: 600; cursor: pointer; }
+    span { flex: 1; }
+    input {
+      appearance: none; margin: 0; width: 36px; height: 20px; padding: 3px;
+      border-radius: 12px; background: light-dark(#72767e, #92979f); cursor: pointer;
+    }
+    input::before {
+      content: ""; display: block; width: 14px; height: 14px; background: white;
+      border-radius: 50%;
+    }
+    input:checked { background: light-dark(#0b57d0, #96bbff); }
+    input:checked::before { margin-inline-start: auto; background: light-dark(white, #062e6f); }
+    input:disabled { opacity: .65; cursor: wait; }
+    p { margin: 8px 0 0; color: light-dark(#535961, #bdc1c6); }
+    [role=alert] { color: light-dark(#ac2317, #ffa89e); }
+    @media (forced-colors: active) { input { appearance: auto; } input::before { display: none; } }
+  </style>
+  <script defer src="options.js"></script>
+</head>
+<body>
+  <main>
+    <label><span id="label"></span><input type="checkbox" role="switch" aria-describedby="details" disabled></label>
+    <p id="details"></p>
+    <div role="alert"></div>
+  </main>
+</body>
+</html>

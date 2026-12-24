@@ -3,13 +3,19 @@
   "nativeName": "Türkçe",
   "extensionName": "Last Tab Focus - Kapatınca son kullanılan sekmeye dön",
   "extensionDescription": "Bir sekmeyi kapatınca aynı Chrome penceresinde az önce kullandığınız sekmeye dönün. Ayar gerekmez.",
+  "options": {
+    "groupLabel": "Sekme grubunu daraltınca önceki sekmeye dön",
+    "groupDetails": "Etkin sekme gruptaysa grubun dışında en son kullandığınız sekmeye dönersiniz. Grupların daraltıldığını algılamak için sekme gruplarına erişime izin verin.",
+    "groupError": "Ayar değiştirilemedi. Tekrar deneyin."
+  },
   "storeDescription": [
     "Bir bağlantıya göz attınız ya da bir arama sonucunu okudunuz mu? Sekmeyi kapatın, az önce kullandığınız sekmeye dönün. Last Tab Focus, her Chrome penceresinde sekmeleri hangi sırayla kullandığınızı hatırlar. Ayarlamanız gereken bir şey yoktur.",
     "Chrome’u her zamanki gibi kullanın. Geçerli sekmeyi kapatma düğmesiyle, Windows/Linux’ta Ctrl+W veya Mac’te Command+W ile kapatın. Aynı pencerede hâlâ açık olan sekmelerden en son kullandığınız sekme etkinleşir.",
     "Örneğin A, B ve C sekmeleri açıkken A’dan C’ye geçip C’yi kapatırsanız A’ya dönersiniz. Sekmeleri A → B → C sırasıyla kullandıysanız C’yi kapatınca B’ye, ardından B’yi kapatınca A’ya dönersiniz.",
     "Yükledikten sonra denemek için iki sekme arasında geçiş yapın ve geçerli sekmeyi kapatın. Açılır pencere veya ayarlar ekranı yoktur.",
     "Sekmeleri kullanma sıranız yalnızca geçerli oturum boyunca tarayıcınızda tutulur ve Chrome’u yeniden başlattığınızda sıfırlanır. Dönülecek önceki bir sekme yoksa Chrome her zamanki gibi sonraki sekmeyi seçer. Bu uzantı kapatılan sekmeleri yeniden açmaz.",
-    "Yalnızca storage iznine ihtiyaç duyar; sayfa adreslerini, başlıklarını veya içeriğini okumaz. Analiz, izleme veya harici bağlantı yoktur. Tarama verileriniz hiçbir yere gönderilmez.",
+    "Varsayılan olarak yalnızca storage iznine ihtiyaç duyar; sayfa adreslerini, başlıklarını veya içeriğini okumaz. Analiz, izleme veya harici bağlantı yoktur. Tarama verileriniz hiçbir yere gönderilmez.",
+    "Uzantı seçeneklerinde sekme grubunu daraltınca önceki sekmeye dönme özelliğini açabilirsiniz. Bu özellik varsayılan olarak kapalıdır ve isteğe bağlı tabGroups iznini gerektirir.",
     "Sorunuz veya sorununuz mu var? Yardım için web sitesini ziyaret edin ya da GitHub’da sorun bildirin:\n{siteUrl}\n{issuesUrl}"
   ],
   "site": {
@@ -34,7 +40,7 @@
     "historyHeading": "A → C → kapat",
     "historyText": "Last Tab Focus A’ya döner, çünkü en son kullanılan sekme A’dır.",
     "howTitle": "Tek bir davranış, üç örnekle",
-    "howText": "Uzantı, odağı yalnızca geçerli sekme kapandıktan sonra değiştirir. Açılır pencere veya ayarlar ekranı eklemez.",
+    "howText": "Chrome’u her zamanki gibi kullanın. Geçerli sekmeyi kapatma düğmesiyle, Windows/Linux’ta Ctrl+W veya Mac’te Command+W ile kapatın. Aynı pencerede hâlâ açık olan sekmelerden en son kullandığınız sekme etkinleşir.",
     "shot1Alt": "Temel davranış: kapat ve geri dön",
     "shot1Title": "Kapat ve geri dön",
     "shot1Steps": [
@@ -53,8 +59,6 @@
     "scopeText": "Kapatılan bir sekmeyi yeniden açmak, kapattığınız sayfayı geri getirir. Last Tab Focus daha dar bir iş yapar: geçerli sekme kapandığında, zaten açık olan sekmelerden hangisinin odaklanacağını seçer.",
     "sameWindowTitle": "Aynı Chrome penceresi",
     "sameWindowText": "Geçmiş her pencere için ayrı tutulur; bu nedenle uzantı başka bir Chrome penceresine geçmez.",
-    "notManagerTitle": "Sekme yöneticisi değildir",
-    "notManagerText": "Sekme grupları, yan panel, oturum yöneticisi, kayıtlı çalışma alanı, hesap veya senkronizasyon hizmeti yoktur.",
     "privacyTitle": "Yerel ve bilerek küçük",
     "privacyText": "Sekme geçmişi Chrome’un oturum depolama alanında kalır ve yalnızca önceki açık sekmeyi seçmek için kullanılır.",
     "noAnalyticsTitle": "Analiz yok",
@@ -101,11 +105,13 @@
     "footerText": "sakataka tarafından geliştirilen açık kaynaklı Chrome uzantısı.",
     "footerNavLabel": "Alt bilgi",
     "privacyPolicy": "Gizlilik politikası",
-    "languagesNavLabel": "Web sitesi dilleri"
+    "languagesNavLabel": "Web sitesi dilleri",
+    "groupTitle": "Sekme grupları",
+    "groupText": "Uzantı seçeneklerinde sekme grubunu daraltınca önceki sekmeye dönme özelliğini açabilirsiniz. Bu özellik varsayılan olarak kapalıdır ve isteğe bağlı tabGroups iznini gerektirir."
   },
   "source": {
-    "messages": "826a9f964563",
-    "store": "8896d62a9eb7",
-    "site": "f932ca8ea7a5"
+    "messages": "3487dbda6348",
+    "store": "532ca9b93415",
+    "site": "48ec8535450f"
   }
 }

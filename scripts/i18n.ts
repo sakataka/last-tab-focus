@@ -79,6 +79,7 @@ type Locale = {
   nativeName: string;
   extensionName: string;
   extensionDescription: string;
+  options: { groupLabel: string; groupDetails: string; groupError: string };
   storeDescription: string[];
   site: Record<string, string | string[] | Faq[]>;
   source?: Record<string, string>;
@@ -106,7 +107,7 @@ function loadLocales(): Locale[] {
 }
 
 const sourceHash = (en: Locale, part: string) => {
-  const value = part === "messages" ? [en.extensionName, en.extensionDescription] : part === "store" ? en.storeDescription : en.site;
+  const value = part === "messages" ? [en.extensionName, en.extensionDescription, en.options] : part === "store" ? en.storeDescription : en.site;
   return createHash("sha256").update(JSON.stringify(value)).digest("hex").slice(0, 12);
 };
 const PARTS = ["messages", "store", "site"];
@@ -121,6 +122,7 @@ function messagesJson(l: Locale) {
   return JSON.stringify({
     extensionName: { message: l.extensionName, description: "Extension name shown in Chrome and the Chrome Web Store." },
     extensionDescription: { message: l.extensionDescription, description: "Short extension description shown in Chrome and the Chrome Web Store." },
+    ...Object.fromEntries(Object.entries(l.options).map(([key, message]) => [key, { message }])),
   }, null, 2) + "\n";
 }
 
@@ -232,7 +234,7 @@ ${ld}
       <div class="section-heading"><h2 id="scope-title">${t("scopeTitle")}</h2><p>${t("scopeText")}</p></div>
       <div class="feature-grid">
         <article class="card"><h3>${t("sameWindowTitle")}</h3><p>${t("sameWindowText")}</p></article>
-        <article class="card"><h3>${t("notManagerTitle")}</h3><p>${t("notManagerText")}</p></article>
+        <article class="card"><h3>${t("groupTitle")}</h3><p>${t("groupText")}</p></article>
       </div>
     </section>
 
@@ -362,6 +364,7 @@ function check() {
 
   for (const l of locales) {
     compare("site", en.site, l.site, l.locale);
+    compare("options", en.options, l.options, l.locale);
     compare("storeDescription", en.storeDescription, l.storeDescription, l.locale);
     for (const k of ["nativeName", "extensionName", "extensionDescription"] as const) compare(k, l.locale === "en" ? "" : (en as any)[k], l[k], l.locale);
     if (nativeNames.has(l.nativeName)) fail(`${l.locale}: duplicate nativeName`);
@@ -440,13 +443,14 @@ function pack() {
   const zip = `dist/last-tab-focus-${manifest.version}.zip`;
   mkdirSync(join(root, "dist"), { recursive: true });
   rmSync(join(root, zip), { force: true });
-  const include = ["manifest.json", "background.js", "history.mjs", "icons", "_locales"];
+  const files = ["manifest.json", "background.js", "history.mjs", "options.html", "options.js"];
+  const include = [...files, "icons", "_locales"];
   const r = spawnSync("zip", ["-r", "-X", "-q", zip, ...include, "-x", "*.DS_Store"], { cwd: root, stdio: "inherit" });
   if (r.status !== 0) throw new Error("zip failed");
   const listed = spawnSync("unzip", ["-Z1", zip], { cwd: root, encoding: "utf8" }).stdout.split("\n").filter(Boolean);
   const locales = loadLocales();
   for (const l of locales) if (!listed.includes(`_locales/${l.locale}/messages.json`)) fail(`${zip} is missing _locales/${l.locale}/messages.json`);
-  for (const f of ["manifest.json", "background.js", "history.mjs", "icons/icon16.png", "icons/icon48.png", "icons/icon128.png"]) if (!listed.includes(f)) fail(`${zip} is missing ${f}`);
+  for (const f of [...files, "icons/icon16.png", "icons/icon48.png", "icons/icon128.png"]) if (!listed.includes(f)) fail(`${zip} is missing ${f}`);
   for (const f of listed) if (!include.some((p) => f === p || f.startsWith(p + "/"))) fail(`${zip} contains unexpected ${f}`);
   finish();
   const size = readFileSync(join(root, zip)).length;

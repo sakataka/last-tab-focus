@@ -6,5 +6,14 @@
   "extensionDescription": {
     "message": "Đóng một thẻ và quay lại thẻ bạn vừa dùng trước đó trong cùng cửa sổ Chrome. Không cần thiết lập.",
     "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "groupLabel": {
+    "message": "Quay lại thẻ trước khi thu gọn nhóm thẻ"
+  },
+  "groupDetails": {
+    "message": "Nếu thẻ đang mở nằm trong nhóm, bạn sẽ quay lại thẻ dùng gần nhất bên ngoài nhóm. Hãy cho phép truy cập nhóm thẻ để phát hiện khi nhóm được thu gọn."
+  },
+  "groupError": {
+    "message": "Không thể thay đổi chế độ cài đặt. Vui lòng thử lại."
   }
 }

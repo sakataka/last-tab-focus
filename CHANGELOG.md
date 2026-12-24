@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0
+
+- Return a previously unloaded neighbor to its unloaded state when Chrome briefly activates it during a successful focus restore. Chrome can still start a page request each time.
+- Optionally return to the last tab used outside a group when collapsing it. Skip collapsed groups during close restores while this option is on.
+- Add extension options in all 31 languages. Group support starts off and uses the optional `tabGroups` permission. The only required permission remains `storage`.
+
 ## 1.1.14
 
 - Add 25 languages to the extension name, short description, store description and website: Romanian, German, French, Spanish (Spain and Latin America), Portuguese (Brazil and Portugal), Polish, Turkish, Korean, Dutch, Ukrainian, Czech, Hungarian, Swedish, Danish, Norwegian, Finnish, Greek, Bulgarian, Vietnamese, Indonesian, Thai, Arabic and Hindi (31 languages in total)

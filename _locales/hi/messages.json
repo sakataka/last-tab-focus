@@ -6,5 +6,14 @@
   "extensionDescription": {
     "message": "टैब बंद करें और उसी Chrome विंडो में उस टैब पर लौटें जिसे आप ठीक पहले इस्तेमाल कर रहे थे। कोई सेटअप ज़रूरी नहीं।",
     "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "groupLabel": {
+    "message": "टैब ग्रुप को छोटा करने पर पिछले टैब पर वापस जाएँ"
+  },
+  "groupDetails": {
+    "message": "अगर मौजूदा टैब ग्रुप में है, तो आप ग्रुप के बाहर आखिरी बार इस्तेमाल किए गए टैब पर लौटेंगे। ग्रुप को छोटा करने का पता लगाने के लिए टैब ग्रुप का ऐक्सेस दें।"
+  },
+  "groupError": {
+    "message": "सेटिंग नहीं बदली जा सकी। फिर से कोशिश करें।"
   }
 }

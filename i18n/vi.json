@@ -3,13 +3,19 @@
   "nativeName": "Tiếng Việt",
   "extensionName": "Last Tab Focus - Đóng thẻ, quay lại thẻ dùng ngay trước đó",
   "extensionDescription": "Đóng một thẻ và quay lại thẻ bạn vừa dùng trước đó trong cùng cửa sổ Chrome. Không cần thiết lập.",
+  "options": {
+    "groupLabel": "Quay lại thẻ trước khi thu gọn nhóm thẻ",
+    "groupDetails": "Nếu thẻ đang mở nằm trong nhóm, bạn sẽ quay lại thẻ dùng gần nhất bên ngoài nhóm. Hãy cho phép truy cập nhóm thẻ để phát hiện khi nhóm được thu gọn.",
+    "groupError": "Không thể thay đổi chế độ cài đặt. Vui lòng thử lại."
+  },
   "storeDescription": [
     "Đã xem xong một đường liên kết hay một kết quả tìm kiếm? Hãy đóng thẻ để quay lại thẻ bạn dùng ngay trước đó. Last Tab Focus ghi nhớ thứ tự bạn dùng các thẻ trong từng cửa sổ Chrome. Bạn không cần thiết lập gì.",
     "Cứ dùng Chrome như bình thường. Khi bạn đóng thẻ hiện tại bằng nút đóng trên thẻ, Ctrl+W trên Windows/Linux hoặc Command+W trên Mac, bạn sẽ quay lại thẻ được dùng gần đây nhất trong số các thẻ còn mở ở cùng cửa sổ.",
     "Ví dụ, khi đang mở ba thẻ A, B và C, nếu bạn chuyển từ A sang C rồi đóng C, bạn sẽ quay lại A. Nếu bạn dùng lần lượt A → B → C, đóng C sẽ đưa bạn về B, rồi đóng B sẽ đưa bạn về A.",
     "Để thử sau khi cài đặt, hãy chuyển qua lại giữa hai thẻ rồi đóng thẻ hiện tại. Không cần cửa sổ bật lên hay màn hình cài đặt.",
     "Thứ tự sử dụng thẻ chỉ được lưu trong trình duyệt cho phiên hiện tại và sẽ bị xóa khi bạn khởi động lại Chrome. Nếu không có thẻ nào trước đó để quay lại, Chrome sẽ chọn thẻ tiếp theo như bình thường. Tiện ích này không mở lại các thẻ đã đóng.",
-    "Tiện ích chỉ cần quyền storage và không đọc địa chỉ, tiêu đề hay nội dung trang. Không phân tích, không theo dõi, không kết nối bên ngoài. Không gửi dữ liệu duyệt web đi đâu cả.",
+    "Theo mặc định, tiện ích chỉ cần quyền storage và không đọc địa chỉ, tiêu đề hay nội dung trang. Không phân tích, không theo dõi, không kết nối bên ngoài. Không gửi dữ liệu duyệt web đi đâu cả.",
+    "Trong phần tuỳ chọn của tiện ích, bạn có thể bật tính năng quay lại thẻ trước khi thu gọn nhóm thẻ. Tính năng này mặc định tắt và cần quyền tuỳ chọn tabGroups.",
     "Có câu hỏi hoặc gặp sự cố? Hãy xem trang web để được hướng dẫn, hoặc báo cáo sự cố trên GitHub:\n{siteUrl}\n{issuesUrl}"
   ],
   "site": {
@@ -34,7 +40,7 @@
     "historyHeading": "A → C → đóng",
     "historyText": "Last Tab Focus quay lại A, vì A là thẻ bạn dùng ngay trước đó.",
     "howTitle": "Một hành vi, ba ví dụ",
-    "howText": "Tiện ích chỉ thay đổi tiêu điểm sau khi thẻ hiện tại đóng. Không có cửa sổ bật lên hay màn hình cài đặt.",
+    "howText": "Cứ dùng Chrome như bình thường. Khi bạn đóng thẻ hiện tại bằng nút đóng trên thẻ, Ctrl+W trên Windows/Linux hoặc Command+W trên Mac, bạn sẽ quay lại thẻ được dùng gần đây nhất trong số các thẻ còn mở ở cùng cửa sổ.",
     "shot1Alt": "Hành vi cơ bản: đóng thẻ và quay lại thẻ trước đó",
     "shot1Title": "Đóng và quay lại",
     "shot1Steps": [
@@ -53,8 +59,6 @@
     "scopeText": "Mở lại thẻ đã đóng là khôi phục trang bạn vừa đóng. Last Tab Focus làm một việc hẹp hơn: chọn thẻ nào trong số các thẻ vẫn đang mở sẽ nhận tiêu điểm sau khi thẻ hiện tại đóng.",
     "sameWindowTitle": "Trong cùng cửa sổ Chrome",
     "sameWindowText": "Lịch sử sử dụng được lưu riêng cho từng cửa sổ, nên tiện ích không nhảy sang cửa sổ Chrome khác.",
-    "notManagerTitle": "Không phải trình quản lý thẻ",
-    "notManagerText": "Không có nhóm thẻ, bảng điều khiển bên, quản lý phiên, lưu không gian làm việc, tài khoản hay dịch vụ đồng bộ hóa.",
     "privacyTitle": "Chạy cục bộ, gọn nhẹ có chủ đích",
     "privacyText": "Lịch sử sử dụng thẻ nằm trong bộ nhớ phiên của Chrome và chỉ được dùng để chọn thẻ trước đó vẫn đang mở.",
     "noAnalyticsTitle": "Không phân tích",
@@ -101,11 +105,13 @@
     "footerText": "Tiện ích Chrome mã nguồn mở do sakataka phát triển.",
     "footerNavLabel": "Chân trang",
     "privacyPolicy": "Chính sách quyền riêng tư",
-    "languagesNavLabel": "Ngôn ngữ của trang web"
+    "languagesNavLabel": "Ngôn ngữ của trang web",
+    "groupTitle": "Nhóm thẻ",
+    "groupText": "Trong phần tuỳ chọn của tiện ích, bạn có thể bật tính năng quay lại thẻ trước khi thu gọn nhóm thẻ. Tính năng này mặc định tắt và cần quyền tuỳ chọn tabGroups."
   },
   "source": {
-    "messages": "826a9f964563",
-    "store": "8896d62a9eb7",
-    "site": "f932ca8ea7a5"
+    "messages": "3487dbda6348",
+    "store": "532ca9b93415",
+    "site": "48ec8535450f"
   }
 }

@@ -6,5 +6,14 @@
   "extensionDescription": {
     "message": "Ao fechar um separador, volte ao que estava a utilizar antes, na mesma janela do Chrome. Não é preciso configurar nada.",
     "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "groupLabel": {
+    "message": "Voltar ao separador anterior ao reduzir um grupo de separadores"
+  },
+  "groupDetails": {
+    "message": "Se o separador ativo estiver no grupo, volta ao último separador utilizado fora do grupo. Permita o acesso aos grupos de separadores para detetar quando são reduzidos."
+  },
+  "groupError": {
+    "message": "Não foi possível alterar a definição. Tente novamente."
   }
 }

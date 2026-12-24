@@ -3,13 +3,19 @@
   "nativeName": "Bahasa Indonesia",
   "extensionName": "Last Tab Focus - Tutup Tab, Kembali ke Tab Sebelumnya",
   "extensionDescription": "Tutup tab dan kembali ke tab yang baru saja Anda gunakan di jendela Chrome yang sama. Tanpa perlu pengaturan.",
+  "options": {
+    "groupLabel": "Kembali ke tab sebelumnya saat menciutkan grup tab",
+    "groupDetails": "Jika tab aktif ada di dalam grup, Anda akan kembali ke tab terakhir yang digunakan di luar grup. Izinkan akses ke grup tab untuk mendeteksi saat grup diciutkan.",
+    "groupError": "Setelan tidak dapat diubah. Coba lagi."
+  },
   "storeDescription": [
     "Selesai memeriksa link atau membaca hasil penelusuran? Tutup tabnya dan kembali ke tab yang baru saja Anda gunakan. Last Tab Focus mengingat urutan penggunaan tab di setiap jendela Chrome. Tidak ada yang perlu diatur.",
     "Gunakan Chrome seperti biasa. Tutup tab saat ini dengan tombol tutup pada tab, Ctrl+W di Windows/Linux, atau Command+W di Mac. Tab yang terakhir digunakan dan masih terbuka di jendela yang sama akan menjadi aktif.",
     "Misalnya, dengan tab A, B, dan C terbuka, beralih dari A ke C lalu tutup C: Anda kembali ke A. Jika Anda berpindah dari A ke B lalu ke C, menutup C membawa Anda ke B, dan menutup B membawa Anda ke A.",
     "Untuk mencobanya setelah dipasang, beralihlah di antara dua tab lalu tutup tab saat ini. Tidak perlu membuka pop-up atau layar setelan.",
     "Urutan penggunaan tab Anda hanya disimpan di browser selama sesi saat ini dan direset saat Chrome dimulai ulang. Jika tidak ada tab sebelumnya untuk dituju, Chrome memilih tab berikutnya seperti biasa. Ekstensi ini tidak membuka kembali tab yang sudah ditutup.",
-    "Ekstensi ini hanya memerlukan izin storage dan tidak membaca alamat, judul, atau konten halaman. Tanpa analitik, pelacakan, atau koneksi eksternal. Tidak ada data penjelajahan yang dikirim ke mana pun.",
+    "Secara default, ekstensi ini hanya memerlukan izin storage dan tidak membaca alamat, judul, atau konten halaman. Tanpa analitik, pelacakan, atau koneksi eksternal. Tidak ada data penjelajahan yang dikirim ke mana pun.",
+    "Di opsi ekstensi, Anda dapat mengaktifkan fitur kembali ke tab sebelumnya saat menciutkan grup tab. Fitur ini nonaktif secara default dan memerlukan izin opsional tabGroups.",
     "Ada pertanyaan atau masalah? Kunjungi situs web untuk bantuan, atau laporkan masalah di GitHub:\n{siteUrl}\n{issuesUrl}"
   ],
   "site": {
@@ -34,7 +40,7 @@
     "historyHeading": "A → C → tutup",
     "historyText": "Last Tab Focus kembali ke A, karena A adalah tab yang terakhir aktif.",
     "howTitle": "Satu perilaku, tiga contoh",
-    "howText": "Ekstensi ini hanya mengubah fokus setelah tab saat ini ditutup. Tidak ada pop-up atau layar setelan tambahan.",
+    "howText": "Gunakan Chrome seperti biasa. Tutup tab saat ini dengan tombol tutup pada tab, Ctrl+W di Windows/Linux, atau Command+W di Mac. Tab yang terakhir digunakan dan masih terbuka di jendela yang sama akan menjadi aktif.",
     "shot1Alt": "Perilaku dasar: menutup tab dan kembali",
     "shot1Title": "Tutup dan kembali",
     "shot1Steps": [
@@ -53,8 +59,6 @@
     "scopeText": "Membuka kembali tab yang ditutup berarti memunculkan lagi halaman yang sudah ditutup. Last Tab Focus melakukan hal yang lebih sempit: memilih tab yang masih terbuka mana yang mendapat fokus setelah tab saat ini ditutup.",
     "sameWindowTitle": "Di jendela Chrome yang sama",
     "sameWindowText": "Riwayat fokus disimpan terpisah untuk setiap jendela, jadi ekstensi ini tidak melompat ke jendela Chrome lain.",
-    "notManagerTitle": "Bukan pengelola tab",
-    "notManagerText": "Tidak ada grup tab, panel samping, pengelola sesi, ruang kerja tersimpan, akun, atau layanan sinkronisasi.",
     "privacyTitle": "Lokal dan sengaja dibuat kecil",
     "privacyText": "Riwayat fokus tab tetap berada di penyimpanan sesi Chrome dan hanya digunakan untuk memilih tab sebelumnya yang masih terbuka.",
     "noAnalyticsTitle": "Tanpa analitik",
@@ -101,11 +105,13 @@
     "footerText": "Ekstensi Chrome open source oleh sakataka.",
     "footerNavLabel": "Kaki halaman",
     "privacyPolicy": "Kebijakan privasi",
-    "languagesNavLabel": "Bahasa situs web"
+    "languagesNavLabel": "Bahasa situs web",
+    "groupTitle": "Grup tab",
+    "groupText": "Di opsi ekstensi, Anda dapat mengaktifkan fitur kembali ke tab sebelumnya saat menciutkan grup tab. Fitur ini nonaktif secara default dan memerlukan izin opsional tabGroups."
   },
   "source": {
-    "messages": "826a9f964563",
-    "store": "8896d62a9eb7",
-    "site": "f932ca8ea7a5"
+    "messages": "3487dbda6348",
+    "store": "532ca9b93415",
+    "site": "48ec8535450f"
   }
 }

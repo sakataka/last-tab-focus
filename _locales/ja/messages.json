@@ -6,5 +6,14 @@
   "extensionDescription": {
     "message": "タブを閉じると、同じ Chrome ウィンドウで直前に見ていたタブへ戻ります。設定は不要です。",
     "description": "Short extension description shown in Chrome and the Chrome Web Store."
+  },
+  "groupLabel": {
+    "message": "タブグループを折りたたんだときも前のタブに戻る"
+  },
+  "groupDetails": {
+    "message": "表示中のタブがグループ内にあるとき、グループの外で最後に見ていたタブに戻ります。折りたたみの検知には「タブグループの表示と管理」の許可が必要です。"
+  },
+  "groupError": {
+    "message": "設定を変更できませんでした。もう一度お試しください。"
   }
 }

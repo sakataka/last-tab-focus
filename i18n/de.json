@@ -3,13 +3,19 @@
   "nativeName": "Deutsch",
   "extensionName": "Last Tab Focus - Beim Schließen zum vorherigen Tab",
   "extensionDescription": "Schließen Sie den aktuellen Tab, um zum zuvor aktiven Tab im selben Chrome-Fenster zurückzukehren. Keine Einrichtung nötig.",
+  "options": {
+    "groupLabel": "Beim Minimieren einer Tabgruppe zum vorherigen Tab zurückkehren",
+    "groupDetails": "Ist der aktive Tab in der Gruppe, kehrst du zum zuletzt verwendeten Tab außerhalb der Gruppe zurück. Die Erweiterung braucht Zugriff auf Tabgruppen, um das Minimieren zu erkennen.",
+    "groupError": "Die Einstellung konnte nicht geändert werden. Versuche es erneut."
+  },
   "storeDescription": [
     "Link geprüft oder Suchergebnis gelesen? Schließen Sie den Tab und Sie sind wieder in dem Tab, den Sie unmittelbar zuvor verwendet haben. Last Tab Focus merkt sich für jedes Chrome-Fenster, in welcher Reihenfolge Sie Tabs nutzen. Einrichten müssen Sie nichts.",
     "Verwenden Sie Chrome wie gewohnt. Schließen Sie den aktuellen Tab über die Schaltfläche zum Schließen, mit Strg+W unter Windows/Linux oder mit Command+W auf dem Mac. Aktiviert wird dann der zuletzt verwendete Tab, der im selben Fenster noch geöffnet ist.",
     "Ein Beispiel: Die Tabs A, B und C sind geöffnet. Sie wechseln von A zu C und schließen C – dann sind Sie wieder bei A. Wenn Sie von A zu B und dann zu C gewechselt sind, führt das Schließen von C zu B und das Schließen von B zu A.",
     "Zum Ausprobieren nach der Installation wechseln Sie zwischen zwei Tabs und schließen den aktuellen. Ein Pop-up oder eine Einstellungsseite gibt es nicht.",
     "Die Reihenfolge, in der Sie die Tabs verwenden, bleibt nur für die aktuelle Sitzung in Ihrem Browser gespeichert und geht beim Neustart von Chrome verloren. Gibt es keinen früheren Tab, zu dem zurückgekehrt werden kann, wählt Chrome den nächsten Tab wie gewohnt. Geschlossene Tabs werden von dieser Erweiterung nicht wieder geöffnet.",
-    "Sie benötigt nur die Berechtigung „storage“ und liest weder Seitenadressen noch Titel oder Inhalte. Keine Analyse, kein Tracking, keine externen Verbindungen. Es werden keine Browserdaten übertragen.",
+    "Standardmäßig benötigt sie nur die Berechtigung „storage“ und liest weder Seitenadressen noch Titel oder Inhalte. Keine Analyse, kein Tracking, keine externen Verbindungen. Es werden keine Browserdaten übertragen.",
+    "In den Erweiterungsoptionen kannst du beim Minimieren einer Tabgruppe zum vorherigen Tab zurückkehren. Die Funktion ist standardmäßig deaktiviert und erfordert die optionale Berechtigung „tabGroups“.",
     "Fragen oder Probleme? Hilfe finden Sie auf der Website, Probleme können Sie auf GitHub melden:\n{siteUrl}\n{issuesUrl}"
   ],
   "site": {
@@ -34,7 +40,7 @@
     "historyHeading": "A → C → schließen",
     "historyText": "Last Tab Focus kehrt zu A zurück, weil A der zuvor aktive Tab war.",
     "howTitle": "Eine Funktion, dreifach gezeigt",
-    "howText": "Die Erweiterung ändert den Fokus erst, nachdem der aktuelle Tab geschlossen wurde. Sie fügt kein Pop-up und keine Einstellungsseite hinzu.",
+    "howText": "Verwenden Sie Chrome wie gewohnt. Schließen Sie den aktuellen Tab über die Schaltfläche zum Schließen, mit Strg+W unter Windows/Linux oder mit Command+W auf dem Mac. Aktiviert wird dann der zuletzt verwendete Tab, der im selben Fenster noch geöffnet ist.",
     "shot1Alt": "Grundfunktion: schließen und zurückkehren",
     "shot1Title": "Schließen und zurück",
     "shot1Steps": [
@@ -53,8 +59,6 @@
     "scopeText": "Beim erneuten Öffnen eines geschlossenen Tabs kehrt die geschlossene Seite zurück. Last Tab Focus macht etwas Engeres: Es bestimmt, welcher bereits geöffnete Tab den Fokus erhält, nachdem der aktuelle Tab geschlossen wurde.",
     "sameWindowTitle": "Im selben Chrome-Fenster",
     "sameWindowText": "Der Fokusverlauf wird für jedes Fenster getrennt geführt. Die Erweiterung springt daher nicht in ein anderes Chrome-Fenster.",
-    "notManagerTitle": "Kein Tab-Manager",
-    "notManagerText": "Keine Tabgruppen, keine Seitenleiste, kein Sitzungsmanager, keine gespeicherten Arbeitsbereiche, kein Konto und kein Synchronisierungsdienst.",
     "privacyTitle": "Lokal und bewusst schlank",
     "privacyText": "Der Fokusverlauf der Tabs bleibt im Sitzungsspeicher von Chrome und dient nur dazu, den vorherigen noch geöffneten Tab auszuwählen.",
     "noAnalyticsTitle": "Keine Analyse",
@@ -101,11 +105,13 @@
     "footerText": "Open-Source-Erweiterung für Chrome von sakataka.",
     "footerNavLabel": "Fußzeile",
     "privacyPolicy": "Datenschutzerklärung",
-    "languagesNavLabel": "Sprachen der Website"
+    "languagesNavLabel": "Sprachen der Website",
+    "groupTitle": "Tabgruppen",
+    "groupText": "In den Erweiterungsoptionen kannst du beim Minimieren einer Tabgruppe zum vorherigen Tab zurückkehren. Die Funktion ist standardmäßig deaktiviert und erfordert die optionale Berechtigung „tabGroups“."
   },
   "source": {
-    "messages": "826a9f964563",
-    "store": "8896d62a9eb7",
-    "site": "f932ca8ea7a5"
+    "messages": "3487dbda6348",
+    "store": "532ca9b93415",
+    "site": "48ec8535450f"
   }
 }

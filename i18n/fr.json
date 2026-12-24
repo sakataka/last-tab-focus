@@ -3,13 +3,19 @@
   "nativeName": "Français",
   "extensionName": "Last Tab Focus - Revenir à l’onglet précédent",
   "extensionDescription": "Fermez un onglet et revenez à celui que vous utilisiez juste avant, dans la même fenêtre Chrome. Aucune configuration.",
+  "options": {
+    "groupLabel": "Revenir à l’onglet précédent en réduisant un groupe d’onglets",
+    "groupDetails": "Si l’onglet actif est dans le groupe, vous reviendrez au dernier onglet utilisé en dehors du groupe. Autorisez l’accès aux groupes d’onglets pour détecter leur réduction.",
+    "groupError": "Impossible de modifier ce paramètre. Réessayez."
+  },
   "storeDescription": [
     "Vous avez fini de consulter un lien ou un résultat de recherche ? Fermez l’onglet et revenez à celui que vous utilisiez juste avant. Last Tab Focus mémorise l’ordre dans lequel vous utilisez les onglets dans chaque fenêtre Chrome. Il n’y a rien à configurer.",
     "Utilisez Chrome comme d’habitude. Fermez l’onglet actuel avec son bouton de fermeture, avec Ctrl+W sous Windows/Linux ou avec Command+W sur Mac. Parmi les onglets encore ouverts dans la même fenêtre, celui que vous avez utilisé en dernier redevient actif.",
     "Par exemple, avec les onglets A, B et C ouverts, passez de A à C puis fermez C : vous revenez à A. Si vous passez par A → B → C, fermer C vous ramène à B, puis fermer B vous ramène à A.",
     "Pour l’essayer après l’installation, passez d’un onglet à l’autre, puis fermez l’onglet actuel. Aucune fenêtre pop-up ni page de paramètres n’est nécessaire.",
     "L’ordre d’utilisation des onglets reste dans votre navigateur, uniquement pour la session en cours. Il n’est pas conservé au redémarrage de Chrome. S’il n’y a pas d’onglet précédent où revenir, Chrome choisit l’onglet suivant comme d’habitude. Cette extension ne rouvre pas les onglets fermés.",
-    "Elle ne demande que l’autorisation storage et ne lit ni l’adresse, ni le titre, ni le contenu des pages. Aucune statistique d’utilisation, aucun suivi, aucune connexion externe. Aucune donnée de navigation n’est envoyée.",
+    "Par défaut, elle ne demande que l’autorisation storage et ne lit ni l’adresse, ni le titre, ni le contenu des pages. Aucune statistique d’utilisation, aucun suivi, aucune connexion externe. Aucune donnée de navigation n’est envoyée.",
+    "Les options de l’extension permettent de revenir à l’onglet précédent quand vous réduisez un groupe d’onglets. Cette fonction est désactivée par défaut et nécessite l’autorisation facultative tabGroups.",
     "Des questions ou un problème ? Consultez le site pour obtenir de l’aide, ou signalez un problème sur GitHub :\n{siteUrl}\n{issuesUrl}"
   ],
   "site": {
@@ -34,7 +40,7 @@
     "historyHeading": "A → C → fermer",
     "historyText": "Last Tab Focus revient à A, car A était l’onglet actif précédent.",
     "howTitle": "Un seul comportement, trois exemples",
-    "howText": "L’extension change l’onglet actif uniquement après la fermeture de l’onglet actuel. Elle n’ajoute ni fenêtre pop-up ni page de paramètres.",
+    "howText": "Utilisez Chrome comme d’habitude. Fermez l’onglet actuel avec son bouton de fermeture, avec Ctrl+W sous Windows/Linux ou avec Command+W sur Mac. Parmi les onglets encore ouverts dans la même fenêtre, celui que vous avez utilisé en dernier redevient actif.",
     "shot1Alt": "Comportement de base : fermer et revenir",
     "shot1Title": "Fermer et revenir",
     "shot1Steps": [
@@ -53,8 +59,6 @@
     "scopeText": "Rouvrir un onglet fermé fait revenir la page fermée. Last Tab Focus fait quelque chose de plus limité : il choisit quel onglet déjà ouvert devient actif après la fermeture de l’onglet actuel.",
     "sameWindowTitle": "Même fenêtre Chrome",
     "sameWindowText": "L’historique des onglets est conservé séparément pour chaque fenêtre : l’extension ne bascule donc jamais vers une autre fenêtre Chrome.",
-    "notManagerTitle": "Pas un gestionnaire d’onglets",
-    "notManagerText": "Pas de groupes d’onglets, de panneau latéral, de gestionnaire de sessions, d’espaces de travail enregistrés, de compte ni de synchronisation.",
     "privacyTitle": "Locale et volontairement minimale",
     "privacyText": "L’historique des onglets reste dans le stockage de session de Chrome et sert uniquement à choisir l’onglet précédent encore ouvert.",
     "noAnalyticsTitle": "Aucune statistique",
@@ -101,11 +105,13 @@
     "footerText": "Extension Chrome open source développée par sakataka.",
     "footerNavLabel": "Pied de page",
     "privacyPolicy": "Règles de confidentialité",
-    "languagesNavLabel": "Langues du site"
+    "languagesNavLabel": "Langues du site",
+    "groupTitle": "Groupes d’onglets",
+    "groupText": "Les options de l’extension permettent de revenir à l’onglet précédent quand vous réduisez un groupe d’onglets. Cette fonction est désactivée par défaut et nécessite l’autorisation facultative tabGroups."
   },
   "source": {
-    "messages": "826a9f964563",
-    "store": "8896d62a9eb7",
-    "site": "f932ca8ea7a5"
+    "messages": "3487dbda6348",
+    "store": "532ca9b93415",
+    "site": "48ec8535450f"
   }
 }

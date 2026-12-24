@@ -31,6 +31,9 @@ const STATE_STORAGE_KEY = 'sessionState';
 // for example when Chrome never sends the expected automatic activation.
 const RESTORE_CONFIRMATION_WINDOW_MS = 1500;
 const MAX_HYDRATE_ATTEMPTS = 3;
+// A click on a group header sends activation and collapse back to back.
+// Use a shorter interval than for close, where a manual switch is less likely.
+const COLLAPSE_WINDOW_MS = 30;
 
 let windowHistory = {};
 let tabMetadata = {};
@@ -40,6 +43,35 @@ let historyLoadPromise = null;
 let historyTaskQueue = Promise.resolve();
 let pendingRestoreByWindow = {};
 let hydrateAttempts = 0;
+let unloaded = new Set();
+let watchingLoads = false;
+const transientUnloaded = new Map();
+let groupsEnabled = false;
+
+// Register synchronously on a cold start and also when the options page
+// grants the permission while this worker is already running.
+function listenForGroups() {
+  if (!groupsEnabled && chrome.tabGroups) {
+    chrome.tabGroups.onUpdated.addListener(onGroupUpdated);
+    groupsEnabled = true;
+  }
+}
+
+listenForGroups();
+chrome.permissions.onAdded.addListener(({ permissions }) => {
+  if (permissions?.includes('tabGroups')) listenForGroups();
+});
+chrome.permissions.onRemoved.addListener(({ permissions }) => {
+  if (!permissions?.includes('tabGroups')) return;
+  groupsEnabled = false;
+  chrome.tabGroups?.onUpdated.removeListener(onGroupUpdated);
+});
+
+function onGroupUpdated({ id, windowId, collapsed }) {
+  if (!groupsEnabled || !collapsed) return;
+  const time = Date.now();
+  void enqueueHistoryTask('group collapse', () => handleCollapse(id, windowId, time));
+}
 
 chrome.runtime.onStartup.addListener(() => {
   void enqueueHistoryTask('startup reset', async () => {
@@ -58,6 +90,28 @@ chrome.tabs.onCreated.addListener((tab) => {
     await handleTabCreated(tab);
   });
 });
+
+// On Chrome 159 a discard replaces the tab. Only watch for background
+// reloads while we have sleeping tabs. Otherwise every page update (even a
+// title change) could wake the worker. Hydration reconciles missed updates.
+function watchLoads(enabled) {
+  if (enabled === watchingLoads) return;
+  if (enabled) chrome.tabs.onUpdated.addListener(onLoadChanged);
+  else chrome.tabs.onUpdated.removeListener(onLoadChanged);
+  watchingLoads = enabled;
+}
+
+function onLoadChanged(id, change, tab) {
+  // Chrome can start loading an active neighbor before announcing activation.
+  if (tab.active || (change.discarded === undefined && !change.status)) return;
+  const asleep = isUnloaded(tab);
+  void enqueueHistoryTask('tab load state', async () => {
+    if (asleep === unloaded.has(id)) return;
+    if (asleep) unloaded.add(id);
+    else unloaded.delete(id);
+    await persistState();
+  });
+}
 
 chrome.tabs.onActivated.addListener((activeInfo) => {
   const eventTime = Date.now();
@@ -159,6 +213,14 @@ async function hydrateState() {
     pendingRestoreByWindow = normalizePendingRestoreByWindow(
       normalizedState.pendingRestoreByWindow,
     );
+    unloaded = new Set(openTabs.filter(isUnloaded).map(tab => tab.id));
+    // The activation that woke us may already have started a reload.
+    const saved = normalizedState.unloaded;
+    if (Array.isArray(saved)) {
+      for (const tab of openTabs) {
+        if (tab.active && saved.includes(tab.id)) unloaded.add(tab.id);
+      }
+    }
     historyLoaded = true;
     hydrateAttempts = 0;
 
@@ -186,6 +248,8 @@ async function resetStateFromCurrentTabs(reason) {
   const openTabs = await chrome.tabs.query({});
 
   windowHistory = buildHistoryFromTabs(openTabs);
+  unloaded = new Set(openTabs.filter(isUnloaded).map(tab => tab.id));
+  transientUnloaded.clear();
   tabMetadata = buildTabMetadataFromTabs(openTabs);
   lastActivationByWindow = buildActivationStateFromTabs(openTabs, windowHistory);
   pendingRestoreByWindow = {};
@@ -197,12 +261,14 @@ async function resetStateFromCurrentTabs(reason) {
 }
 
 async function persistState() {
+  watchLoads(unloaded.size > 0);
   await chrome.storage.session.set({
     [STATE_STORAGE_KEY]: {
       windowHistory,
       tabMetadata,
       lastActivationByWindow,
       pendingRestoreByWindow,
+      ...(unloaded.size && { unloaded: [...unloaded] }),
     },
   });
 }
@@ -252,6 +318,10 @@ function buildActivationStateFromTabs(tabs, currentWindowHistory) {
 async function handleTabCreated(tab) {
   await ensureHistoryLoaded();
 
+  if (isUnloaded(tab)) {
+    const current = await safeGetTab(tab.id);
+    if (current && isUnloaded(current)) unloaded.add(tab.id);
+  }
   tabMetadata = upsertTabMetadata(tabMetadata, tab);
   await persistState();
 }
@@ -259,6 +329,10 @@ async function handleTabCreated(tab) {
 async function handleTabActivated(activeInfo, eventTime) {
   await ensureHistoryLoaded();
 
+  if (transientUnloaded.size) transientUnloaded.delete(activeInfo.windowId);
+  if (unloaded.size && unloaded.delete(activeInfo.tabId)) {
+    transientUnloaded.set(activeInfo.windowId, activeInfo.tabId);
+  }
   const tab = await safeGetTab(activeInfo.tabId);
   if (!tab) {
     // The tab closed right after Chrome activated it, as in
@@ -384,6 +458,7 @@ async function handleTabAttached(tabId, attachInfo) {
 async function handleTabRemoved(tabId, removeInfo, eventTime) {
   await ensureHistoryLoaded();
 
+  unloaded.delete(tabId);
   const windowKey = String(removeInfo.windowId);
   const lastActivatedTabId = lastActivationByWindow[windowKey]?.tabId;
   const restorePlan = resolveCloseRestorePlan({
@@ -504,10 +579,69 @@ async function activatePendingRestore(windowId, eventTime, chromeSelectedTabId) 
   const updatedTab = await safeUpdateTab(nextTab.id, { active: true });
   if (!updatedTab) {
     delete pendingRestoreByWindow[String(windowId)];
+    if (activeTab?.id === chromeSelectedTabId) recordActivation(windowId, activeTab.id, eventTime);
     await persistState();
+  } else if (transientUnloaded.has(windowId) && updatedTab.active && updatedTab.windowId === windowId &&
+             transientUnloaded.get(windowId) === chromeSelectedTabId) {
+    await unloadNeighbor(windowId, chromeSelectedTabId);
   }
   // The onActivated event confirms the update and finalizes history. Keeping
   // the pending record persisted also survives a worker stop between calls.
+}
+
+function isUnloaded(tab) {
+  return tab.discarded || tab.status === 'unloaded';
+}
+
+async function unloadNeighbor(windowId, tabId) {
+  transientUnloaded.delete(windowId);
+  const tab = await safeGetTab(tabId);
+  if (!tab || tab.windowId !== windowId || tab.active || tab.highlighted ||
+      tab.autoDiscardable === false || isUnloaded(tab)) return;
+  try {
+    const result = await chrome.tabs.discard(tabId);
+    // A user may have returned to this tab between get and discard.
+    if (result?.active && result.discarded) await chrome.tabs.reload(result.id);
+    else if (result?.discarded) unloaded.add(result.id);
+  } catch {
+    // A closed or no longer discardable neighbor must not affect focus.
+  }
+}
+
+async function handleCollapse(groupId, windowId, time) {
+  await ensureHistoryLoaded();
+  if (!groupsEnabled || pendingRestoreByWindow[windowId]) return;
+  const last = lastActivationByWindow[windowId];
+  if (!last || time < last.eventTime || time - last.eventTime > COLLAPSE_WINDOW_MS) return;
+  const members = await chrome.tabs.query({ windowId, groupId });
+  const inside = new Set(members.map(tab => tab.id));
+  if (!inside.has(last.previousHistory[0]) || inside.has(last.tabId)) return;
+  if (!groupsEnabled || !(await isCollapsed(groupId))) return;
+  const outside = last.previousHistory.filter(id => !inside.has(id));
+  if (!outside.length) return;
+  const active = await safeGetActiveTabInWindow(windowId);
+  if (active?.id !== last.tabId || !groupsEnabled) return;
+
+  // Rewind before resolving the target. If another group is also collapsed,
+  // the fallback search must not see Chrome's temporary selection first.
+  windowHistory = setWindowHistory(windowHistory, windowId, outside, MAX_HISTORY_SIZE);
+  pendingRestoreByWindow[windowId] = {
+    targetTabId: outside[0],
+    openerFallbackTabId: null,
+    removalTime: time,
+    historyAfterClose: outside,
+    awaitingChromeActivation: false,
+  };
+  await activatePendingRestore(windowId, time, last.tabId);
+}
+
+async function isCollapsed(groupId) {
+  if (!groupsEnabled) return false;
+  try {
+    return (await chrome.tabGroups.get(groupId)).collapsed;
+  } catch {
+    return false;
+  }
 }
 
 function recordActivation(windowId, tabId, eventTime) {
@@ -523,6 +657,7 @@ function recordActivation(windowId, tabId, eventTime) {
 async function handleTabReplaced(addedTabId, removedTabId) {
   await ensureHistoryLoaded();
 
+  unloaded.delete(removedTabId);
   if (!isValidTabId(removedTabId) || !isValidTabId(addedTabId)) {
     return;
   }
@@ -534,6 +669,7 @@ async function handleTabReplaced(addedTabId, removedTabId) {
     return;
   }
 
+  if (isUnloaded(addedTab)) unloaded.add(addedTabId);
   windowHistory = replaceTabInAllWindowHistories(windowHistory, removedTabId, addedTabId);
   tabMetadata = replaceTabMetadata(tabMetadata, removedTabId, addedTabId, addedTab);
   lastActivationByWindow = replaceTabInActivationByWindow(
@@ -549,6 +685,7 @@ async function handleTabReplaced(addedTabId, removedTabId) {
 async function handleWindowRemoved(windowId) {
   await ensureHistoryLoaded();
 
+  transientUnloaded.delete(windowId);
   windowHistory = removeWindowHistory(windowHistory, windowId);
   tabMetadata = removeWindowTabMetadata(tabMetadata, windowId);
   lastActivationByWindow = removeWindowActivation(lastActivationByWindow, windowId);
@@ -560,38 +697,32 @@ async function handleWindowRemoved(windowId) {
 async function resolveRestoreTargetTab(windowId, restoreTargetTabId, openerFallbackTabId) {
   const invalidTabIds = [];
 
+  // Keep the common case to one lookup, without copying the whole history.
   if (isValidTabId(restoreTargetTabId)) {
-    const preferredTab = await safeGetTab(restoreTargetTabId);
-    if (preferredTab && preferredTab.windowId === windowId) {
-      return preferredTab;
+    const preferred = await safeGetTab(restoreTargetTabId);
+    if (!preferred || preferred.windowId !== windowId) {
+      invalidTabIds.push(restoreTargetTabId);
+    } else if (!groupsEnabled || preferred.groupId < 0 || !(await isCollapsed(preferred.groupId))) {
+      return preferred;
     }
-
-    invalidTabIds.push(restoreTargetTabId);
   }
-
+  const candidates = new Set([
+    ...getWindowHistory(windowHistory, windowId),
+    openerFallbackTabId,
+  ]);
   let foundTab = null;
-  for (const tabId of getWindowHistory(windowHistory, windowId)) {
-    if (tabId === restoreTargetTabId) {
-      continue;
-    }
-
+  for (const tabId of candidates) {
+    if (tabId === restoreTargetTabId || !isValidTabId(tabId)) continue;
     const tab = await safeGetTab(tabId);
     if (!tab || tab.windowId !== windowId) {
       invalidTabIds.push(tabId);
       continue;
     }
-
+    // Also covers groups collapsed before the user enabled the option,
+    // and the opener fallback when there is no matching history.
+    if (groupsEnabled && tab.groupId >= 0 && await isCollapsed(tab.groupId)) continue;
     foundTab = tab;
     break;
-  }
-
-  if (!foundTab && isValidTabId(openerFallbackTabId)) {
-    const openerTab = await safeGetTab(openerFallbackTabId);
-    if (openerTab && openerTab.windowId === windowId) {
-      foundTab = openerTab;
-    } else if (openerFallbackTabId !== restoreTargetTabId) {
-      invalidTabIds.push(openerFallbackTabId);
-    }
   }
 
   if (invalidTabIds.length > 0) {

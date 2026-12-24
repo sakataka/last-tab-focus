@@ -8,23 +8,42 @@ const source = readFileSync(new URL('./background.js', import.meta.url), 'utf8')
   .replace(/import \{([\s\S]*?)\} from '\.\/history\.mjs';/, 'const {$1} = history;');
 
 function browser(stored = {}, { failedSessionReads = 0 } = {}) {
-  const tabs = new Map([1, 2, 3, 4].map(id => [id, { id, windowId: 1, active: id === 1 }]));
+  const tabs = new Map([1, 2, 3, 4].map(id => [id, { id, windowId: 1, active: id === 1, groupId: -1 }]));
   const updates = [];
+  const discards = [];
+  const reloads = [];
+  const collapsed = new Set();
+  const groupReads = [];
+  let discardHook;
   const errors = [];
   let now = 1000;
   let context;
   let updateHook;
   const event = () => {
     let listener;
-    return { addListener(fn) { listener = fn; }, emit(...args) { listener(...args); } };
+    return {
+      hasListener() { return !!listener; },
+      addListener(fn) { listener = fn; },
+      removeListener(fn) { if (listener === fn) listener = undefined; },
+      emit(...args) { listener?.(...args); },
+    };
   };
-  const events = Object.fromEntries(['onCreated', 'onActivated', 'onAttached', 'onDetached', 'onRemoved', 'onReplaced'].map(name => [name, event()]));
+  const events = Object.fromEntries(['onCreated', 'onUpdated', 'onActivated', 'onAttached', 'onDetached', 'onRemoved', 'onReplaced'].map(name => [name, event()]));
+  const tabGroups = {
+    onUpdated: event(),
+    async get(id) { groupReads.push(id); return { id, collapsed: collapsed.has(id) }; },
+  };
   function activate(id) {
     const tab = tabs.get(id);
+    if (tab.discarded || tab.status === 'unloaded') {
+      tab.discarded = false;
+      tab.status = 'loading';
+    }
     for (const value of tabs.values()) if (value.windowId === tab.windowId) value.active = value.id === id;
     events.onActivated.emit({ tabId: id, windowId: tab.windowId });
   }
   const chrome = {
+    permissions: { onAdded: event(), onRemoved: event() },
     runtime: { onStartup: event(), onInstalled: event() },
     windows: { onRemoved: event() },
     storage: { session: {
@@ -36,7 +55,21 @@ function browser(stored = {}, { failedSessionReads = 0 } = {}) {
     } },
     tabs: {
       ...events,
-      async query(query) { return [...tabs.values()].filter(tab => (!query.active || tab.active) && (query.windowId === undefined || tab.windowId === query.windowId)).map(tab => ({ ...tab })); },
+      async query(query) {
+        return [...tabs.values()].filter(tab =>
+          Object.entries(query).every(([key, value]) => tab[key] === value)
+        ).map(tab => ({ ...tab }));
+      },
+      async discard(id) {
+        discards.push(id);
+        if (discardHook) discardHook(id);
+        const tab = tabs.get(id);
+        tab.discarded = true;
+        tab.status = 'unloaded';
+        events.onUpdated.emit(id, { discarded: true }, { ...tab });
+        return { ...tab };
+      },
+      async reload(id) { reloads.push(id); tabs.get(id).discarded = false; },
       async get(id) { if (!tabs.has(id)) throw new Error('No tab with id'); return { ...tabs.get(id) }; },
       async update(id) {
         if (!tabs.has(id)) throw new Error('No tab with id');
@@ -62,7 +95,30 @@ function browser(stored = {}, { failedSessionReads = 0 } = {}) {
   }
   startWorker();
   return {
-    tabs, stored, updates, errors, flush,
+    tabs, stored, updates, errors, flush, discards, reloads, groupReads,
+    onDiscard(fn) { discardHook = fn; },
+    watchesLoads() { return events.onUpdated.hasListener(); },
+    sleep(id, state = { discarded: true }) {
+      const tab = Object.assign(tabs.get(id), state);
+      events.onCreated.emit({ ...tab });
+    },
+    change(id, changes) {
+      const tab = Object.assign(tabs.get(id), changes);
+      events.onUpdated.emit(id, changes, { ...tab });
+    },
+    replace(id, newId, changes) {
+      tabs.set(newId, { ...tabs.get(id), ...changes, id: newId });
+      tabs.delete(id);
+      events.onReplaced.emit(newId, id);
+    },
+    groups(enabled) {
+      chrome.tabGroups = enabled ? tabGroups : undefined;
+      chrome.permissions[enabled ? 'onAdded' : 'onRemoved'].emit({ permissions: ['tabGroups'] });
+    },
+    collapse(id) {
+      collapsed.add(id);
+      tabGroups.onUpdated.emit({ id, windowId: 1, collapsed: true });
+    },
     failSessionReads(count) { failedSessionReads = count; },
     async visit(id) { now += 100; activate(id); await flush(); },
     close(id, fallbackId) {
@@ -369,4 +425,231 @@ test('background ignores malformed pending restores in saved state', async () =>
   assert.deepEqual(b.updates, []);
   assert.deepEqual(b.stored.sessionState.pendingRestoreByWindow, {});
   assert.deepEqual(b.stored.sessionState.windowHistory['1'], [2, 3, 1]);
+});
+
+for (const mode of ['warm', 'cold', 'activation-first']) {
+  test(`only re-discard a sleeping neighbor after successful restore (${mode})`, async () => {
+    const b = browser();
+    await b.visit(1);
+    await b.visit(3);
+    b.replace(2, 20, { discarded: true, status: 'unloaded' });
+    await b.flush();
+    if (mode === 'cold') await b.restartWorkerOnClose(3, 20);
+    else if (mode === 'activation-first') b.closeActivationFirst(3, 20);
+    else b.close(3, 20);
+    await b.flush();
+    assert.equal(b.active(), 1);
+    assert.deepEqual(b.discards, [20]);
+    assert.deepEqual(b.stored.sessionState.windowHistory['1'], [1]);
+    assert.deepEqual(b.stored.sessionState.unloaded, [20]);
+  });
+}
+
+for (const changes of [{ status: 'loading' }, { status: 'complete' }, { autoDiscardable: false }, { highlighted: true }]) {
+  test(`leave neighbor alone after ${JSON.stringify(changes)}`, async () => {
+    const b = browser();
+    await b.visit(1);
+    b.sleep(2, { status: 'unloaded' });
+    await b.visit(3);
+    b.change(2, changes);
+    await b.flush();
+    b.close(3, 2);
+    await b.flush();
+    assert.equal(b.active(), 1);
+    assert.deepEqual(b.discards, []);
+  });
+}
+
+test('a manual visit consumes the previous unloaded state', async () => {
+  const b = browser();
+  await b.visit(1);
+  b.sleep(2);
+  await b.visit(2);
+  await b.visit(1);
+  await b.visit(3);
+  b.close(3, 2);
+  await b.flush();
+  assert.deepEqual(b.discards, []);
+});
+
+test('never discard the tab the user just selected again', async () => {
+  const b = browser();
+  await b.visit(1);
+  b.sleep(2);
+  await b.visit(3);
+  b.onUpdate(() => b.select(2));
+  b.close(3, 2);
+  await b.flush();
+  assert.equal(b.active(), 2);
+  assert.deepEqual(b.discards, []);
+});
+
+test('recover when selection races Chrome discarding the neighbor', async () => {
+  const b = browser();
+  await b.visit(1);
+  b.sleep(2);
+  await b.visit(3);
+  b.onDiscard(id => b.select(id));
+  b.close(3, 2);
+  await b.flush();
+  assert.equal(b.active(), 2);
+  assert.deepEqual(b.reloads, [2]);
+});
+
+test('collapsing the active group restores outside history and re-discards its temporary neighbor', async () => {
+  const b = browser();
+  b.groups(true);
+  b.tabs.get(3).groupId = 7;
+  await b.visit(4);
+  await b.visit(1);
+  await b.visit(3);
+  b.sleep(2, { status: 'unloaded' });
+  await b.flush();
+  b.chromeActivate(2);
+  b.collapse(7);
+  await b.flush();
+  assert.equal(b.active(), 1);
+  assert.deepEqual(b.discards, [2]);
+  assert.deepEqual(b.stored.sessionState.windowHistory['1'], [1, 4]);
+  b.close(1, 2);
+  await b.flush();
+  assert.equal(b.active(), 4);
+});
+
+test('ignore delayed collapse, background groups and later user selections', async () => {
+  const b = browser();
+  b.groups(true);
+  b.tabs.get(3).groupId = 7;
+  await b.visit(1);
+  await b.visit(3);
+  await b.visit(2);
+  b.tick(50);
+  b.collapse(7);
+  await b.flush();
+  assert.equal(b.active(), 2);
+  await b.visit(1);
+  b.collapse(7);
+  await b.flush();
+  assert.equal(b.active(), 1);
+  await b.visit(3);
+  b.chromeActivate(2);
+  b.collapse(7);
+  b.select(4);
+  await b.flush();
+  assert.equal(b.active(), 4);
+  assert.deepEqual(b.updates, []);
+});
+
+for (const mode of ['default', 'enabled', 'revoked']) {
+  test(`skip collapsed groups on close only while permission is granted (${mode})`, async () => {
+    const b = browser();
+    if (mode !== 'default') b.groups(true);
+    if (mode === 'revoked') b.groups(false);
+    b.tabs.get(3).groupId = 7;
+    await b.visit(1);
+    await b.visit(3);
+    await b.visit(4);
+    b.tick(300);
+    b.collapse(7);
+    await b.flush();
+    b.close(4, 2);
+    await b.flush();
+    assert.equal(b.active(), mode === 'enabled' ? 1 : 3);
+    if (mode !== 'enabled') assert.deepEqual(b.groupReads, []);
+  });
+}
+
+test('do not discard when history is empty or the sleeping tab is the actual target', async () => {
+  for (const hasHistory of [false, true]) {
+    const b = browser();
+    await b.flush();
+    if (hasHistory) {
+      await b.visit(2);
+      await b.visit(1);
+    }
+    b.sleep(2);
+    await b.flush();
+    b.close(1, 2);
+    await b.flush();
+    assert.equal(b.active(), 2);
+    assert.deepEqual(b.discards, []);
+  }
+});
+
+test('a rejected discard does not interrupt this or the next restore', async () => {
+  const b = browser();
+  await b.visit(4);
+  await b.visit(1);
+  await b.visit(3);
+  b.sleep(2);
+  await b.flush();
+  b.onDiscard(() => { throw new Error('not discardable'); });
+  b.close(3, 2);
+  await b.flush();
+  assert.equal(b.active(), 1);
+  b.close(1, 2);
+  await b.flush();
+  assert.equal(b.active(), 4);
+  assert.deepEqual(b.discards, [2]);
+});
+
+test('do not restore to a collapsed opener, even with no other history', async () => {
+  const b = browser({ sessionState: {
+    windowHistory: { '1': [1] },
+    tabMetadata: { '1': { windowId: 1, openerTabId: 3 } },
+  } });
+  b.groups(true);
+  b.tabs.get(3).groupId = 9;
+  await b.flush();
+  b.collapse(9);
+  b.close(1, 2);
+  await b.flush();
+  assert.equal(b.active(), 2);
+  assert.deepEqual(b.updates, []);
+  assert.deepEqual(b.groupReads, [9]);
+});
+
+test('a background reload queued immediately after a discard cancels the sleep record', async () => {
+  const b = browser();
+  await b.visit(1);
+  await b.visit(3);
+  b.sleep(2);
+  b.change(2, { discarded: false, status: 'loading' });
+  await b.flush();
+  b.close(3, 2);
+  await b.flush();
+  assert.deepEqual(b.discards, []);
+});
+
+test('no page update listener or extra saved field without sleeping tabs', async () => {
+  const b = browser();
+  await b.visit(1);
+  await b.visit(3);
+  assert.equal(b.watchesLoads(), false);
+  assert.equal('unloaded' in b.stored.sessionState, false);
+  b.replace(2, 20, { discarded: true });
+  await b.flush();
+  assert.equal(b.watchesLoads(), true);
+  b.change(20, { status: 'loading', discarded: false });
+  await b.flush();
+  assert.equal(b.watchesLoads(), false);
+  assert.equal('unloaded' in b.stored.sessionState, false);
+});
+
+test('collapsing skips another collapsed group before the last visible tab', async () => {
+  const b = browser();
+  b.groups(true);
+  b.tabs.get(3).groupId = 7;
+  b.tabs.get(4).groupId = 8;
+  await b.visit(1);
+  await b.visit(4);
+  await b.visit(3);
+  b.tick(400);
+  b.collapse(8);
+  await b.flush();
+  b.chromeActivate(2);
+  b.collapse(7);
+  await b.flush();
+  assert.equal(b.active(), 1);
+  assert.deepEqual(b.updates, [1]);
 });

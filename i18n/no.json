@@ -3,13 +3,19 @@
   "nativeName": "Norsk",
   "extensionName": "Last Tab Focus - Tilbake til forrige fane ved lukking",
   "extensionDescription": "Lukk fanen og gå tilbake til den du brukte rett før i samme Chrome-vindu. Ingen innstillinger er nødvendige.",
+  "options": {
+    "groupLabel": "Gå tilbake til forrige fane når du skjuler en fanegruppe",
+    "groupDetails": "Hvis den aktive fanen er i gruppen, går du tilbake til den sist brukte fanen utenfor gruppen. Gi tilgang til fanegrupper for å registrere når de skjules.",
+    "groupError": "Kunne ikke endre innstillingen. Prøv på nytt."
+  },
   "storeDescription": [
     "Ferdig med å sjekke en lenke eller lese et søkeresultat? Lukk fanen og gå tilbake til den du nettopp brukte. Last Tab Focus husker i hvilken rekkefølge du bruker fanene i hvert Chrome-vindu. Du trenger ikke å stille inn noe.",
     "Bruk Chrome som vanlig. Lukk den gjeldende fanen med lukkeknappen, Ctrl+W på Windows/Linux eller Command+W på Mac. Den sist brukte fanen som fortsatt er åpen i samme vindu, blir aktiv.",
     "Et eksempel: Du har fanene A, B og C åpne, bytter fra A til C og lukker C. Da kommer du tilbake til A. Hvis du går fra A til B og deretter til C, kommer du tilbake til B når du lukker C, og til A når du lukker B.",
     "Prøv etter installering: Bytt mellom to faner, og lukk den gjeldende. Utvidelsen har verken et forgrunnsvindu eller en innstillingsside.",
     "Rekkefølgen du bruker fanene i, lagres bare i nettleseren for den gjeldende økten og tilbakestilles når du starter Chrome på nytt. Hvis det ikke finnes noen tidligere fane å gå tilbake til, velger Chrome neste fane som vanlig. Utvidelsen åpner ikke lukkede faner på nytt.",
-    "Den trenger bare tillatelsen storage og leser ikke sideadresser, titler eller innhold. Ingen analyse, sporing eller eksterne tilkoblinger. Ingen nettleserdata sendes noe sted.",
+    "Som standard trenger den bare tillatelsen storage og leser ikke sideadresser, titler eller innhold. Ingen analyse, sporing eller eksterne tilkoblinger. Ingen nettleserdata sendes noe sted.",
+    "I innstillingene for utvidelsen kan du velge å gå tilbake til forrige fane når du skjuler en fanegruppe. Funksjonen er slått av som standard og krever den valgfrie tillatelsen tabGroups.",
     "Spørsmål eller problemer? Besøk nettstedet for hjelp, eller rapporter et problem på GitHub:\n{siteUrl}\n{issuesUrl}"
   ],
   "site": {
@@ -34,7 +40,7 @@
     "historyHeading": "A → C → lukk",
     "historyText": "Last Tab Focus går tilbake til A, fordi A var den sist brukte fanen.",
     "howTitle": "Én funksjon, vist på tre måter",
-    "howText": "Utvidelsen endrer bare fokus etter at den gjeldende fanen er lukket. Den legger ikke til noe forgrunnsvindu eller noen innstillingsside.",
+    "howText": "Bruk Chrome som vanlig. Lukk den gjeldende fanen med lukkeknappen, Ctrl+W på Windows/Linux eller Command+W på Mac. Den sist brukte fanen som fortsatt er åpen i samme vindu, blir aktiv.",
     "shot1Alt": "Grunnleggende funksjon: lukk og gå tilbake",
     "shot1Title": "Lukk og gå tilbake",
     "shot1Steps": [
@@ -53,8 +59,6 @@
     "scopeText": "Når du åpner en lukket fane på nytt, kommer den lukkede siden tilbake. Last Tab Focus gjør noe mer avgrenset: Den velger hvilken fane som allerede er åpen, som får fokus når den gjeldende fanen lukkes.",
     "sameWindowTitle": "Samme Chrome-vindu",
     "sameWindowText": "Historikken holdes atskilt for hvert vindu, så utvidelsen hopper ikke til et annet Chrome-vindu.",
-    "notManagerTitle": "Ikke en fanebehandler",
-    "notManagerText": "Ingen fanegrupper, sidepanel, øktbehandling, lagrede arbeidsområder, konto eller synkronisering.",
     "privacyTitle": "Lokal og bevisst enkel",
     "privacyText": "Fanehistorikken ligger i Chromes øktlagring og brukes bare til å velge den forrige åpne fanen.",
     "noAnalyticsTitle": "Ingen analyse",
@@ -101,11 +105,13 @@
     "footerText": "Chrome-utvidelse med åpen kildekode fra sakataka.",
     "footerNavLabel": "Bunntekst",
     "privacyPolicy": "Personvernerklæring",
-    "languagesNavLabel": "Nettstedets språk"
+    "languagesNavLabel": "Nettstedets språk",
+    "groupTitle": "Fanegrupper",
+    "groupText": "I innstillingene for utvidelsen kan du velge å gå tilbake til forrige fane når du skjuler en fanegruppe. Funksjonen er slått av som standard og krever den valgfrie tillatelsen tabGroups."
   },
   "source": {
-    "messages": "826a9f964563",
-    "store": "8896d62a9eb7",
-    "site": "f932ca8ea7a5"
+    "messages": "3487dbda6348",
+    "store": "532ca9b93415",
+    "site": "48ec8535450f"
   }
 }

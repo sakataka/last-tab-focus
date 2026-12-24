@@ -3,13 +3,19 @@
   "nativeName": "Italiano",
   "extensionName": "Last Tab Focus - Torna alla scheda precedente",
   "extensionDescription": "Chiudi una scheda e torna a quella che stavi usando prima nella stessa finestra di Chrome. Non serve configurare nulla.",
+  "options": {
+    "groupLabel": "Torna alla scheda precedente quando comprimi un gruppo di schede",
+    "groupDetails": "Se la scheda attiva è nel gruppo, tornerai all’ultima scheda usata fuori dal gruppo. Consenti l’accesso ai gruppi di schede per rilevare quando vengono compressi.",
+    "groupError": "Impossibile modificare l’impostazione. Riprova."
+  },
   "storeDescription": [
     "Hai finito di leggere una pagina o di controllare un link? Chiudi la scheda e torna a quella che stavi usando prima. Last Tab Focus ricorda l’ordine in cui usi le schede in ogni finestra di Chrome. Non serve configurare nulla.",
     "Usa Chrome come sempre. Chiudi la scheda attuale con il pulsante di chiusura, con Ctrl+W su Windows/Linux o con Command+W su Mac: tornerai all’ultima scheda usata che è ancora aperta nella stessa finestra.",
     "Per esempio, con le schede A, B e C aperte, passa da A a C e chiudi C: tornerai ad A. Se le usi nell’ordine A → B → C, chiudendo C torni a B e chiudendo B torni ad A.",
     "Per provarla dopo l’installazione, passa da una scheda all’altra e chiudi quella attuale. Non occorre aprire popup o schermate di impostazioni.",
     "L’ordine di utilizzo delle schede rimane nel browser solo per la sessione corrente e viene azzerato al riavvio di Chrome. Se non c’è una scheda precedente a cui tornare, Chrome sceglie la scheda successiva come al solito. L’estensione non riapre le schede già chiuse.",
-    "Richiede solo l’autorizzazione storage e non legge indirizzi, titoli o contenuti delle pagine. Nessuna analisi dell’utilizzo, nessun tracciamento e nessuna connessione a servizi esterni. I dati di navigazione non vengono inviati da nessuna parte.",
+    "Per impostazione predefinita richiede solo l’autorizzazione storage e non legge indirizzi, titoli o contenuti delle pagine. Nessuna analisi dell’utilizzo, nessun tracciamento e nessuna connessione a servizi esterni. I dati di navigazione non vengono inviati da nessuna parte.",
+    "Nelle opzioni dell’estensione puoi attivare il ritorno alla scheda precedente quando comprimi un gruppo di schede. La funzione è disattivata per impostazione predefinita e richiede l’autorizzazione facoltativa tabGroups.",
     "Trovi le istruzioni e le risposte alle domande frequenti sul sito. Per segnalare un problema, usa GitHub:\n{siteUrl}\n{issuesUrl}"
   ],
   "site": {
@@ -34,7 +40,7 @@
     "historyHeading": "A → C → chiudi",
     "historyText": "Last Tab Focus torna ad A, perché A era la scheda usata in precedenza.",
     "howTitle": "Un solo comportamento, in tre esempi",
-    "howText": "L’estensione cambia la scheda attiva solo dopo la chiusura di quella attuale. Non aggiunge popup né schermate di impostazioni.",
+    "howText": "Usa Chrome come sempre. Chiudi la scheda attuale con il pulsante di chiusura, con Ctrl+W su Windows/Linux o con Command+W su Mac: tornerai all’ultima scheda usata che è ancora aperta nella stessa finestra.",
     "shot1Alt": "Comportamento di base: chiudi e torna indietro",
     "shot1Title": "Chiudi e torna indietro",
     "shot1Steps": [
@@ -53,8 +59,6 @@
     "scopeText": "Riaprire una scheda chiusa riporta indietro la pagina chiusa. Last Tab Focus fa qualcosa di più limitato: sceglie quale scheda già aperta diventa attiva dopo la chiusura di quella attuale.",
     "sameWindowTitle": "Stessa finestra di Chrome",
     "sameWindowText": "La cronologia delle schede è separata per ogni finestra, quindi l’estensione non salta a un’altra finestra di Chrome.",
-    "notManagerTitle": "Non è un gestore di schede",
-    "notManagerText": "Niente gruppi di schede, pannello laterale, gestione delle sessioni, spazi di lavoro salvati, account o sincronizzazione.",
     "privacyTitle": "Locale e volutamente minima",
     "privacyText": "La cronologia delle schede resta nello spazio di archiviazione della sessione di Chrome e serve solo a scegliere la scheda precedente ancora aperta.",
     "noAnalyticsTitle": "Nessuna analisi",
@@ -101,11 +105,13 @@
     "footerText": "Estensione di Chrome open source creata da sakataka.",
     "footerNavLabel": "Piè di pagina",
     "privacyPolicy": "Informativa sulla privacy",
-    "languagesNavLabel": "Lingue del sito"
+    "languagesNavLabel": "Lingue del sito",
+    "groupTitle": "Gruppi di schede",
+    "groupText": "Nelle opzioni dell’estensione puoi attivare il ritorno alla scheda precedente quando comprimi un gruppo di schede. La funzione è disattivata per impostazione predefinita e richiede l’autorizzazione facoltativa tabGroups."
   },
   "source": {
-    "messages": "826a9f964563",
-    "store": "8896d62a9eb7",
-    "site": "f932ca8ea7a5"
+    "messages": "3487dbda6348",
+    "store": "532ca9b93415",
+    "site": "48ec8535450f"
   }
 }
