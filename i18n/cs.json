@@ -9,14 +9,12 @@
     "groupError": "Nastavení se nepodařilo změnit. Zkuste to znovu."
   },
   "storeDescription": [
-    "Prohlédli jste si odkaz nebo výsledek vyhledávání? Zavřete kartu a vrátíte se na tu, kterou jste používali těsně před ní. Last Tab Focus si pamatuje, v jakém pořadí karty v každém okně Chrome používáte. Nic není potřeba nastavovat.",
-    "Používejte Chrome jako obvykle. Zavřete aktuální kartu tlačítkem Zavřít, zkratkou Ctrl+W ve Windows/Linuxu nebo Command+W na Macu. Aktivní se stane naposledy použitá karta, která je ve stejném okně stále otevřená.",
+    "Po zavření karty se vrátíte na kartu, kterou jste používali předtím. Last Tab Focus si pro každé okno Chromu pamatuje pořadí, v jakém karty používáte.",
+    "Karty zavírejte jako obvykle tlačítkem pro zavření nebo zkratkou Ctrl+W ve Windows a Linuxu či Command+W na Macu.",
     "Příklad: máte otevřené karty A, B a C. Přepněte z A na C a zavřete C – vrátíte se na A. Pokud karty procházíte v pořadí A → B → C, zavřením C se vrátíte na B a zavřením B na A.",
-    "Po instalaci si to vyzkoušíte tak, že přepnete mezi dvěma kartami a zavřete aktuální. Žádné vyskakovací okno ani nastavení není potřeba.",
-    "Pořadí používání karet zůstává jen ve vašem prohlížeči po dobu aktuální relace a po restartu Chrome se neuchovává. Pokud není kam se vrátit, vybere Chrome další kartu jako obvykle. Rozšíření neotevírá znovu zavřené karty.",
-    "Ve výchozím nastavení potřebuje pouze oprávnění storage a nečte adresy, názvy ani obsah stránek. Žádná analytika, sledování ani externí připojení. Žádná data o prohlížení se nikam neodesílají.",
-    "V možnostech rozšíření můžete zapnout návrat na předchozí kartu při sbalení skupiny karet. Tato funkce je ve výchozím nastavení vypnutá a vyžaduje volitelné oprávnění tabGroups.",
-    "Máte dotaz nebo problém? Nápovědu najdete na webu a problém můžete nahlásit na GitHubu:\n{siteUrl}\n{issuesUrl}"
+    "Pokud tuto možnost zapnete, vrátíte se i při sbalení aktuální skupiny karet na poslední kartu použitou mimo skupinu.",
+    "Pořadí se ukládá pouze v prohlížeči a při restartování Chromu se vymaže. Pokud se nelze vrátit na předchozí kartu, vybere Chrome další kartu jako obvykle.",
+    "Je nutné pouze oprávnění storage. O další oprávnění rozšíření požádá jen při zapnutí podpory skupin karet. Nečte adresy, názvy ani obsah stránek, nesleduje vaši aktivitu a nepřipojuje se k externím serverům."
   ],
   "site": {
     "title": "Last Tab Focus – Návrat na předchozí kartu Chrome po zavření",
@@ -111,7 +109,7 @@
   },
   "source": {
     "messages": "3487dbda6348",
-    "store": "532ca9b93415",
+    "store": "afdae8628141",
     "site": "48ec8535450f"
   }
 }

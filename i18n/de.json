@@ -9,14 +9,12 @@
     "groupError": "Die Einstellung konnte nicht geändert werden. Versuche es erneut."
   },
   "storeDescription": [
-    "Link geprüft oder Suchergebnis gelesen? Schließen Sie den Tab und Sie sind wieder in dem Tab, den Sie unmittelbar zuvor verwendet haben. Last Tab Focus merkt sich für jedes Chrome-Fenster, in welcher Reihenfolge Sie Tabs nutzen. Einrichten müssen Sie nichts.",
-    "Verwenden Sie Chrome wie gewohnt. Schließen Sie den aktuellen Tab über die Schaltfläche zum Schließen, mit Strg+W unter Windows/Linux oder mit Command+W auf dem Mac. Aktiviert wird dann der zuletzt verwendete Tab, der im selben Fenster noch geöffnet ist.",
+    "Wenn Sie einen Tab schließen, kehren Sie zum zuvor verwendeten Tab zurück. Last Tab Focus merkt sich für jedes Chrome-Fenster, in welcher Reihenfolge Sie die Tabs verwenden.",
+    "Schließen Sie Tabs wie gewohnt über die Schaltfläche zum Schließen, mit Ctrl+W (Strg+W) unter Windows und Linux oder mit Command+W auf dem Mac.",
     "Ein Beispiel: Die Tabs A, B und C sind geöffnet. Sie wechseln von A zu C und schließen C – dann sind Sie wieder bei A. Wenn Sie von A zu B und dann zu C gewechselt sind, führt das Schließen von C zu B und das Schließen von B zu A.",
-    "Zum Ausprobieren nach der Installation wechseln Sie zwischen zwei Tabs und schließen den aktuellen. Ein Pop-up oder eine Einstellungsseite gibt es nicht.",
-    "Die Reihenfolge, in der Sie die Tabs verwenden, bleibt nur für die aktuelle Sitzung in Ihrem Browser gespeichert und geht beim Neustart von Chrome verloren. Gibt es keinen früheren Tab, zu dem zurückgekehrt werden kann, wählt Chrome den nächsten Tab wie gewohnt. Geschlossene Tabs werden von dieser Erweiterung nicht wieder geöffnet.",
-    "Standardmäßig benötigt sie nur die Berechtigung „storage“ und liest weder Seitenadressen noch Titel oder Inhalte. Keine Analyse, kein Tracking, keine externen Verbindungen. Es werden keine Browserdaten übertragen.",
-    "In den Erweiterungsoptionen kannst du beim Minimieren einer Tabgruppe zum vorherigen Tab zurückkehren. Die Funktion ist standardmäßig deaktiviert und erfordert die optionale Berechtigung „tabGroups“.",
-    "Fragen oder Probleme? Hilfe finden Sie auf der Website, Probleme können Sie auf GitHub melden:\n{siteUrl}\n{issuesUrl}"
+    "Wenn Sie die Option aktivieren, kehren Sie auch beim Minimieren der aktuellen Tabgruppe zum zuletzt verwendeten Tab außerhalb der Gruppe zurück.",
+    "Die Reihenfolge wird nur im Browser gespeichert und beim Neustart von Chrome zurückgesetzt. Gibt es keinen vorherigen Tab, wählt Chrome wie gewohnt den nächsten aus.",
+    "Erforderlich ist nur die Berechtigung „storage“. Eine weitere Berechtigung wird nur angefordert, wenn Sie die Unterstützung für Tabgruppen aktivieren. Die Erweiterung liest weder Adressen noch Titel oder Inhalte von Webseiten, verfolgt Ihre Aktivitäten nicht und stellt keine Verbindung zu externen Servern her."
   ],
   "site": {
     "title": "Last Tab Focus – Beim Schließen zum vorherigen Chrome-Tab zurückkehren",
@@ -111,7 +109,7 @@
   },
   "source": {
     "messages": "3487dbda6348",
-    "store": "532ca9b93415",
+    "store": "afdae8628141",
     "site": "48ec8535450f"
   }
 }

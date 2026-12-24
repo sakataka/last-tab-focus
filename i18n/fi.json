@@ -9,14 +9,12 @@
     "groupError": "Asetusta ei voitu muuttaa. Yritä uudelleen."
   },
   "storeDescription": [
-    "Linkki tarkistettu tai hakutulos luettu? Sulje välilehti, niin palaat siihen, jota käytit juuri sitä ennen. Last Tab Focus muistaa, missä järjestyksessä käytät välilehtiä kussakin Chrome-ikkunassa. Mitään ei tarvitse määrittää.",
-    "Käytä Chromea tavalliseen tapaan. Sulje nykyinen välilehti sulkemispainikkeella, Windowsissa tai Linuxissa näppäinyhdistelmällä Ctrl+W tai Macissa näppäinyhdistelmällä Command+W. Viimeksi käytetty välilehti, joka on yhä auki samassa ikkunassa, tulee aktiiviseksi.",
+    "Kun suljet välilehden, palaat juuri sitä ennen käyttämääsi välilehteen. Last Tab Focus muistaa välilehtien käyttöjärjestyksen erikseen jokaisessa Chrome-ikkunassa.",
+    "Sulje välilehdet tavalliseen tapaan sulkemispainikkeella tai näppäinyhdistelmällä Ctrl+W Windowsissa ja Linuxissa tai Command+W Macissa.",
     "Esimerkki: välilehdet A, B ja C ovat auki. Siirryt A:sta C:hen ja suljet C:n, jolloin palaat A:han. Jos käytät välilehtiä järjestyksessä A → B → C, C:n sulkeminen vie B:hen ja B:n sulkeminen A:han.",
-    "Kokeile asennuksen jälkeen: vaihda kahden välilehden välillä ja sulje nykyinen. Ponnahdusikkunaa tai asetussivua ei ole.",
-    "Välilehtien käyttöjärjestys säilyy vain selaimessa nykyisen istunnon ajan, ja nollautuu, kun käynnistät Chromen uudelleen. Jos aiempaa välilehteä ei ole, Chrome valitsee seuraavan välilehden tavalliseen tapaan. Laajennus ei avaa suljettuja välilehtiä uudelleen.",
-    "Oletuksena se tarvitsee vain storage-luvan eikä lue sivujen osoitteita, otsikoita tai sisältöä. Ei analytiikkaa, seurantaa tai ulkoisia yhteyksiä. Selaustietoja ei lähetetä minnekään.",
-    "Laajennuksen asetuksista voit ottaa käyttöön paluun edelliseen välilehteen, kun kutistat välilehtiryhmän. Toiminto on oletuksena pois päältä ja vaatii valinnaisen tabGroups-luvan.",
-    "Kysyttävää tai ongelmia? Katso ohjeita verkkosivustolta tai ilmoita ongelmasta GitHubissa:\n{siteUrl}\n{issuesUrl}"
+    "Jos otat asetuksen käyttöön, myös nykyisen välilehtiryhmän kutistaminen vie sinut takaisin viimeksi käyttämääsi välilehteen ryhmän ulkopuolella.",
+    "Käyttöjärjestys tallennetaan vain selaimeen, ja se nollautuu, kun käynnistät Chromen uudelleen. Jos aiempaa välilehteä ei ole, Chrome valitsee seuraavan tavalliseen tapaan.",
+    "Vain storage-lupa tarvitaan. Laajennus pyytää lisälupaa vain, jos otat välilehtiryhmien tuen käyttöön. Se ei lue sivujen osoitteita, otsikoita tai sisältöä, seuraa toimintaasi eikä ota yhteyttä ulkoisiin palvelimiin."
   ],
   "site": {
     "title": "Last Tab Focus – Palaa edelliseen Chrome-välilehteen, kun suljet välilehden",
@@ -111,7 +109,7 @@
   },
   "source": {
     "messages": "3487dbda6348",
-    "store": "532ca9b93415",
+    "store": "afdae8628141",
     "site": "48ec8535450f"
   }
 }

@@ -9,14 +9,12 @@
     "groupError": "Não foi possível alterar a configuração. Tente novamente."
   },
   "storeDescription": [
-    "Terminou de conferir um link ou de ler um resultado de pesquisa? Feche a guia e volte para a que você estava usando logo antes. O Last Tab Focus guarda a ordem em que você usa as guias em cada janela do Chrome. Não há nada para configurar.",
-    "Use o Chrome normalmente. Feche a guia atual pelo botão de fechar, com Ctrl+W no Windows/Linux ou com Command+W no Mac. Entre as guias que continuam abertas na mesma janela, a que você usou por último fica ativa.",
+    "Ao fechar uma guia, você volta para a que estava usando antes. O Last Tab Focus lembra a ordem em que você usa as guias em cada janela do Chrome.",
+    "Feche as guias como de costume com o botão de fechar, Ctrl+W no Windows e no Linux ou Command+W no Mac.",
     "Por exemplo, com as guias A, B e C abertas, passe de A para C e feche C: você volta para A. Se você usar A → B → C, fechar C leva você para B, e fechar B leva você para A.",
-    "Para testar depois de instalar, alterne entre duas guias e feche a atual. Não há pop-up nem tela de configurações.",
-    "A ordem de uso das guias fica salva no navegador apenas durante a sessão atual e é apagada quando você reinicia o Chrome. Se não houver uma guia anterior para a qual voltar, o Chrome escolhe a próxima guia como de costume. Esta extensão não reabre guias fechadas.",
-    "Por padrão, ela precisa apenas da permissão de armazenamento (storage) e não lê endereços, títulos nem conteúdo das páginas. Sem análise de uso, rastreamento ou conexões externas. Nenhum dado de navegação é enviado para lugar nenhum.",
-    "Nas opções da extensão, você pode ativar o retorno à guia anterior ao recolher um grupo de guias. O recurso vem desativado e requer a permissão opcional tabGroups.",
-    "Dúvidas ou problemas? Visite o site para obter ajuda ou relate um problema no GitHub:\n{siteUrl}\n{issuesUrl}"
+    "Se você ativar essa opção, ao recolher o grupo de guias atual também voltará para a última guia usada fora do grupo.",
+    "A ordem fica salva apenas no navegador e é apagada ao reiniciar o Chrome. Se não houver uma guia para a qual voltar, o Chrome escolhe a próxima como de costume.",
+    "Só é necessária a permissão storage. Uma permissão adicional é solicitada apenas se você ativar o recurso de grupos de guias. A extensão não lê endereços, títulos nem conteúdo das páginas, não rastreia sua atividade e não se conecta a servidores externos."
   ],
   "site": {
     "title": "Last Tab Focus – Volte à guia anterior do Chrome ao fechar uma guia",
@@ -111,7 +109,7 @@
   },
   "source": {
     "messages": "3487dbda6348",
-    "store": "532ca9b93415",
+    "store": "afdae8628141",
     "site": "48ec8535450f"
   }
 }

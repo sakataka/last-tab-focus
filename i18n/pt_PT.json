@@ -9,14 +9,12 @@
     "groupError": "Não foi possível alterar a definição. Tente novamente."
   },
   "storeDescription": [
-    "Acabou de ver uma ligação ou de ler um resultado de pesquisa? Feche o separador e volte ao que estava a utilizar antes. O Last Tab Focus memoriza a ordem pela qual utiliza os separadores em cada janela do Chrome. Não há nada para configurar.",
-    "Utilize o Chrome como de costume. Feche o separador atual com o botão de fechar, com Ctrl+W no Windows/Linux ou com Command+W no Mac. O separador utilizado mais recentemente que ainda esteja aberto na mesma janela passa a ser o separador ativo.",
+    "Ao fechar um separador, regressa ao que estava a utilizar antes. O Last Tab Focus memoriza a ordem em que utiliza os separadores em cada janela do Chrome.",
+    "Feche os separadores como habitualmente com o botão de fechar, Ctrl+W no Windows e no Linux ou Command+W no Mac.",
     "Por exemplo, com os separadores A, B e C abertos, passe de A para C e feche C: volta a A. Se utilizar A → B → C, ao fechar C regressa a B e, ao fechar B, regressa a A.",
-    "Para experimentar depois de instalar, alterne entre dois separadores e feche o atual. Não há pop-up nem ecrã de definições.",
-    "A ordem de utilização dos separadores fica guardada no seu navegador apenas durante a sessão atual e não se mantém quando reinicia o Chrome. Se não houver um separador anterior ao qual regressar, o Chrome escolhe o separador seguinte como habitualmente. Esta extensão não reabre separadores fechados.",
-    "Por predefinição, precisa apenas da autorização de armazenamento (storage) e não lê endereços, títulos nem conteúdo das páginas. Sem análise de utilização, rastreio ou ligações externas. Nenhum dado de navegação é enviado para lado nenhum.",
-    "Nas opções da extensão, pode ativar o regresso ao separador anterior ao reduzir um grupo de separadores. A funcionalidade está desativada por predefinição e requer a autorização opcional tabGroups.",
-    "Tem dúvidas ou problemas? Visite o site para obter ajuda ou comunique um problema no GitHub:\n{siteUrl}\n{issuesUrl}"
+    "Se ativar esta opção, ao reduzir o grupo de separadores atual também regressa ao último separador utilizado fora do grupo.",
+    "A ordem é guardada apenas no navegador e é reposta ao reiniciar o Chrome. Se não houver um separador ao qual regressar, o Chrome escolhe o seguinte como habitualmente.",
+    "Só é necessária a autorização storage. A extensão só pede uma autorização adicional se ativar a funcionalidade dos grupos de separadores. Não lê os endereços, títulos ou conteúdos das páginas, não monitoriza a sua atividade e não contacta servidores externos."
   ],
   "site": {
     "title": "Last Tab Focus – Voltar ao separador anterior do Chrome ao fechar um separador",
@@ -111,7 +109,7 @@
   },
   "source": {
     "messages": "3487dbda6348",
-    "store": "532ca9b93415",
+    "store": "afdae8628141",
     "site": "48ec8535450f"
   }
 }

@@ -9,14 +9,12 @@
     "groupError": "De instelling kon niet worden gewijzigd. Probeer het opnieuw."
   },
   "storeDescription": [
-    "Heb je een link bekeken of een zoekresultaat gelezen? Sluit het tabblad en je bent terug in het tabblad dat je net daarvoor gebruikte. Last Tab Focus onthoudt per Chrome-venster in welke volgorde je tabbladen gebruikt. Je hoeft niets in te stellen.",
-    "Gebruik Chrome zoals altijd. Sluit het huidige tabblad met de sluitknop, met Ctrl+W op Windows/Linux of met Command+W op een Mac. Het laatst gebruikte tabblad dat nog open is in hetzelfde venster wordt dan actief.",
+    "Als je een tabblad sluit, ga je terug naar het tabblad dat je daarvoor gebruikte. Last Tab Focus onthoudt per Chrome-venster in welke volgorde je de tabbladen gebruikt.",
+    "Sluit tabbladen zoals je gewend bent met de sluitknop, Ctrl+W op Windows en Linux of Command+W op de Mac.",
     "Een voorbeeld: tabbladen A, B en C zijn open. Je gaat van A naar C en sluit C: je komt terug bij A. Ben je van A naar B en daarna naar C gegaan, dan brengt het sluiten van C je naar B, en het sluiten van B naar A.",
-    "Uitproberen na de installatie? Wissel tussen twee tabbladen en sluit het huidige. Er is geen pop-up of instellingenscherm nodig.",
-    "De volgorde waarin je de tabbladen gebruikt blijft alleen tijdens de huidige sessie in je browser bewaard en verdwijnt als je Chrome opnieuw start. Is er geen eerder tabblad om naar terug te gaan, dan kiest Chrome zoals gewoonlijk het volgende tabblad. Deze extensie opent geen gesloten tabbladen opnieuw.",
-    "Standaard heeft de extensie alleen toestemming voor opslag (storage) nodig en leest geen webadressen, titels of pagina-inhoud. Geen analytics, tracking of externe verbindingen. Er worden geen browsegegevens verstuurd.",
-    "In de extensieopties kun je instellen dat je bij het samenvouwen van een tabbladgroep teruggaat naar het vorige tabblad. Deze functie staat standaard uit en vereist de optionele toestemming tabGroups.",
-    "Vragen of problemen? Bekijk de website voor hulp of meld een probleem op GitHub:\n{siteUrl}\n{issuesUrl}"
+    "Als je deze optie aanzet, ga je bij het samenvouwen van de huidige tabbladgroep ook terug naar het laatste tabblad dat je buiten de groep gebruikte.",
+    "De volgorde wordt alleen in je browser opgeslagen en wordt gewist als je Chrome opnieuw start. Is er geen vorig tabblad, dan kiest Chrome zoals gewoonlijk het volgende.",
+    "Alleen de toestemming voor opslag (storage) is vereist. Je krijgt alleen een verzoek om extra toestemming als je de functie voor tabbladgroepen aanzet. De extensie leest geen adressen, titels of inhoud van pagina’s, volgt je activiteiten niet en maakt geen verbinding met externe servers."
   ],
   "site": {
     "title": "Last Tab Focus – Terug naar het vorige Chrome-tabblad bij sluiten",
@@ -111,7 +109,7 @@
   },
   "source": {
     "messages": "3487dbda6348",
-    "store": "532ca9b93415",
+    "store": "afdae8628141",
     "site": "48ec8535450f"
   }
 }

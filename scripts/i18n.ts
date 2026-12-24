@@ -14,7 +14,6 @@ const SITE = "https://sakataka.github.io/last-tab-focus/";
 const STORE_URL = "https://chromewebstore.google.com/detail/last-tab-focus/ajcopfjanohkekmmpcjncmoicfgfebag";
 const REPO_URL = "https://github.com/sakataka/last-tab-focus";
 const URLS: Record<string, string> = {
-  issuesUrl: `${REPO_URL}/issues`,
   bugReportUrl: `${REPO_URL}/issues/new?template=bug_report.yml`,
   mailUrl: "mailto:sakataka@gmail.com",
 };
@@ -127,7 +126,7 @@ function messagesJson(l: Locale) {
 }
 
 function storeText(l: Locale) {
-  return fill(l.storeDescription.join("\n\n"), { siteUrl: siteUrl(l) });
+  return l.storeDescription.join("\n\n");
 }
 
 function storeMarkdown(locales: Locale[]) {
@@ -302,10 +301,9 @@ const len = (s: string) => [...s].length;
 function compare(path: string, en: unknown, value: unknown, locale: string) {
   if (Array.isArray(en)) {
     if (!Array.isArray(value)) return fail(`${locale}: ${path} must be an array`);
-    if (path !== "storeDescription" && value.length !== en.length) fail(`${locale}: ${path} has ${value.length} items, English has ${en.length}`);
+    if (value.length !== en.length) fail(`${locale}: ${path} has ${value.length} items, English has ${en.length}`);
     if (path === "storeDescription") {
-      const joined = value.join("\n\n");
-      for (const k of ["{siteUrl}", "{issuesUrl}"]) if (!joined.includes(k)) fail(`${locale}: storeDescription must contain ${k}`);
+      if (/https?:\/\/|\{\w+\}/i.test(value.join("\n"))) fail(`${locale}: storeDescription must not contain links or placeholders`);
       value.forEach((v, i) => compare(`${path}[${i}]`, "", v, locale));
       return;
     }

@@ -9,14 +9,12 @@
     "groupError": "Couldn’t change this setting. Please try again."
   },
   "storeDescription": [
-    "Finished checking a link or reading a search result? Close the tab and return to the one you were just using. Last Tab Focus remembers the order you visit tabs in each Chrome window. There is nothing to set up.",
-    "Use Chrome as usual. Close the current tab with its close button, Ctrl+W on Windows/Linux, or Command+W on Mac. The most recently used tab that is still open in the same window becomes active.",
+    "When you close a tab, you return to the one you were just using. Last Tab Focus remembers the order in which you use tabs in each Chrome window.",
+    "Close tabs as usual with the close button, Ctrl+W on Windows or Linux, or Command+W on Mac.",
     "For example, with tabs A, B and C open, switch from A to C and close C: you return to A. If you visit A → B → C, closing C takes you to B, and closing B takes you to A.",
-    "To try it after installing, switch between two tabs and close the current one. No popup or settings screen is needed.",
-    "Your tab order stays in your browser for the current session. It is not kept when you restart Chrome. If there is no earlier tab to return to, Chrome chooses the next tab as usual. This extension does not reopen closed tabs.",
-    "By default, it needs only the storage permission and does not read page addresses, titles, or content. No analytics, tracking, or external connections. No browsing data is sent anywhere.",
-    "In the extension options, you can also return to the previous tab when you collapse a tab group. This is off by default and requires the optional tabGroups permission.",
-    "Questions or problems? Visit the website for help, or report an issue on GitHub:\n{siteUrl}\n{issuesUrl}"
+    "If you enable the option, collapsing the current tab group also takes you back to the last tab you used outside the group.",
+    "The order is stored only in your browser and resets when you restart Chrome. If there’s no previous tab to return to, Chrome chooses the next tab as usual.",
+    "Only the storage permission is required. An additional permission is requested only if you enable tab group support. The extension does not read page URLs, titles or content, track your activity or contact external servers."
   ],
   "site": {
     "title": "Last Tab Focus – Return to the Previous Chrome Tab on Close",

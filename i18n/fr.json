@@ -9,14 +9,12 @@
     "groupError": "Impossible de modifier ce paramètre. Réessayez."
   },
   "storeDescription": [
-    "Vous avez fini de consulter un lien ou un résultat de recherche ? Fermez l’onglet et revenez à celui que vous utilisiez juste avant. Last Tab Focus mémorise l’ordre dans lequel vous utilisez les onglets dans chaque fenêtre Chrome. Il n’y a rien à configurer.",
-    "Utilisez Chrome comme d’habitude. Fermez l’onglet actuel avec son bouton de fermeture, avec Ctrl+W sous Windows/Linux ou avec Command+W sur Mac. Parmi les onglets encore ouverts dans la même fenêtre, celui que vous avez utilisé en dernier redevient actif.",
+    "Quand vous fermez un onglet, vous revenez à celui que vous utilisiez juste avant. Last Tab Focus mémorise l’ordre dans lequel vous utilisez les onglets de chaque fenêtre Chrome.",
+    "Fermez vos onglets comme d’habitude avec le bouton de fermeture, Ctrl+W sous Windows et Linux ou Command+W sur Mac.",
     "Par exemple, avec les onglets A, B et C ouverts, passez de A à C puis fermez C : vous revenez à A. Si vous passez par A → B → C, fermer C vous ramène à B, puis fermer B vous ramène à A.",
-    "Pour l’essayer après l’installation, passez d’un onglet à l’autre, puis fermez l’onglet actuel. Aucune fenêtre pop-up ni page de paramètres n’est nécessaire.",
-    "L’ordre d’utilisation des onglets reste dans votre navigateur, uniquement pour la session en cours. Il n’est pas conservé au redémarrage de Chrome. S’il n’y a pas d’onglet précédent où revenir, Chrome choisit l’onglet suivant comme d’habitude. Cette extension ne rouvre pas les onglets fermés.",
-    "Par défaut, elle ne demande que l’autorisation storage et ne lit ni l’adresse, ni le titre, ni le contenu des pages. Aucune statistique d’utilisation, aucun suivi, aucune connexion externe. Aucune donnée de navigation n’est envoyée.",
-    "Les options de l’extension permettent de revenir à l’onglet précédent quand vous réduisez un groupe d’onglets. Cette fonction est désactivée par défaut et nécessite l’autorisation facultative tabGroups.",
-    "Des questions ou un problème ? Consultez le site pour obtenir de l’aide, ou signalez un problème sur GitHub :\n{siteUrl}\n{issuesUrl}"
+    "Si vous activez cette option, réduire le groupe d’onglets actif vous ramène aussi au dernier onglet utilisé en dehors du groupe.",
+    "L’ordre est conservé uniquement dans le navigateur et réinitialisé au redémarrage de Chrome. S’il n’y a pas d’onglet précédent, Chrome choisit le suivant comme d’habitude.",
+    "Seule l’autorisation storage est nécessaire. Une autorisation supplémentaire est demandée uniquement si vous activez la prise en charge des groupes d’onglets. L’extension ne lit ni les adresses, ni les titres, ni le contenu des pages. Elle ne suit pas votre activité et ne contacte aucun serveur externe."
   ],
   "site": {
     "title": "Last Tab Focus – Revenir à l’onglet Chrome précédent à la fermeture",
@@ -111,7 +109,7 @@
   },
   "source": {
     "messages": "3487dbda6348",
-    "store": "532ca9b93415",
+    "store": "afdae8628141",
     "site": "48ec8535450f"
   }
 }

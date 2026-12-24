@@ -9,14 +9,12 @@
     "groupError": "Nem sikerült módosítani a beállítást. Próbálja újra."
   },
   "storeDescription": [
-    "Megnézett egy linket vagy elolvasott egy találatot? Zárja be a lapot, és visszajut arra a lapra, amelyet közvetlenül előtte használt. A Last Tab Focus minden Chrome-ablakban megjegyzi, milyen sorrendben használja a lapokat. Semmit sem kell beállítani.",
-    "Használja a Chrome-ot a megszokott módon. Zárja be az aktuális lapot a bezárás gombbal, Windows/Linux rendszeren a Ctrl+W, Macen a Command+W billentyűparanccsal. Ekkor az ugyanabban az ablakban még nyitva lévő, legutóbb használt lap lesz aktív.",
+    "Ha bezár egy lapot, visszatér az előzőleg használt lapra. A Last Tab Focus minden Chrome-ablakban külön megjegyzi a lapok használati sorrendjét.",
+    "A lapokat a megszokott módon zárhatja be a bezárás gombbal, Windows és Linux rendszeren a Ctrl+W, Macen a Command+W billentyűkombinációval.",
     "Például ha az A, B és C lap van megnyitva, és A-ról C-re vált, majd bezárja C-t, visszakerül A-ra. Ha A → B → C sorrendben használja a lapokat, C bezárása után B-re, B bezárása után pedig A-ra kerül.",
-    "Telepítés után úgy próbálhatja ki, hogy vált két lap között, majd bezárja az aktuálisat. Nincs szükség felugró ablakra vagy beállítási képernyőre.",
-    "A lapok használati sorrendje csak az aktuális munkamenet idejére marad meg a böngészőben, a Chrome újraindításakor elvész. Ha nincs korábbi lap, amelyre vissza lehetne térni, a Chrome a szokásos módon választja ki a következő lapot. A bővítmény nem nyitja meg újra a bezárt lapokat.",
-    "Alapértelmezés szerint csak a storage engedélyre van szüksége, és nem olvassa be az oldalak URL-jét, címét vagy tartalmát. Nincs adatelemzés, nyomon követés vagy külső kapcsolat. Semmilyen böngészési adatot nem küld el sehová.",
-    "A bővítmény beállításaiban bekapcsolhatja az előző lapra való visszatérést a lapcsoport összecsukásakor. A funkció alapértelmezés szerint ki van kapcsolva, és a választható tabGroups engedélyt igényli.",
-    "Kérdése vagy problémája van? Segítséget a weboldalon talál, a hibákat pedig a GitHubon jelentheti:\n{siteUrl}\n{issuesUrl}"
+    "Ha bekapcsolja ezt a beállítást, az aktuális lapcsoport összecsukásakor is visszatér a csoporton kívül legutóbb használt lapra.",
+    "A sorrendet csak a böngésző tárolja, a Chrome újraindításakor pedig törli. Ha nincs korábbi lap, a Chrome a szokásos módon választja ki a következőt.",
+    "Csak a storage engedély szükséges. A bővítmény csak a lapcsoportok támogatásának bekapcsolásakor kér további engedélyt. Nem olvassa az oldalak címét, URL-jét vagy tartalmát, nem követi a tevékenységét, és nem kapcsolódik külső szerverekhez."
   ],
   "site": {
     "title": "Last Tab Focus – Vissza az előző Chrome-lapra bezáráskor",
@@ -111,7 +109,7 @@
   },
   "source": {
     "messages": "3487dbda6348",
-    "store": "532ca9b93415",
+    "store": "afdae8628141",
     "site": "48ec8535450f"
   }
 }

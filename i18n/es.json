@@ -9,14 +9,12 @@
     "groupError": "No se ha podido cambiar el ajuste. Vuelve a intentarlo."
   },
   "storeDescription": [
-    "¿Has terminado de consultar un enlace o de leer un resultado de búsqueda? Cierra la pestaña y vuelve a la que estabas usando justo antes. Last Tab Focus recuerda el orden en que usas las pestañas en cada ventana de Chrome. No hay nada que configurar.",
-    "Usa Chrome como siempre. Cierra la pestaña actual con el botón de cierre, con Ctrl+W en Windows/Linux o con Command+W en Mac. Se activará la última pestaña que usaste y que sigue abierta en la misma ventana.",
+    "Al cerrar una pestaña, vuelves a la que estabas usando justo antes. Last Tab Focus recuerda el orden en que usas las pestañas en cada ventana de Chrome.",
+    "Cierra las pestañas como siempre con el botón de cierre, Ctrl+W en Windows y Linux o Command+W en Mac.",
     "Por ejemplo, con las pestañas A, B y C abiertas, pasa de A a C y cierra C: vuelves a A. Si pasas por A → B → C, al cerrar C vuelves a B, y al cerrar B vuelves a A.",
-    "Para probarla después de instalarla, cambia entre dos pestañas y cierra la actual. No necesitas ninguna ventana emergente ni pantalla de configuración.",
-    "El orden de uso de las pestañas se guarda en tu navegador solo durante la sesión actual y no se conserva al reiniciar Chrome. Si no hay una pestaña anterior a la que volver, Chrome elige la siguiente pestaña como de costumbre. Esta extensión no vuelve a abrir pestañas cerradas.",
-    "De forma predeterminada, solo necesita el permiso storage y no lee las direcciones, los títulos ni el contenido de las páginas. Sin estadísticas de uso, seguimiento ni conexiones externas. No se envía ningún dato de navegación.",
-    "En las opciones de la extensión puedes activar la vuelta a la pestaña anterior al contraer un grupo de pestañas. Esta función está desactivada de forma predeterminada y requiere el permiso opcional tabGroups.",
-    "¿Tienes dudas o problemas? Consulta el sitio web para obtener ayuda o informa de un problema en GitHub:\n{siteUrl}\n{issuesUrl}"
+    "Si activas esta opción, al contraer el grupo de pestañas actual también volverás a la última pestaña que usaste fuera del grupo.",
+    "El orden se guarda solo en el navegador y se restablece al reiniciar Chrome. Si no hay una pestaña a la que volver, Chrome elige la siguiente como de costumbre.",
+    "Solo se necesita el permiso storage. Se pide un permiso adicional únicamente si activas la función de grupos de pestañas. La extensión no lee las direcciones, los títulos ni el contenido de las páginas. Tampoco rastrea tu actividad ni se conecta a servidores externos."
   ],
   "site": {
     "title": "Last Tab Focus – Volver a la pestaña anterior de Chrome al cerrar una pestaña",
@@ -111,7 +109,7 @@
   },
   "source": {
     "messages": "3487dbda6348",
-    "store": "532ca9b93415",
+    "store": "afdae8628141",
     "site": "48ec8535450f"
   }
 }

@@ -9,14 +9,12 @@
     "groupError": "Impossibile modificare l’impostazione. Riprova."
   },
   "storeDescription": [
-    "Hai finito di leggere una pagina o di controllare un link? Chiudi la scheda e torna a quella che stavi usando prima. Last Tab Focus ricorda l’ordine in cui usi le schede in ogni finestra di Chrome. Non serve configurare nulla.",
-    "Usa Chrome come sempre. Chiudi la scheda attuale con il pulsante di chiusura, con Ctrl+W su Windows/Linux o con Command+W su Mac: tornerai all’ultima scheda usata che è ancora aperta nella stessa finestra.",
+    "Quando chiudi una scheda, torni a quella che stavi usando prima. Last Tab Focus ricorda l’ordine in cui usi le schede in ciascuna finestra di Chrome.",
+    "Chiudi le schede come al solito con il pulsante di chiusura, Ctrl+W su Windows e Linux o Command+W su Mac.",
     "Per esempio, con le schede A, B e C aperte, passa da A a C e chiudi C: tornerai ad A. Se le usi nell’ordine A → B → C, chiudendo C torni a B e chiudendo B torni ad A.",
-    "Per provarla dopo l’installazione, passa da una scheda all’altra e chiudi quella attuale. Non occorre aprire popup o schermate di impostazioni.",
-    "L’ordine di utilizzo delle schede rimane nel browser solo per la sessione corrente e viene azzerato al riavvio di Chrome. Se non c’è una scheda precedente a cui tornare, Chrome sceglie la scheda successiva come al solito. L’estensione non riapre le schede già chiuse.",
-    "Per impostazione predefinita richiede solo l’autorizzazione storage e non legge indirizzi, titoli o contenuti delle pagine. Nessuna analisi dell’utilizzo, nessun tracciamento e nessuna connessione a servizi esterni. I dati di navigazione non vengono inviati da nessuna parte.",
-    "Nelle opzioni dell’estensione puoi attivare il ritorno alla scheda precedente quando comprimi un gruppo di schede. La funzione è disattivata per impostazione predefinita e richiede l’autorizzazione facoltativa tabGroups.",
-    "Trovi le istruzioni e le risposte alle domande frequenti sul sito. Per segnalare un problema, usa GitHub:\n{siteUrl}\n{issuesUrl}"
+    "Se attivi l’opzione, anche quando comprimi il gruppo di schede attivo torni all’ultima scheda usata fuori dal gruppo.",
+    "L’ordine delle schede usate viene salvato solo nel browser e si azzera al riavvio di Chrome. Se non c’è una scheda a cui tornare, Chrome sceglie la successiva come al solito.",
+    "Serve solo l’autorizzazione storage. Viene richiesta un’autorizzazione aggiuntiva solo se attivi il supporto per i gruppi di schede. L’estensione non legge gli indirizzi, i titoli o i contenuti delle pagine, non traccia le tue attività e non contatta server esterni."
   ],
   "site": {
     "title": "Last Tab Focus – Torna alla scheda precedente di Chrome quando chiudi una scheda",
@@ -111,7 +109,7 @@
   },
   "source": {
     "messages": "3487dbda6348",
-    "store": "532ca9b93415",
+    "store": "afdae8628141",
     "site": "48ec8535450f"
   }
 }

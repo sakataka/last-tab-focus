@@ -9,14 +9,12 @@
     "groupError": "Ayar değiştirilemedi. Tekrar deneyin."
   },
   "storeDescription": [
-    "Bir bağlantıya göz attınız ya da bir arama sonucunu okudunuz mu? Sekmeyi kapatın, az önce kullandığınız sekmeye dönün. Last Tab Focus, her Chrome penceresinde sekmeleri hangi sırayla kullandığınızı hatırlar. Ayarlamanız gereken bir şey yoktur.",
-    "Chrome’u her zamanki gibi kullanın. Geçerli sekmeyi kapatma düğmesiyle, Windows/Linux’ta Ctrl+W veya Mac’te Command+W ile kapatın. Aynı pencerede hâlâ açık olan sekmelerden en son kullandığınız sekme etkinleşir.",
+    "Bir sekmeyi kapattığınızda hemen önce kullandığınız sekmeye dönersiniz. Last Tab Focus, sekmeleri kullanma sıranızı her Chrome penceresi için ayrı ayrı hatırlar.",
+    "Sekmeleri her zamanki gibi kapat düğmesiyle, Windows ve Linux’ta Ctrl+W veya Mac’te Command+W ile kapatabilirsiniz.",
     "Örneğin A, B ve C sekmeleri açıkken A’dan C’ye geçip C’yi kapatırsanız A’ya dönersiniz. Sekmeleri A → B → C sırasıyla kullandıysanız C’yi kapatınca B’ye, ardından B’yi kapatınca A’ya dönersiniz.",
-    "Yükledikten sonra denemek için iki sekme arasında geçiş yapın ve geçerli sekmeyi kapatın. Açılır pencere veya ayarlar ekranı yoktur.",
-    "Sekmeleri kullanma sıranız yalnızca geçerli oturum boyunca tarayıcınızda tutulur ve Chrome’u yeniden başlattığınızda sıfırlanır. Dönülecek önceki bir sekme yoksa Chrome her zamanki gibi sonraki sekmeyi seçer. Bu uzantı kapatılan sekmeleri yeniden açmaz.",
-    "Varsayılan olarak yalnızca storage iznine ihtiyaç duyar; sayfa adreslerini, başlıklarını veya içeriğini okumaz. Analiz, izleme veya harici bağlantı yoktur. Tarama verileriniz hiçbir yere gönderilmez.",
-    "Uzantı seçeneklerinde sekme grubunu daraltınca önceki sekmeye dönme özelliğini açabilirsiniz. Bu özellik varsayılan olarak kapalıdır ve isteğe bağlı tabGroups iznini gerektirir.",
-    "Sorunuz veya sorununuz mu var? Yardım için web sitesini ziyaret edin ya da GitHub’da sorun bildirin:\n{siteUrl}\n{issuesUrl}"
+    "Bu seçeneği açarsanız geçerli sekme grubunu daralttığınızda da grubun dışında en son kullandığınız sekmeye dönersiniz.",
+    "Sekme kullanım sırası yalnızca tarayıcıda saklanır ve Chrome yeniden başlatıldığında sıfırlanır. Dönülecek bir sekme yoksa Chrome sonraki sekmeyi her zamanki gibi seçer.",
+    "Yalnızca storage izni gereklidir. Ek izin sadece sekme grubu desteğini açtığınızda istenir. Uzantı, sayfa adreslerini, başlıklarını veya içeriğini okumaz, etkinliklerinizi izlemez ve harici sunuculara bağlanmaz."
   ],
   "site": {
     "title": "Last Tab Focus – Sekmeyi kapatınca önceki Chrome sekmesine dönün",
@@ -111,7 +109,7 @@
   },
   "source": {
     "messages": "3487dbda6348",
-    "store": "532ca9b93415",
+    "store": "afdae8628141",
     "site": "48ec8535450f"
   }
 }

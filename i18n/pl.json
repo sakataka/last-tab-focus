@@ -9,14 +9,12 @@
     "groupError": "Nie udało się zmienić ustawienia. Spróbuj ponownie."
   },
   "storeDescription": [
-    "Po sprawdzeniu linku lub przeczytaniu wyniku wyszukiwania zamknij kartę, aby wrócić do tej, która była aktywna tuż wcześniej. Last Tab Focus zapamiętuje kolejność odwiedzania kart w każdym oknie Chrome. Niczego nie trzeba konfigurować.",
-    "Korzystaj z Chrome jak zwykle. Zamknij bieżącą kartę przyciskiem zamykania, skrótem Ctrl+W w systemie Windows/Linux lub Command+W na Macu. Aktywna stanie się ostatnio używana karta, która jest nadal otwarta w tym samym oknie.",
+    "Po zamknięciu karty wracasz do tej używanej tuż przed nią. Last Tab Focus zapamiętuje kolejność korzystania z kart osobno dla każdego okna Chrome.",
+    "Zamykaj karty jak zwykle przyciskiem zamykania lub skrótem Ctrl+W w systemach Windows i Linux albo Command+W na Macu.",
     "Przykład: masz otwarte karty A, B i C. Przejdź z A do C i zamknij C – wrócisz do A. Jeśli odwiedzasz karty w kolejności A → B → C, zamknięcie C przeniesie Cię do B, a zamknięcie B – do A.",
-    "Aby wypróbować rozszerzenie po instalacji, przełącz się między dwiema kartami i zamknij bieżącą. Nie ma wyskakującego okienka ani ekranu ustawień.",
-    "Kolejność korzystania z kart jest przechowywana w przeglądarce tylko w bieżącej sesji i nie jest zachowywana po ponownym uruchomieniu Chrome. Jeśli nie ma wcześniejszej karty, do której można wrócić, Chrome wybiera następną kartę jak zwykle. Rozszerzenie nie przywraca zamkniętych kart.",
-    "Domyślnie wymaga tylko uprawnienia storage i nie odczytuje adresów, tytułów ani zawartości stron. Brak analityki, śledzenia i połączeń zewnętrznych. Żadne dane przeglądania nie są nigdzie wysyłane.",
-    "W opcjach rozszerzenia możesz włączyć powrót do poprzedniej karty po zwinięciu grupy kart. Ta funkcja jest domyślnie wyłączona i wymaga opcjonalnego uprawnienia tabGroups.",
-    "Pytania lub problemy? Pomoc znajdziesz na stronie internetowej, a problem możesz zgłosić w serwisie GitHub:\n{siteUrl}\n{issuesUrl}"
+    "Po włączeniu tej opcji również po zwinięciu bieżącej grupy kart wrócisz do ostatnio używanej karty poza grupą.",
+    "Kolejność jest zapisywana tylko w przeglądarce i usuwana po ponownym uruchomieniu Chrome. Jeśli nie ma karty, do której można wrócić, Chrome wybiera następną jak zwykle.",
+    "Wymagane jest tylko uprawnienie storage. Rozszerzenie prosi o dodatkowe uprawnienie jedynie po włączeniu obsługi grup kart. Nie odczytuje adresów, tytułów ani treści stron, nie śledzi Twojej aktywności i nie łączy się z zewnętrznymi serwerami."
   ],
   "site": {
     "title": "Last Tab Focus – Powrót do poprzedniej karty Chrome po zamknięciu",
@@ -111,7 +109,7 @@
   },
   "source": {
     "messages": "3487dbda6348",
-    "store": "532ca9b93415",
+    "store": "afdae8628141",
     "site": "48ec8535450f"
   }
 }

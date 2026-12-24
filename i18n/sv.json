@@ -9,14 +9,12 @@
     "groupError": "Det gick inte att ändra inställningen. Försök igen."
   },
   "storeDescription": [
-    "Klar med att kolla en länk eller läsa ett sökresultat? Stäng fliken så kommer du tillbaka till den du använde precis innan. Last Tab Focus kommer ihåg i vilken ordning du använder flikarna i varje Chrome-fönster. Det finns inget att ställa in.",
-    "Använd Chrome som vanligt. Stäng den aktuella fliken med stängningsknappen, med Ctrl+W i Windows/Linux eller med Command+W på Mac. Den senast använda fliken som fortfarande är öppen i samma fönster blir aktiv.",
+    "När du stänger en flik kommer du tillbaka till den du använde precis innan. Last Tab Focus kommer ihåg i vilken ordning du använder flikarna i varje Chrome-fönster.",
+    "Stäng flikarna som vanligt med stängningsknappen, Ctrl+W i Windows och Linux eller Command+W på Mac.",
     "Exempel: flikarna A, B och C är öppna. Du byter från A till C och stänger C – då kommer du tillbaka till A. Om du har använt A → B → C hamnar du på B när du stänger C, och på A när du sedan stänger B.",
-    "Vill du testa efter installationen? Växla mellan två flikar och stäng den aktuella. Det finns ingen popup eller inställningssida.",
-    "Den ordning som du använder flikarna i sparas bara i webbläsaren under den aktuella sessionen och försvinner när du startar om Chrome. Om det inte finns någon tidigare flik att gå tillbaka till väljer Chrome nästa flik som vanligt. Tillägget öppnar inte stängda flikar igen.",
-    "Som standard behöver tillägget bara behörigheten storage (lagring) och läser inte sidadresser, titlar eller sidinnehåll. Ingen analys, ingen spårning och inga externa anslutningar. Ingen webbinformation skickas någonstans.",
-    "I tilläggets alternativ kan du välja att återgå till föregående flik när du komprimerar en flikgrupp. Funktionen är avstängd som standard och kräver den valfria behörigheten tabGroups.",
-    "Frågor eller problem? Besök webbplatsen för hjälp eller rapportera ett problem på GitHub:\n{siteUrl}\n{issuesUrl}"
+    "Om du aktiverar alternativet kommer du även tillbaka till den senast använda fliken utanför gruppen när du komprimerar den aktuella flikgruppen.",
+    "Ordningen sparas bara i webbläsaren och nollställs när du startar om Chrome. Om det inte finns någon tidigare flik väljer Chrome nästa flik som vanligt.",
+    "Endast behörigheten storage krävs. En extra behörighet efterfrågas bara om du aktiverar stöd för flikgrupper. Tillägget läser inte sidornas adresser, titlar eller innehåll, spårar inte din aktivitet och ansluter inte till externa servrar."
   ],
   "site": {
     "title": "Last Tab Focus – Tillbaka till föregående Chrome-flik när du stänger en flik",
@@ -111,7 +109,7 @@
   },
   "source": {
     "messages": "3487dbda6348",
-    "store": "532ca9b93415",
+    "store": "afdae8628141",
     "site": "48ec8535450f"
   }
 }

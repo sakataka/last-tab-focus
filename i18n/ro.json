@@ -9,14 +9,12 @@
     "groupError": "Setarea nu a putut fi modificată. Încearcă din nou."
   },
   "storeDescription": [
-    "Ai terminat de verificat un link sau de citit un rezultat al căutării? Închide fila și revino la cea pe care o foloseai chiar înainte. Last Tab Focus reține ordinea în care folosești filele în fiecare fereastră Chrome. Nu trebuie configurat nimic.",
-    "Folosește Chrome ca de obicei. Închide fila curentă cu butonul de închidere, cu Ctrl+W pe Windows/Linux sau cu Command+W pe Mac. Dintre filele rămase deschise în aceeași fereastră, devine activă cea pe care ai folosit-o cel mai recent.",
+    "Când închizi o filă, revii la cea pe care o foloseai înainte. Last Tab Focus reține ordinea în care folosești filele în fiecare fereastră Chrome.",
+    "Închide filele ca de obicei cu butonul de închidere, cu Ctrl+W pe Windows și Linux sau cu Command+W pe Mac.",
     "De exemplu, ai deschise filele A, B și C. Treci de la A la C și închizi C: revii la A. Dacă folosești filele în ordinea A → B → C, când închizi C ajungi la B, iar când închizi B ajungi la A.",
-    "Ca să o încerci după instalare, comută între două file și închide-o pe cea curentă. Nu ai nevoie nici de o fereastră pop-up, nici de un ecran de setări.",
-    "Ordinea în care folosești filele rămâne în browser doar pe durata sesiunii curente și nu se păstrează după repornirea Chrome. Dacă nu există o filă anterioară la care să revii, Chrome alege următoarea filă ca de obicei. Extensia nu redeschide filele închise.",
-    "În mod prestabilit, are nevoie doar de permisiunea storage și nu citește adresele, titlurile sau conținutul paginilor. Fără statistici de utilizare, urmărire sau conexiuni externe. Datele de navigare nu sunt trimise nicăieri.",
-    "În opțiunile extensiei poți activa revenirea la fila anterioară când restrângi un grup de file. Funcția este dezactivată în mod prestabilit și necesită permisiunea opțională tabGroups.",
-    "Ai întrebări sau probleme? Găsești ajutor pe site sau poți raporta o problemă pe GitHub:\n{siteUrl}\n{issuesUrl}"
+    "Dacă activezi opțiunea, și atunci când restrângi grupul de file curent revii la ultima filă folosită în afara grupului.",
+    "Ordinea se păstrează doar în browser și se resetează la repornirea Chrome. Dacă nu există o filă la care să revii, Chrome o alege pe următoarea ca de obicei.",
+    "Este necesară doar permisiunea storage. Extensia cere o permisiune suplimentară numai când activezi funcția pentru grupurile de file. Nu citește adresele, titlurile sau conținutul paginilor, nu îți urmărește activitatea și nu contactează servere externe."
   ],
   "site": {
     "title": "Last Tab Focus – Revino la fila anterioară când închizi o filă în Chrome",
@@ -111,7 +109,7 @@
   },
   "source": {
     "messages": "3487dbda6348",
-    "store": "532ca9b93415",
+    "store": "afdae8628141",
     "site": "48ec8535450f"
   }
 }

@@ -9,14 +9,12 @@
     "groupError": "Setelan tidak dapat diubah. Coba lagi."
   },
   "storeDescription": [
-    "Selesai memeriksa link atau membaca hasil penelusuran? Tutup tabnya dan kembali ke tab yang baru saja Anda gunakan. Last Tab Focus mengingat urutan penggunaan tab di setiap jendela Chrome. Tidak ada yang perlu diatur.",
-    "Gunakan Chrome seperti biasa. Tutup tab saat ini dengan tombol tutup pada tab, Ctrl+W di Windows/Linux, atau Command+W di Mac. Tab yang terakhir digunakan dan masih terbuka di jendela yang sama akan menjadi aktif.",
+    "Saat menutup tab, Anda kembali ke tab yang digunakan tepat sebelumnya. Last Tab Focus mengingat urutan penggunaan tab di setiap jendela Chrome.",
+    "Tutup tab seperti biasa dengan tombol tutup, Ctrl+W di Windows dan Linux, atau Command+W di Mac.",
     "Misalnya, dengan tab A, B, dan C terbuka, beralih dari A ke C lalu tutup C: Anda kembali ke A. Jika Anda berpindah dari A ke B lalu ke C, menutup C membawa Anda ke B, dan menutup B membawa Anda ke A.",
-    "Untuk mencobanya setelah dipasang, beralihlah di antara dua tab lalu tutup tab saat ini. Tidak perlu membuka pop-up atau layar setelan.",
-    "Urutan penggunaan tab Anda hanya disimpan di browser selama sesi saat ini dan direset saat Chrome dimulai ulang. Jika tidak ada tab sebelumnya untuk dituju, Chrome memilih tab berikutnya seperti biasa. Ekstensi ini tidak membuka kembali tab yang sudah ditutup.",
-    "Secara default, ekstensi ini hanya memerlukan izin storage dan tidak membaca alamat, judul, atau konten halaman. Tanpa analitik, pelacakan, atau koneksi eksternal. Tidak ada data penjelajahan yang dikirim ke mana pun.",
-    "Di opsi ekstensi, Anda dapat mengaktifkan fitur kembali ke tab sebelumnya saat menciutkan grup tab. Fitur ini nonaktif secara default dan memerlukan izin opsional tabGroups.",
-    "Ada pertanyaan atau masalah? Kunjungi situs web untuk bantuan, atau laporkan masalah di GitHub:\n{siteUrl}\n{issuesUrl}"
+    "Jika opsi ini diaktifkan, saat menciutkan grup tab saat ini Anda juga akan kembali ke tab terakhir yang digunakan di luar grup.",
+    "Urutan penggunaan tab hanya disimpan di browser dan direset saat Chrome dimulai ulang. Jika tidak ada tab sebelumnya, Chrome memilih tab berikutnya seperti biasa.",
+    "Hanya izin storage yang diperlukan. Ekstensi meminta izin tambahan hanya jika Anda mengaktifkan dukungan grup tab. Ekstensi tidak membaca alamat, judul, atau isi halaman, tidak melacak aktivitas Anda, dan tidak terhubung ke server eksternal."
   ],
   "site": {
     "title": "Last Tab Focus – Kembali ke Tab Chrome Sebelumnya Saat Menutup Tab",
@@ -111,7 +109,7 @@
   },
   "source": {
     "messages": "3487dbda6348",
-    "store": "532ca9b93415",
+    "store": "afdae8628141",
     "site": "48ec8535450f"
   }
 }

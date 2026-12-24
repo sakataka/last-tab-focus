@@ -9,14 +9,12 @@
     "groupError": "Indstillingen kunne ikke ændres. Prøv igen."
   },
   "storeDescription": [
-    "Færdig med at tjekke et link eller læse et søgeresultat? Luk fanen, og vend tilbage til den, du lige brugte. Last Tab Focus husker, i hvilken rækkefølge du bruger fanerne i hvert Chrome-vindue. Der er intet at sætte op.",
-    "Brug Chrome, som du plejer. Luk den aktuelle fane med lukkeknappen, Ctrl+W på Windows/Linux eller Command+W på Mac. Den senest brugte fane, der stadig er åben i samme vindue, bliver aktiv.",
+    "Når du lukker en fane, vender du tilbage til den, du brugte lige før. Last Tab Focus husker den rækkefølge, du bruger fanerne i, for hvert Chrome-vindue.",
+    "Luk faner som normalt med lukkeknappen, Ctrl+W i Windows og Linux eller Command+W på Mac.",
     "Et eksempel: Du har fanerne A, B og C åbne, skifter fra A til C og lukker C. Så kommer du tilbage til A. Hvis du skifter fra A til B og derefter til C, kommer du tilbage til B, når du lukker C, og til A, når du lukker B.",
-    "Prøv det efter installationen: Skift mellem to faner, og luk den aktuelle. Der er hverken et pop op-vindue eller en indstillingsside.",
-    "Den rækkefølge, du bruger fanerne i, gemmes kun i browseren i den aktuelle session og nulstilles, når du genstarter Chrome. Hvis der ikke er nogen tidligere fane at vende tilbage til, vælger Chrome den næste fane som normalt. Udvidelsen genåbner ikke lukkede faner.",
-    "Som standard kræver den kun tilladelsen storage og læser ikke sidernes adresser, titler eller indhold. Ingen analyse, sporing eller eksterne forbindelser. Ingen browserdata sendes nogen steder hen.",
-    "I udvidelsens indstillinger kan du vælge at gå tilbage til den forrige fane, når du skjuler en fanegruppe. Funktionen er som standard slået fra og kræver den valgfrie tilladelse tabGroups.",
-    "Spørgsmål eller problemer? Besøg websitet for at få hjælp, eller rapportér et problem på GitHub:\n{siteUrl}\n{issuesUrl}"
+    "Hvis du slår indstillingen til, vender du også tilbage til den senest brugte fane uden for gruppen, når du skjuler den aktuelle fanegruppe.",
+    "Rækkefølgen gemmes kun i browseren og nulstilles, når du genstarter Chrome. Hvis der ikke er en tidligere fane, vælger Chrome den næste som normalt.",
+    "Kun tilladelsen storage er nødvendig. Udvidelsen beder kun om en ekstra tilladelse, hvis du aktiverer understøttelse af fanegrupper. Den læser ikke sidernes adresser, titler eller indhold, sporer ikke din aktivitet og opretter ikke forbindelse til eksterne servere."
   ],
   "site": {
     "title": "Last Tab Focus – Tilbage til den forrige Chrome-fane, når du lukker en fane",
@@ -111,7 +109,7 @@
   },
   "source": {
     "messages": "3487dbda6348",
-    "store": "532ca9b93415",
+    "store": "afdae8628141",
     "site": "48ec8535450f"
   }
 }
